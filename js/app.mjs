@@ -1,6 +1,6 @@
 import { loadBank } from './bank.mjs';
 import { breakdown, combinedScope, createSession, pool, score, updateMistakes } from './engine.mjs';
-import { translator } from './i18n.mjs';
+import { practiceEncouragement, translator } from './i18n.mjs';
 import { defaults, load, practiceNotice, save } from './storage.mjs';
 
 const byId = id => document.getElementById(id);
@@ -173,7 +173,9 @@ function quiz() {
     + entry.order.map(id => '<label class="choice"><input type="radio" id="answer-' + id + '" name="answer" value="' + id + '"'
       + checked(entry.selected === id) + disabled(entry.checked) + '>' + text(question.options.find(option => option.id === id).text) + '</label>').join('')
     + '</fieldset>' + (entry.checked ? '<div tabindex="-1" id="feedback" role="status"><h2 class="' + (correct ? 'good' : 'bad') + '">'
-      + t(correct ? 'correctFeedback' : 'incorrectFeedback') + '</h2>' + answerLine('rightAnswer', question, question.correctOptionId)
+      + t(correct ? 'correctFeedback' : 'incorrectFeedback') + '</h2>'
+      + '<p>' + escape(practiceEncouragement(state.language, correct, active.started, active.index)) + '</p>'
+      + answerLine('rightAnswer', question, question.correctOptionId)
       + explanation(question) + '</div>' : '')
     + '<div class="actions">' + (entry.checked ? button('next', index === total ? 'finish' : 'next', 'class="primary"')
       : button('check', 'check', 'class="primary"' + disabled(entry.selected === null))) + '</div></section>';

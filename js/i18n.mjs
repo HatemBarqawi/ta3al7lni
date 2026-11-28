@@ -177,11 +177,11 @@ const messages = {
   },
   "correctFeedback": {
     "en": "Correct!",
-    "ar": "عاش، إجابتك صح!"
+    "ar": "إجابتك صح!"
   },
   "incorrectFeedback": {
-    "en": "Incorrect. Here's why.",
-    "ar": "مش هاي، شوف ليش."
+    "en": "Incorrect.",
+    "ar": "إجابتك غلط."
   },
   "sources": {
     "en": "Sources",
@@ -320,6 +320,49 @@ const messages = {
     "ar": "حدّث الصفحة عشان تكمّل تحميل أسئلة التدريب المحفوظ."
   }
 };
+
+const correctPhrases = [
+  { en: 'Nice work!', ar: 'عاش!' },
+  { en: 'You got it!', ar: 'جبتها!' },
+  { en: 'Well done.', ar: 'أحسنت!' },
+  { en: 'That’s the one!', ar: 'هي هاي!' },
+  { en: 'Great job. Keep going!', ar: 'شغل مرتب، كمّل!' },
+  { en: 'Spot on!', ar: 'بالزبط!' },
+  { en: 'Nice pick.', ar: 'اختيار موفّق!' },
+  { en: 'Good work on this one.', ar: 'يعطيك العافية، حلّيتها!' },
+  { en: 'That’s another one down.', ar: 'هيك خلّصت سؤال كمان!' },
+  { en: 'You nailed this one!', ar: 'زبطت معك!' },
+  { en: 'Keep up the good work.', ar: 'كمّل هيك، ممتاز!' },
+  { en: 'Nicely done. Ready for the next one?', ar: 'ممتاز! جاهز للي بعده؟' },
+  { en: 'Right on target.', ar: 'بالصميم!' },
+  { en: 'Good call!', ar: 'اختيارك بمحلّه!' },
+  { en: 'Look at you go!', ar: 'يا سلام عليك!' },
+  { en: 'Take a moment to see why it works.', ar: 'خذ لحظة وشوف ليش جوابك صح.' },
+  { en: 'Good progress. Keep it up!', ar: 'ماشي منيح، ضلّك هيك!' },
+  { en: 'You picked the right answer.', ar: 'وفّقت بالاختيار!' },
+  { en: 'Great effort!', ar: 'يعطيك العافية عالجهد!' },
+  { en: 'Nice! On to the next one.', ar: 'حلو! يلا عاللي بعده.' }
+];
+
+const incorrectPhrases = [
+  { en: 'That’s okay. Take a look at the explanation.', ar: 'ولا يهمّك، شوف الشرح.' },
+  { en: 'Take your time with this one.', ar: 'خذ وقتك مع هالسؤال.' },
+  { en: 'Keep going. You’re here to practice.', ar: 'كمّل، إحنا هون عشان نتدرّب.' },
+  { en: 'See what makes the correct answer fit.', ar: 'شوف ليش الجواب الصح بناسب السؤال.' },
+  { en: 'Compare your choice with the correct answer.', ar: 'قارن اختيارك بالجواب الصح.' },
+  { en: 'Give the explanation a quick read.', ar: 'اقرا الشرح قراءة سريعة.' },
+  { en: 'Every attempt helps. Keep at it.', ar: 'كل محاولة بتفيدك، كمّل.' },
+  { en: 'A good chance to review this point.', ar: 'هاي فرصة تراجع هالنقطة.' },
+  { en: 'Read the explanation before moving on.', ar: 'اقرا الشرح قبل ما تروح عالسؤال اللي بعده.' },
+  { en: 'See if you can explain the answer in your own words.', ar: 'جرّب تشرح الجواب بطريقتك.' }
+];
+
+export function practiceEncouragement(language, correct, started, index) {
+  const phrases = correct ? correctPhrases : incorrectPhrases;
+  // A saved session already has both values, so its phrase stays stable across reloads.
+  const offset = Math.abs(Math.trunc(started)) % phrases.length;
+  return phrases[(offset + index) % phrases.length][language];
+}
 
 export function translator(language) {
   return (key, values = {}) => messages[key][language].replace(/\{(\w+)\}/g, (_, name) => values[name]);

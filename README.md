@@ -2,7 +2,7 @@
 
 تعال حلني · دارس منيح؟ خلينا نشوف.
 
-A free bilingual practice bank for university students with 60 questions from two chapters. Each question includes an explanation and references to the course material.
+A free bilingual practice bank for university students with 60 questions from two chapters. Each question includes an explanation and references to the course material. Version 1.1 clarifies the Arabic and English wording and adds varied encouragement after each answer.
 
 | Coverage | Questions | Source |
 | --- | ---: | --- |

@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { validQuestion } from '../js/bank.mjs';
 import { breakdown, combinedScope, createSession, pool, score, updateMistakes, validSession } from '../js/engine.mjs';
 import { defaults, load, practiceNotice, save } from '../js/storage.mjs';
-import { translator } from '../js/i18n.mjs';
+import { practiceEncouragement, translator } from '../js/i18n.mjs';
 
 const read = async path => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
 const { subjects: [subject] } = await read('../data/catalog.json');
@@ -12,6 +12,20 @@ const [chapter] = subject.chapters;
 const questions = await read('../data/secure-protocols/tls-ssl.json');
 const bank = new Map(questions.map(question => [question.id, question]));
 const config = { subject: subject.id, chapter: chapter.id, category: '' };
+
+test('practice feedback rotates through each localized set and stays stable for a restored question', () => {
+  const started = 1795851234567;
+  for (const language of ['en', 'ar']) {
+    for (const [correct, count] of [[true, 20], [false, 10]]) {
+      const phrases = Array.from({ length: count }, (_, index) => practiceEncouragement(language, correct, started, index));
+      assert.equal(new Set(phrases).size, count);
+      assert.ok(phrases.every(phrase => phrase.trim()));
+      assert.equal(practiceEncouragement(language, correct, started, count), phrases[0]);
+      const restored = JSON.parse(JSON.stringify({ started, index: 2 }));
+      assert.equal(practiceEncouragement(language, correct, restored.started, restored.index), phrases[2]);
+    }
+  }
+});
 
 test('the course bank has valid bilingual questions, references, and resolvable images', async () => {
   assert.equal(questions.length, 40);

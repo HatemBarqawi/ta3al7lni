@@ -6,8 +6,8 @@
     "category": "theory",
     "difficulty": "easy",
     "text": {
-      "en": "In the SSL stack diagram, what is directly below the Record Protocol?",
-      "ar": "برسم طبقات SSL، شو موجود مباشرة تحت الـ Record Protocol؟"
+      "en": "In the SSL stack diagram, what sits directly below the Record Protocol?",
+      "ar": "برسم طبقات SSL، شو موجود تحت Record Protocol مباشرة؟"
     },
     "options": [
       {
@@ -41,8 +41,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The diagram places TCP between the SSL Record Protocol and IP.",
-      "ar": "الرسم بحط TCP بين SSL Record Protocol وIP."
+      "en": "TCP sits between the SSL Record Protocol and IP.",
+      "ar": "بالرسم، TCP موجود بين SSL Record Protocol وIP."
     },
     "sourceReferences": [
       {
@@ -61,8 +61,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "Which three SSL control protocols share the Record layer with HTTP in the diagram?",
-      "ar": "أي ثلاث بروتوكولات تحكّم في SSL بتستخدم طبقة Record مع HTTP حسب الرسم؟"
+      "en": "In the SSL stack diagram, which three control protocols use the Record layer alongside HTTP?",
+      "ar": "برسم SSL، أي ثلاث بروتوكولات تحكّم بتستخدم طبقة Record زي HTTP؟"
     },
     "options": [
       {
@@ -96,8 +96,8 @@
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "All three control protocols are shown above Record alongside HTTP.",
-      "ar": "الثلاثة ظاهرين فوق طبقة Record بجانب HTTP."
+      "en": "Handshake, Change Cipher Spec, Alert, and HTTP all sit above the Record layer.",
+      "ar": "بالرسم، Handshake وChange Cipher Spec وAlert موجودين فوق طبقة Record مع HTTP."
     },
     "sourceReferences": [
       {
@@ -116,8 +116,8 @@
     "category": "theory",
     "difficulty": "easy",
     "text": {
-      "en": "Which set contains only application examples shown above legacy SSL?",
-      "ar": "أي مجموعة فيها بس أمثلة التطبيقات اللي فوق SSL القديم بالسلايد؟"
+      "en": "Which group lists the three application protocol examples that the slide shows above SSL?",
+      "ar": "أي مجموعة فيها أمثلة بروتوكولات التطبيق الثلاث اللي السلايد بحطها فوق SSL؟"
     },
     "options": [
       {
@@ -151,8 +151,8 @@
     ],
     "correctOptionId": "c",
     "explanation": {
-      "en": "The slide groups the secure application examples above SSL, with TCP/IP underneath.",
-      "ar": "السلايد بجمع أمثلة التطبيقات الآمنة فوق SSL وبحط TCP/IP تحته."
+      "en": "The slide puts SMTPS, FTPS, and HTTPS above SSL and TCP/IP below it.",
+      "ar": "السلايد بحط SMTPS وFTPS وHTTPS فوق SSL، وTCP/IP تحته."
     },
     "sourceReferences": [
       {
@@ -171,8 +171,8 @@
     "category": "theory",
     "difficulty": "easy",
     "text": {
-      "en": "Which legacy SSL component is responsible for selecting security parameters shared by both peers?",
-      "ar": "أي جزء من SSL القديم مسؤول عن الاتفاق على إعدادات أمان بدعمها الطرفين؟"
+      "en": "Which part of legacy SSL lets both sides agree on security settings they support?",
+      "ar": "أي جزء من SSL القديم بخلي الطرفين يتفقوا على إعدادات أمان بيدعموها؟"
     },
     "options": [
       {
@@ -206,8 +206,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The Handshake negotiates parameters the peers will use to protect their connection.",
-      "ar": "الـ Handshake هو اللي بتفاوض فيه الطرفين على الإعدادات اللي رح تحمي الاتصال."
+      "en": "The Handshake lets both sides agree on the settings that protect their connection.",
+      "ar": "أثناء الـ Handshake، الطرفين بتفقوا على الإعدادات اللي بتحمي الاتصال."
     },
     "sourceReferences": [
       {
@@ -227,29 +227,29 @@
     "category": "theory",
     "difficulty": "easy",
     "text": {
-      "en": "Which authentication direction is described as optional in the lecture’s handshake?",
-      "ar": "أي اتجاه للتحقق من الهوية موصوف كخطوة اختيارية بالـ Handshake في المحاضرة؟"
+      "en": "In the lecture’s SSL Handshake, which identity check is optional?",
+      "ar": "بالـ Handshake تبع SSL بالمحاضرة، أي فحص للهوية اختياري؟"
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "Neither direction uses certificates",
-          "ar": "ولا اتجاه بستخدم شهادات"
+          "en": "Both sides skip certificates.",
+          "ar": "الطرفين ما بستخدموا شهادات."
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "Server authenticates client",
-          "ar": "الـ Server بتحقق من هوية الـ Client"
+          "en": "The server checks the client’s identity.",
+          "ar": "السيرفر بتأكد من هوية الـ Client."
         }
       },
       {
         "id": "c",
         "text": {
-          "en": "Client authenticates server",
-          "ar": "الـ Client بتحقق من هوية الـ Server"
+          "en": "The client checks the server’s identity.",
+          "ar": "الـ Client بتأكد من هوية السيرفر."
         }
       },
       {
@@ -262,8 +262,8 @@
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "The server can request a client certificate. The lecture describes client authentication as optional.",
-      "ar": "الـ Server بقدر يطلب شهادة من الـ Client. المحاضرة بتعرض التحقق من هوية الـ Client كخطوة اختيارية."
+      "en": "The server can ask the client for a certificate to verify the client’s identity. This check is optional in the lecture’s example.",
+      "ar": "السيرفر ممكن يطلب شهادة من الـ Client عشان يتأكد من هويته. هالفحص اختياري بمثال المحاضرة."
     },
     "sourceReferences": [
       {
@@ -284,8 +284,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "What order does the legacy Record diagram show after fragmentation?",
-      "ar": "شو ترتيب الخطوات بعد التجزئة برسم الـ Record القديم؟"
+      "en": "In the legacy Record diagram, what’s the order of the steps after splitting the data into fragments?",
+      "ar": "برسم Record تبع SSL القديم، شو ترتيب الخطوات بعد ما نقسّم البيانات لأجزاء؟"
     },
     "options": [
       {
@@ -305,8 +305,8 @@
       {
         "id": "c",
         "text": {
-          "en": "Optionally compress, add MAC, encrypt, append header",
-          "ar": "ضغط اختياري، إضافة MAC، تشفير، إضافة الـheader"
+          "en": "Optional compression → add MAC → encrypt → add header",
+          "ar": "ضغط اختياري، بعدين إضافة MAC، بعدين تشفير، وآخر إشي إضافة الهيدر"
         }
       },
       {
@@ -319,8 +319,8 @@
     ],
     "correctOptionId": "c",
     "explanation": {
-      "en": "The legacy diagram places optional compression before the MAC and the outer header after encryption.",
-      "ar": "الرسم القديم بحط الضغط الاختياري قبل الـ MAC، والـ Header الخارجي بعد التشفير."
+      "en": "After splitting the data, the Record layer can compress the fragment. It adds the MAC, encrypts, then adds the outer header.",
+      "ar": "بعد ما طبقة Record تقسّم البيانات، ممكن تضغط الجزء. بعدين بتضيف MAC، وبتشفّر، وآخر إشي بتضيف الهيدر الخارجي."
     },
     "sourceReferences": [
       {
@@ -340,8 +340,8 @@
     "category": "theory",
     "difficulty": "easy",
     "text": {
-      "en": "Which legacy Record operation provides message authentication and integrity protection?",
-      "ar": "أي خطوة بالـ Record القديم بتوفر توثيق الرسالة وحماية سلامتها؟"
+      "en": "Which step in legacy SSL Record verifies the message and helps detect changes to it?",
+      "ar": "أي خطوة بطبقة Record في SSL القديم بتساعد نتأكد من صحة الرسالة ونكشف إذا تغيّرت؟"
     },
     "options": [
       {
@@ -375,8 +375,8 @@
     ],
     "correctOptionId": "d",
     "explanation": {
-      "en": "The Record layer applies a MAC using the algorithm in the current cipher spec.",
-      "ar": "طبقة Record بتضيف MAC باستخدام الخوارزمية المحددة بإعدادات التشفير الحالية."
+      "en": "The Record layer adds a MAC using the algorithm set in the current cipher settings.",
+      "ar": "طبقة Record بتضيف MAC بالخوارزمية اللي بتحددها إعدادات التشفير الحالية."
     },
     "sourceReferences": [
       {
@@ -396,8 +396,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "If the legacy Record layer produces several records, at what granularity does it apply a MAC?",
-      "ar": "إذا طبقة Record القديمة طلّعت عدة Records، على أي مستوى بتطبق الـ MAC؟"
+      "en": "If the legacy Record layer produces several records, how often does it add a MAC?",
+      "ar": "إذا طبقة Record بـ SSL القديم طلّعت أكثر من Record، كم مرة بتضيف MAC؟"
     },
     "options": [
       {
@@ -431,8 +431,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Slide 40 specifies a MAC per record, and slide 9 shows the step on an individual fragment.",
-      "ar": "سلايد 40 بحدد MAC لكل Record، وسلايد 9 ببيّن الخطوة على جزء واحد."
+      "en": "Each record gets its own MAC. Slide 9 shows the step for one fragment.",
+      "ar": "كل Record إله MAC خاص فيه. سلايد 9 بفرجي الخطوة على جزء واحد."
     },
     "sourceReferences": [
       {
@@ -452,8 +452,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "Which field belongs to the outer header in the legacy Record format diagram?",
-      "ar": "أي حقل موجود بالـ Header الخارجي برسم صيغة الـ Record القديمة؟"
+      "en": "Which field is in the outer header in the legacy SSL Record diagram?",
+      "ar": "برسم SSL Record القديم، أي حقل موجود بالهيدر الخارجي؟"
     },
     "options": [
       {
@@ -487,8 +487,8 @@
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "Slide 10 places Content Type in the outer header with the protocol version and length. The encrypted fragment is carried after that header.",
-      "ar": "سلايد 10 بحط Content Type بالـheader الخارجي مع إصدار البروتوكول والطول. الجزء المشفّر بيجي بعد الـheader."
+      "en": "The outer header holds the Content Type, version, and length. The encrypted part comes after it.",
+      "ar": "الهيدر الخارجي فيه Content Type والإصدار والطول. الجزء المشفّر بيجي بعده."
     },
     "sourceReferences": [
       {
@@ -507,8 +507,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "In the illustrated legacy format, what falls inside the encrypted region?",
-      "ar": "بصيغة الـ Record القديمة المرسومة، شو جوّا الجزء المشفّر؟"
+      "en": "Which parts does the legacy SSL Record diagram show as encrypted?",
+      "ar": "برسم SSL Record القديم، شو الأجزاء اللي بتتشفّر؟"
     },
     "options": [
       {
@@ -528,8 +528,8 @@
       {
         "id": "c",
         "text": {
-          "en": "The fragment, optionally compressed, together with its MAC",
-          "ar": "الجزء، وممكن يكون مضغوط، مع الـ MAC تبعه"
+          "en": "The fragment and its MAC. The fragment may be compressed.",
+          "ar": "الجزء والـ MAC تبعه. الجزء ممكن يكون مضغوط."
         }
       },
       {
@@ -542,8 +542,8 @@
     ],
     "correctOptionId": "c",
     "explanation": {
-      "en": "The encryption marker spans the fragment and MAC. The header is added afterward.",
-      "ar": "علامة التشفير بتشمل الجزء والـ MAC. الـ Header بنضاف بعدين."
+      "en": "Encryption covers the fragment and its MAC. The outer header is added afterward.",
+      "ar": "التشفير بشمل الجزء والـ MAC تبعه. الهيدر الخارجي بنضاف بعدها."
     },
     "sourceReferences": [
       {
@@ -563,8 +563,8 @@
     "category": "theory",
     "difficulty": "easy",
     "text": {
-      "en": "Which key from the server certificate lets the browser verify the server’s proof in the lecture example?",
-      "ar": "أي مفتاح من شهادة الـ Server بخلي المتصفح يتحقق من إثبات هويته بمثال المحاضرة؟"
+      "en": "In the lecture example, which key in the certificate does the browser use to check the server’s proof of identity?",
+      "ar": "بمثال المحاضرة، أي مفتاح بالشهادة بستخدمه المتصفح ليتأكد من إثبات هوية السيرفر؟"
     },
     "options": [
       {
@@ -598,8 +598,8 @@
     ],
     "correctOptionId": "d",
     "explanation": {
-      "en": "The server proves possession of the matching private key, and the browser uses the certified public key to check the proof.",
-      "ar": "الـ Server بثبت إنه معه المفتاح الخاص المقابل، والمتصفح بستخدم المفتاح العام من الشهادة ليتحقق من الإثبات."
+      "en": "The server proves it holds the matching private key. The browser checks that proof with the public key from the certificate.",
+      "ar": "السيرفر بثبت إنه معه المفتاح الخاص المقابل. المتصفح بتأكد من هالإثبات بالمفتاح العام الموجود بالشهادة."
     },
     "sourceReferences": [
       {
@@ -619,8 +619,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "Which certificate check fails when the current date is after its validity period?",
-      "ar": "أي فحص للشهادة بفشل إذا تاريخ اليوم بعد انتهاء صلاحيتها؟"
+      "en": "A certificate has expired. Which check does it fail?",
+      "ar": "الشهادة انتهت صلاحيتها. أي فحص بتفشل فيه؟"
     },
     "options": [
       {
@@ -654,8 +654,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The verifier checks whether the current date falls inside the certificate’s validity period.",
-      "ar": "الطرف اللي بفحص الشهادة بتأكد إن تاريخ اليوم ضمن فترة صلاحيتها."
+      "en": "The validity check compares today’s date with the dates when the certificate is valid.",
+      "ar": "فحص الصلاحية بقارن تاريخ اليوم بالفترة اللي بتكون فيها الشهادة صالحة."
     },
     "sourceReferences": [
       {
@@ -675,8 +675,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "In the historical browser warning on slide 27, issuer trust and dates pass. Which check can still fail?",
-      "ar": "بتحذير المتصفح القديم بسلايد 27، فحص الثقة بالجهة المصدّرة والتواريخ ناجحين. أي فحص لسه ممكن يفشل؟"
+      "en": "In the browser warning on slide 27, the issuer is trusted and the certificate is within its valid dates. Which check still fails?",
+      "ar": "بتحذير المتصفح بسلايد 27، الجهة المصدرة موثوقة والشهادة لسه ضمن فترة صلاحيتها. أي فحص بيفشل؟"
     },
     "options": [
       {
@@ -710,8 +710,8 @@
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "The historical warning flags a certificate name that is invalid or does not match the site. The verifier checks the presented identity against the requested hostname.",
-      "ar": "التحذير القديم ببيّن إنه اسم الشهادة غير صالح أو ما بطابق الموقع. الطرف اللي بتحقق بقارن الهوية الموجودة بالشهادة باسم المضيف المطلوب."
+      "en": "The warning is about the certificate name. The browser checks that the name is valid and matches the hostname you requested.",
+      "ar": "التحذير بخص اسم الشهادة. المتصفح بفحص إذا الاسم صالح وبطابق اسم المضيف اللي طلبته."
     },
     "sourceReferences": [
       {
@@ -731,8 +731,8 @@
     "category": "theory",
     "difficulty": "hard",
     "text": {
-      "en": "Which key verifies the issuer’s signature on a server certificate in the lecture diagram?",
-      "ar": "أي مفتاح بفحص توقيع الجهة المصدرة على شهادة الـ Server حسب الرسم؟"
+      "en": "Which key checks the issuing CA’s signature on the server certificate?",
+      "ar": "أي مفتاح بنستخدمه لنتأكد من توقيع الـ CA اللي أصدرت شهادة السيرفر؟"
     },
     "options": [
       {
@@ -766,8 +766,8 @@
     ],
     "correctOptionId": "c",
     "explanation": {
-      "en": "The verifier uses the issuer’s public key for the certificate signature. The server public key is the subject key being certified.",
-      "ar": "التحقق من توقيع الشهادة بستخدم المفتاح العام للجهة المصدرة. مفتاح الـ Server العام هو المفتاح اللي الشهادة بتوثقه."
+      "en": "The CA’s public key verifies the signature. The server’s public key is the one the certificate vouches for.",
+      "ar": "المفتاح العام للـ CA بفحص التوقيع. والمفتاح العام للسيرفر هو اللي الشهادة بتوثّقه."
     },
     "sourceReferences": [
       {
@@ -786,8 +786,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "In the historical example, what lets the server recover the pre-master encrypted with its public key?",
-      "ar": "بالمثال التاريخي، شو بخلي الـ Server يسترجع الـ pre-master المشفّر بمفتاحه العام؟"
+      "en": "In the legacy example, the client encrypts the pre-master secret with the server’s public key. What does the server use to decrypt it?",
+      "ar": "بالمثال القديم، الـ Client بشفّر الـ Pre-master secret بالمفتاح العام للسيرفر. بشو السيرفر بفك التشفير؟"
     },
     "options": [
       {
@@ -821,8 +821,8 @@
     ],
     "correctOptionId": "c",
     "explanation": {
-      "en": "The lecture’s public-key transport example uses the server’s matching private key to recover the secret.",
-      "ar": "بمثال النقل بالمفتاح العام بالمحاضرة، الـ Server بستخدم مفتاحه الخاص المقابل ليسترجع السر."
+      "en": "The server decrypts the secret with the private key that matches its public key.",
+      "ar": "السيرفر بفك تشفير السر بالمفتاح الخاص المقابل لمفتاحه العام."
     },
     "sourceReferences": [
       {
@@ -843,8 +843,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "Which derivation order is described in the historical key exchange slide?",
-      "ar": "شو ترتيب اشتقاق المفاتيح بسلايد تبادل المفاتيح التاريخي؟"
+      "en": "In the legacy key exchange, what order do the pre-master secret, master secret, and session key come in?",
+      "ar": "بتبادل المفاتيح القديم، شو ترتيب توليد الـ Pre-master secret والـ Master secret ومفتاح الجلسة؟"
     },
     "options": [
       {
@@ -878,8 +878,8 @@
     ],
     "correctOptionId": "d",
     "explanation": {
-      "en": "Both sides use the pre-master to derive the master secret, then derive session key material from it.",
-      "ar": "الطرفين بشتقوا الـ master secret من الـ pre-master، وبعدها بشتقوا منه مادة مفتاح الجلسة."
+      "en": "Both sides use the pre-master secret to generate the master secret. Then they use the master secret to generate the session key.",
+      "ar": "الطرفين بولّدوا الـ Master secret من الـ Pre-master secret. بعدين بولّدوا مفتاح الجلسة من الـ Master secret."
     },
     "sourceReferences": [
       {
@@ -898,8 +898,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "After setup in the lecture diagram, which key protects application data?",
-      "ar": "بعد الإعداد برسم المحاضرة، أي مفتاح بحمي بيانات التطبيق؟"
+      "en": "In the lecture diagram, which key protects application data once the keys are set up?",
+      "ar": "برسم المحاضرة، أي مفتاح بحمي بيانات التطبيق بعد تجهيز المفاتيح؟"
     },
     "options": [
       {
@@ -933,8 +933,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The diagram shows the session key being used on application data after key setup.",
-      "ar": "الرسم ببيّن استخدام مفتاح الجلسة على بيانات التطبيق بعد تجهيز المفاتيح."
+      "en": "The diagram uses the session key to protect application data.",
+      "ar": "بالرسم، مفتاح الجلسة هو اللي بحمي بيانات التطبيق."
     },
     "sourceReferences": [
       {
@@ -954,8 +954,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "What advantage does the lecture give for using a fresh session key for each connection?",
-      "ar": "شو الفائدة اللي بتذكرها المحاضرة لاستخدام مفتاح جلسة جديد لكل اتصال؟"
+      "en": "Why does the lecture use a new session key for each connection?",
+      "ar": "ليش المحاضرة بتستخدم مفتاح جلسة جديد لكل اتصال؟"
     },
     "options": [
       {
@@ -968,8 +968,8 @@
       {
         "id": "b",
         "text": {
-          "en": "One compromised traffic key alone does not reveal other independently derived keys.",
-          "ar": "انكشاف مفتاح حركة بيانات واحد لحاله ما بكشف المفاتيح الثانية المشتقة بشكل مستقل."
+          "en": "One exposed key alone can’t reveal the separate keys for other connections.",
+          "ar": "مفتاح واحد منكشف لحاله ما بكشف المفاتيح المستقلة للاتصالات الثانية."
         }
       },
       {
@@ -989,8 +989,8 @@
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "Independent traffic keys limit the effect of exposing a single traffic key. In the historical RSA transport flow, exposure of the server’s RSA private key can also expose secrets from recorded handshakes.",
-      "ar": "مفاتيح حركة البيانات المستقلة بتحدّ من أثر انكشاف مفتاح واحد. بآلية نقل المفاتيح القديمة باستخدام RSA، انكشاف المفتاح الخاص للـServer ممكن كمان يكشف أسرار Handshakes مسجّلة."
+      "en": "If one session key is exposed, that key alone can’t reveal the separate keys used for other connections.",
+      "ar": "إذا انكشف مفتاح جلسة، هالمفتاح لحاله ما بكشف المفاتيح المستقلة للاتصالات الثانية."
     },
     "sourceReferences": [
       {
@@ -1011,8 +1011,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "How do the cipher fields differ between Client Hello and Server Hello in the legacy slides?",
-      "ar": "كيف بتختلف حقول الـ Cipher بين Client Hello وServer Hello بالسلايدات القديمة؟"
+      "en": "In legacy SSL, how do Client Hello and Server Hello differ when it comes to ciphers?",
+      "ar": "بـ SSL القديم، شو الفرق بين Client Hello وServer Hello بخصوص خيارات التشفير؟"
     },
     "options": [
       {
@@ -1032,22 +1032,22 @@
       {
         "id": "c",
         "text": {
-          "en": "Client offers a list and server reports its choice",
-          "ar": "الـ Client بقترح قائمة والـ Server بعلن اختياره"
+          "en": "The client offers a list. The server sends its choice.",
+          "ar": "الـ Client بعرض قائمة، والسيرفر ببعث اختياره."
         }
       },
       {
         "id": "d",
         "text": {
-          "en": "Client reports a choice and server offers a list",
-          "ar": "الـ Client بعلن اختياره والـ Server بقترح قائمة"
+          "en": "The client sends its choice. The server offers a list.",
+          "ar": "الـ Client ببعث اختياره، والسيرفر بعرض قائمة."
         }
       }
     ],
     "correctOptionId": "c",
     "explanation": {
-      "en": "The client advertises supported ciphers, and the server replies with the selected cipher suite.",
-      "ar": "الـ Client بعلن الـ Ciphers اللي بدعمها، والـ Server برد بالـ Cipher Suite المختارة."
+      "en": "Client Hello includes the ciphers the client supports. Server Hello names the cipher suite the server picked.",
+      "ar": "رسالة Client Hello فيها خيارات التشفير اللي بدعمها الـ Client. رسالة Server Hello بتحدد الـ Cipher Suite اللي اختارها السيرفر."
     },
     "sourceReferences": [
       {
@@ -1068,8 +1068,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "What does the server send in the slide’s description if it does not accept Client Hello?",
-      "ar": "حسب وصف السلايد، شو ببعث الـ Server إذا ما قبل Client Hello؟"
+      "en": "On slide 32, what does the server send when it rejects Client Hello?",
+      "ar": "بسلايد 32، شو السيرفر ببعث لما يرفض Client Hello؟"
     },
     "options": [
       {
@@ -1103,8 +1103,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Slide 32 contrasts an accepted Client Hello followed by Server Hello with a handshake failure alert on rejection.",
-      "ar": "سلايد 32 بوضح إن القبول بتبعه Server Hello والرفض بتبعه تنبيه Handshake failure."
+      "en": "A server that accepts the Client Hello sends Server Hello. A server that rejects it sends a Handshake Failure alert.",
+      "ar": "إذا السيرفر قبل Client Hello، ببعث Server Hello. وإذا رفضها، ببعث تنبيه Handshake Failure."
     },
     "sourceReferences": [
       {
@@ -1123,8 +1123,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "What marks the end of the server’s initial group of handshake messages in the detailed legacy diagram?",
-      "ar": "شو بحدد نهاية مجموعة رسائل الـ Handshake الأولى من الـ Server بالرسم القديم المفصل؟"
+      "en": "In the legacy SSL diagram, which message ends the server’s first group of Handshake messages?",
+      "ar": "برسم SSL القديم، شو آخر رسالة بأول مجموعة رسائل Handshake من السيرفر؟"
     },
     "options": [
       {
@@ -1158,8 +1158,8 @@
     ],
     "correctOptionId": "c",
     "explanation": {
-      "en": "Server Hello Done appears after the server’s initial messages and before the client’s next group.",
-      "ar": "Server Hello Done بتيجي بعد رسائل الـ Server الأولى وقبل مجموعة رسائل الـ Client التالية."
+      "en": "Server Hello Done ends the server’s first group of messages. The client sends its next group after that.",
+      "ar": "رسالة Server Hello Done بتختم أول مجموعة رسائل من السيرفر. بعدها الـ Client ببعث المجموعة اللي عليه."
     },
     "sourceReferences": [
       {
@@ -1179,8 +1179,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "The legacy server requires a client certificate, but the client has no suitable certificate. What server response does the slide describe?",
-      "ar": "الـ Server في SSL القديم بطلب شهادة Client بشكل إلزامي، والـ Client ما معه شهادة مناسبة. شو رد الـ Server حسب السلايد؟"
+      "en": "In legacy SSL, the server requires a client certificate, and the client has no suitable one. How does the server respond?",
+      "ar": "بـ SSL القديم، السيرفر طالب شهادة من الـ Client بشكل إلزامي، والـ Client ما معه شهادة مناسبة. شو برد السيرفر؟"
     },
     "options": [
       {
@@ -1207,15 +1207,15 @@
       {
         "id": "d",
         "text": {
-          "en": "Fatal handshake failure",
-          "ar": "فشل Handshake من نوع fatal"
+          "en": "A fatal Handshake Failure",
+          "ar": "فشل بالـ Handshake من نوع Fatal"
         }
       }
     ],
     "correctOptionId": "d",
     "explanation": {
-      "en": "The slide distinguishes optional certificate requests from policy requiring a certificate. The latter results in a fatal failure here.",
-      "ar": "السلايد بميّز بين طلب الشهادة بشكل اختياري وبين إلزامها. إذا كانت إلزامية بهالحالة، النتيجة فشل fatal."
+      "en": "The server ends the Handshake with a fatal failure because the required certificate is missing.",
+      "ar": "السيرفر بنهي الـ Handshake بفشل من نوع Fatal لأن الشهادة المطلوبة مش موجودة."
     },
     "sourceReferences": [
       {
@@ -1234,8 +1234,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "What does Change Cipher Spec signal immediately before Finished in this legacy flow?",
-      "ar": "شو بتعلن Change Cipher Spec قبل Finished مباشرة بهالتسلسل القديم؟"
+      "en": "In this legacy SSL Handshake, what does Change Cipher Spec tell the other side right before Finished?",
+      "ar": "بهالـ Handshake تبع SSL القديم، شو بتبلّغ رسالة Change Cipher Spec الطرف الثاني قبل Finished مباشرة؟"
     },
     "options": [
       {
@@ -1269,8 +1269,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The slide places Change Cipher Spec before Finished to signal use of the negotiated settings.",
-      "ar": "السلايد بحط Change Cipher Spec قبل Finished عشان يعلن استخدام الإعدادات المتفق عليها."
+      "en": "Change Cipher Spec tells the other side to start using the agreed cipher settings.",
+      "ar": "رسالة Change Cipher Spec بتخبر الطرف الثاني إنه يبدأ يستخدم إعدادات التشفير اللي اتفقوا عليها."
     },
     "sourceReferences": [
       {
@@ -1291,8 +1291,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "In the illustrated full legacy handshake, when does encrypted application data appear?",
-      "ar": "بالـ Handshake القديم الكامل المرسوم، متى بتظهر بيانات التطبيق المشفّرة؟"
+      "en": "In the full legacy SSL Handshake diagram, when do the sides send encrypted application data?",
+      "ar": "برسم الـ Handshake الكامل تبع SSL القديم، إمتى الطرفين ببعثوا بيانات التطبيق المشفّرة؟"
     },
     "options": [
       {
@@ -1326,8 +1326,8 @@
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "The diagram places encrypted data after both sides send Finished.",
-      "ar": "الرسم بحط البيانات المشفّرة بعد ما الطرفين يرسلوا Finished."
+      "en": "In the diagram, application data starts after both sides send Finished.",
+      "ar": "بالرسم، إرسال بيانات التطبيق ببدأ بعد ما الطرفين يبعثوا رسالة Finished."
     },
     "sourceReferences": [
       {
@@ -1347,8 +1347,8 @@
     "category": "theory",
     "difficulty": "easy",
     "text": {
-      "en": "What information does the legacy Alert layer convey?",
-      "ar": "شو المعلومات اللي بتنقلها طبقة Alert القديمة؟"
+      "en": "What information does an Alert carry in legacy SSL?",
+      "ar": "شو المعلومات اللي بيحملها تنبيه Alert في SSL القديم؟"
     },
     "options": [
       {
@@ -1382,8 +1382,8 @@
     ],
     "correctOptionId": "c",
     "explanation": {
-      "en": "The slide describes a severity, such as fatal, and a description of the alert.",
-      "ar": "السلايد بوصف درجة الخطورة، زي fatal، مع وصف للتنبيه."
+      "en": "An Alert gives its severity, such as Fatal, and describes what happened.",
+      "ar": "الـ Alert فيه درجة الخطورة، زي Fatal، ووصف للي صار."
     },
     "sourceReferences": [
       {
@@ -1403,8 +1403,8 @@
     "category": "theory",
     "difficulty": "hard",
     "text": {
-      "en": "How does the lecture describe the scope of a fatal alert on one legacy connection?",
-      "ar": "كيف بتوصف المحاضرة نطاق تأثير تنبيه fatal على اتصال قديم؟"
+      "en": "In legacy SSL, what happens to the affected connection and its session ID after a Fatal Alert?",
+      "ar": "بـ SSL القديم، شو بصير بالاتصال اللي وصله Fatal Alert وبالـ Session ID تبعه؟"
     },
     "options": [
       {
@@ -1431,15 +1431,15 @@
       {
         "id": "d",
         "text": {
-          "en": "End the affected connection and invalidate the ID. Existing connections in that session may continue.",
-          "ar": "ينهي الاتصال المتأثر وبيلغي المعرّف. الاتصالات القائمة بنفس الـSession ممكن تكمّل."
+          "en": "Close that connection and invalidate the session ID. Other open connections in the session can continue.",
+          "ar": "بسكّر هالاتصال وبيلغي الـ Session ID. باقي اتصالات الجلسة المفتوحة ممكن تكمّل."
         }
       }
     ],
     "correctOptionId": "d",
     "explanation": {
-      "en": "A fatal alert closes the affected connection immediately. Invalidating the session ID blocks new connections using it. Other already-established connections in that session may continue.",
-      "ar": "الـFatal Alert بسكّر الاتصال المتأثر فوراً. إلغاء Session ID بمنع فتح اتصالات جديدة باستخدامه. الاتصالات القائمة أصلاً بنفس الـSession ممكن تكمّل."
+      "en": "The affected connection closes right away. Its session ID can’t be used for new connections, but other connections already open in that session can continue.",
+      "ar": "الاتصال المتأثّر بسكّر فورًا. ما بتقدر تفتح اتصال جديد بنفس الـ Session ID، والاتصالات الثانية المفتوحة بنفس الجلسة ممكن تكمّل."
     },
     "sourceReferences": [
       {
@@ -1458,8 +1458,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "The server presents a certificate chain with no path to a trust anchor accepted by the client. Which check fails?",
-      "ar": "الـServer قدّم سلسلة شهادات وما في مسار لمرجع ثقة بعتمده الـClient. أي فحص بفشل؟"
+      "en": "The client can’t trace the server’s certificate chain back to a trusted CA. Which check fails?",
+      "ar": "الـ Client ما قدر يربط سلسلة شهادات السيرفر بجهة إصدار موثوقة. أي فحص بفشل؟"
     },
     "options": [
       {
@@ -1472,8 +1472,8 @@
       {
         "id": "b",
         "text": {
-          "en": "Establishing trust in the certificate issuer through the chain",
-          "ar": "إثبات الثقة بالجهة المصدّرة للشهادة من خلال السلسلة"
+          "en": "Checking whether the chain leads to an issuer the client trusts",
+          "ar": "فحص إذا سلسلة الشهادات بتوصّل لجهة إصدار موثوقة عند الـ Client"
         }
       },
       {
@@ -1493,8 +1493,8 @@
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "Slide 34 illustrates issuer trust. In a chain, an intermediate issuer can be validated through a path to a trust anchor the client accepts. Here that path is missing.",
-      "ar": "سلايد 34 بوضّح فحص الثقة بالجهة المصدّرة. بالسلسلة ممكن نتحقق من جهة وسيطة من خلال مسار لمرجع ثقة بعتمده الـClient. هون المسار مش موجود."
+      "en": "The client checks whether the certificate chain leads to a CA it trusts. Here it doesn’t.",
+      "ar": "الـ Client بفحص إذا سلسلة الشهادات بتوصّل لجهة إصدار بثق فيها. بهالحالة ما بتوصّل."
     },
     "sourceReferences": [
       {
@@ -1514,8 +1514,8 @@
     "category": "theory",
     "difficulty": "medium",
     "text": {
-      "en": "In the lecture’s architecture, where do Alert messages go for record processing?",
-      "ar": "حسب معمارية المحاضرة، لوين بتروح رسائل Alert عشان تنعالج كـ Records؟"
+      "en": "In the legacy SSL diagram, which layer processes Alert messages as records?",
+      "ar": "برسم SSL القديم، أي طبقة بتعالج رسائل Alert على شكل Records؟"
     },
     "options": [
       {
@@ -1549,8 +1549,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The legacy SSL stack sends Alert messages to Record. When compression is negotiated, Record applies it to alerts as it does to other content.",
-      "ar": "ببنية SSL القديمة، رسائل Alert بتنرسل لطبقة Record. إذا الطرفين اتفقوا على الضغط، طبقة Record بتطبقه على التنبيهات زي باقي المحتوى."
+      "en": "Alert messages go to the SSL Record layer. If the sides agreed to compression, Record compresses alerts like other content.",
+      "ar": "رسائل Alert بتروح لطبقة SSL Record. إذا الطرفين اتفقوا على الضغط، بتضغط التنبيهات زي باقي المحتوى."
     },
     "sourceReferences": [
       {
@@ -1571,43 +1571,43 @@
     "category": "python",
     "difficulty": "medium",
     "text": {
-      "en": "What does the plain client’s AF_INET and SOCK_STREAM choice indicate in this example?",
-      "ar": "شو بيدل اختيار AF_INET وSOCK_STREAM بالـ Plain Client بهالمثال؟"
+      "en": "In the plain TCP client, what kind of socket do AF_INET and SOCK_STREAM create?",
+      "ar": "بكود Plain TCP Client، شو نوع الـ Socket اللي بعملوه AF_INET وSOCK_STREAM؟"
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "An IPv6 stream socket",
-          "ar": "Socket تدفق على IPv6"
+          "en": "IPv6 stream socket",
+          "ar": "Socket من نوع Stream على IPv6"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "An IPv6 datagram socket",
-          "ar": "سوكِت IPv6 من نوع datagram"
+          "en": "IPv6 datagram socket",
+          "ar": "Socket من نوع Datagram على IPv6"
         }
       },
       {
         "id": "c",
         "text": {
-          "en": "An IPv4 stream socket",
-          "ar": "Socket تدفق على IPv4"
+          "en": "IPv4 stream socket",
+          "ar": "Socket من نوع Stream على IPv4"
         }
       },
       {
         "id": "d",
         "text": {
-          "en": "An IPv4 datagram socket",
-          "ar": "Socket حزم منفصلة على IPv4"
+          "en": "IPv4 datagram socket",
+          "ar": "Socket من نوع Datagram على IPv4"
         }
       }
     ],
     "correctOptionId": "c",
     "explanation": {
-      "en": "The client creates an IPv4 stream socket for its TCP connection.",
-      "ar": "الـ Client بعمل Socket تدفق على IPv4 لاتصال TCP."
+      "en": "AF_INET means IPv4, and SOCK_STREAM means a stream socket. The client uses it for TCP.",
+      "ar": "AF_INET معناها IPv4، وSOCK_STREAM معناها Socket من نوع Stream. الـ Client بستخدمها لاتصال TCP."
     },
     "sourceReferences": [
       {
@@ -1626,8 +1626,8 @@
     "category": "python",
     "difficulty": "medium",
     "text": {
-      "en": "Which object receives the message and sends the reply in the plain server?",
-      "ar": "أي كائن بستقبل الرسالة وببعث الرد بالـ Plain Server؟"
+      "en": "In the plain TCP server code, which object receives the message and sends the reply?",
+      "ar": "بكود Plain TCP Server، أي كائن بستقبل الرسالة وببعث الرد؟"
     },
     "options": [
       {
@@ -1661,8 +1661,8 @@
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "The socket named server listens. Its accept() call returns conn, the socket that receives the message and sends the reply.",
-      "ar": "السوكِت اللي اسمها server بتستنى الاتصالات. الدالة accept() بترجّع conn، وهي السوكِت اللي بتستقبل الرسالة وبتبعت الرد."
+      "en": "The server socket listens for connections. The conn socket returned by accept() receives the message and sends the reply.",
+      "ar": "الـ Socket اللي اسمها server بتستنى الاتصالات. أما conn اللي بترجّعها accept() فهي اللي بتستقبل الرسالة وبتبعث الرد."
     },
     "sourceReferences": [
       {
@@ -1683,8 +1683,8 @@
     "category": "python",
     "difficulty": "easy",
     "text": {
-      "en": "What converts the plain client’s message string into bytes for transmission?",
-      "ar": "شو بحوّل نص رسالة الـ Plain Client لبايتات قبل الإرسال؟"
+      "en": "In the plain TCP client, what turns the message text into bytes before sending it?",
+      "ar": "بكود Plain TCP Client، شو بحوّل نص الرسالة لبايتات قبل الإرسال؟"
     },
     "options": [
       {
@@ -1718,8 +1718,8 @@
     ],
     "correctOptionId": "c",
     "explanation": {
-      "en": "The argument to sendall is the byte representation returned by encode.",
-      "ar": "القيمة الممررة لـ sendall هي البايتات اللي برجعها encode."
+      "en": "message.encode() returns the bytes. The client passes them to sendall().",
+      "ar": "الدالة message.encode() بترجّع البايتات، والـ Client بمرّرها لـ sendall()."
     },
     "sourceReferences": [
       {
@@ -1739,8 +1739,8 @@
     "category": "python",
     "difficulty": "medium",
     "text": {
-      "en": "Which argument specifies the trust file in the TLS client context?",
-      "ar": "أي وسيط بحدد ملف الثقة بسياق الـ TLS Client؟"
+      "en": "In the TLS client code, which argument tells the client which file to trust when checking the server certificate?",
+      "ar": "بكود TLS Client، أي وسيط بحدد الملف اللي بعتمد عليه الـ Client لما يفحص شهادة السيرفر؟"
     },
     "options": [
       {
@@ -1774,8 +1774,8 @@
     ],
     "correctOptionId": "c",
     "explanation": {
-      "en": "The client initializes a server-authentication context with server.crt as its CA file.",
-      "ar": "الـ Client بجهز سياق للتحقق من هوية الـ Server، وبستخدم server.crt كملف الثقة."
+      "en": "The client passes server.crt as cafile when it sets up the TLS context to verify the server.",
+      "ar": "الـ Client بمرّر server.crt بالوسيط cafile وهو بجهّز إعدادات TLS للتحقق من السيرفر."
     },
     "sourceReferences": [
       {
@@ -1797,8 +1797,8 @@
     "category": "python",
     "difficulty": "easy",
     "text": {
-      "en": "What pair of files does the secure server load as its certificate and private key, respectively?",
-      "ar": "أي ملفين الـ TLS Server بحمّلهم للشهادة والمفتاح الخاص بالترتيب؟"
+      "en": "Which files does the TLS server load for its certificate and private key, in that order?",
+      "ar": "أي ملف بتحميله TLS Server للشهادة، وأي ملف للمفتاح الخاص، بالترتيب؟"
     },
     "options": [
       {
@@ -1832,8 +1832,8 @@
     ],
     "correctOptionId": "c",
     "explanation": {
-      "en": "load_cert_chain assigns server.crt to certfile and server.key to keyfile.",
-      "ar": "load_cert_chain بيمرر server.crt لـ certfile وserver.key لـ keyfile."
+      "en": "In load_cert_chain(), certfile is server.crt and keyfile is server.key.",
+      "ar": "بدالة load_cert_chain()، ملف الشهادة certfile هو server.crt، وملف المفتاح الخاص keyfile هو server.key."
     },
     "sourceReferences": [
       {
@@ -1855,8 +1855,8 @@
     "category": "python",
     "difficulty": "medium",
     "text": {
-      "en": "Which operation follows TCP setup in both secure scripts?",
-      "ar": "أي عملية بتيجي بعد إنشاء اتصال TCP بالنسختين الآمنتين؟"
+      "en": "After the TCP connection is set up, which step do both TLS scripts take?",
+      "ar": "بعد ما ينفتح اتصال TCP، شو الخطوة المشتركة بين كود TLS Client وكود TLS Server؟"
     },
     "options": [
       {
@@ -1883,15 +1883,15 @@
       {
         "id": "d",
         "text": {
-          "en": "Wrap the connected socket using the TLS context.",
-          "ar": "يغلّف السوكِت المتصلة باستخدام TLS context."
+          "en": "Use the TLS context to wrap the connected socket.",
+          "ar": "يستخدم إعدادات TLS عشان يغلّف الـ Socket المتصلة."
         }
       }
     ],
     "correctOptionId": "d",
     "explanation": {
-      "en": "The client wraps the socket from create_connection and the server wraps conn from accept.",
-      "ar": "الـ Client بغلّف الـ Socket اللي رجع من create_connection، والـ Server بغلّف conn اللي رجع من accept."
+      "en": "Both sides use wrap_socket() on the connected socket. The client gets it from create_connection() and the server gets it from accept().",
+      "ar": "الطرفين بستخدموا wrap_socket() على الـ Socket المتصلة. عند الـ Client بترجع من create_connection()، وعند السيرفر بترجع من accept()."
     },
     "sourceReferences": [
       {
@@ -1922,8 +1922,8 @@
     "category": "wireshark",
     "difficulty": "easy",
     "text": {
-      "en": "Why does the Secure TLS capture also contain rows labeled TCP?",
-      "ar": "ليش بلقطة Secure TLS في سطور مكتوب عليها TCP كمان؟"
+      "en": "Why does the secure TLS capture include rows marked TCP?",
+      "ar": "ليش في صفوف مكتوب عليها TCP بلقطة اتصال TLS؟"
     },
     "options": [
       {
@@ -1957,8 +1957,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Frames 1–3 establish the TCP connection before the Client Hello in frame 4. The server code wraps the accepted TCP socket with TLS.",
-      "ar": "الفريمات 1–3 بتنشئ اتصال TCP قبل Client Hello بالفريم 4. كود الـServer بغلّف سوكِت TCP المقبولة باستخدام TLS."
+      "en": "Frames 1–3 set up TCP. The TLS Client Hello appears in frame 4. In the server code, TLS uses the TCP socket returned by accept().",
+      "ar": "أول ثلاث فريمات بفتحوا اتصال TCP. رسالة TLS Client Hello بتظهر بالفريم الرابع. وبكود السيرفر، TLS بستخدم الـ Socket اللي بترجعها accept()."
     },
     "image": "assets/tls13-capture.png",
     "imageAlt": {
@@ -1995,7 +1995,7 @@
     "category": "wireshark",
     "difficulty": "easy",
     "text": {
-      "en": "Which TLS version is shown in the Protocol column for the secure exchange?",
+      "en": "What TLS version does the Protocol column show for the secure exchange?",
       "ar": "أي إصدار TLS ظاهر بعمود Protocol للاتصال الآمن؟"
     },
     "options": [
@@ -2030,8 +2030,8 @@
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "The TLS rows are labeled TLSv1.3 in the Protocol column.",
-      "ar": "سطور TLS مكتوب عليها TLSv1.3 بعمود Protocol."
+      "en": "The TLS rows show TLSv1.3 in the Protocol column.",
+      "ar": "صفوف TLS بعمود Protocol مكتوب عليها TLSv1.3."
     },
     "image": "assets/tls13-capture.png",
     "imageAlt": {
@@ -2052,8 +2052,8 @@
     "category": "wireshark",
     "difficulty": "easy",
     "text": {
-      "en": "What can you tell from the Application Data label in the TLS capture?",
-      "ar": "شو بتقدر تعرف من كلمة Application Data بلقطة TLS؟"
+      "en": "In this TLS capture, what does the Application Data label tell you about what you can read in the screenshot?",
+      "ar": "بلقطة TLS، لما تشوف Application Data، شو بتقدر تقرأ من الصورة؟"
     },
     "options": [
       {
@@ -2073,8 +2073,8 @@
       {
         "id": "c",
         "text": {
-          "en": "Wireshark shows the record label, but the protected content is not readable in the screenshot.",
-          "ar": "Wireshark بفرجي اسم الـ Record، بس المحتوى المشفّر مش مقروء بالصورة."
+          "en": "You can read the outer record label. The protected contents aren’t visible here.",
+          "ar": "بتقدر تقرأ التسمية الخارجية للـ Record. المحتوى المحمي مش ظاهر بالصورة."
         }
       },
       {
@@ -2087,8 +2087,8 @@
     ],
     "correctOptionId": "c",
     "explanation": {
-      "en": "In TLS 1.3, Application Data can be the outer label for protected handshake messages, alerts or application bytes. Wireshark shows the outer labels in frames 6 and 8. The bytes pane shows frame 1, the TCP SYN.",
-      "ar": "بـTLS 1.3 ممكن Application Data تكون التسمية الخارجية لرسائل Handshake أو تنبيهات أو بايتات تطبيق محمية. Wireshark بعرِض التسميات الخارجية بالفريمين 6 و8. لوحة البايتات بتعرض الفريم 1، وهو TCP SYN."
+      "en": "Frames 6 and 8 show the outer label Application Data. The screenshot doesn’t show the protected contents. The bytes pane shows the selected TCP SYN, frame 1.",
+      "ar": "بالفريم 6 والفريم 8 بتشوف التسمية الخارجية Application Data. المحتوى المحمي مش ظاهر بالصورة. لوحة البايتات بتعرض الفريم المحدد، وهو TCP SYN بالفريم الأول."
     },
     "image": "assets/tls13-capture.png",
     "imageAlt": {
@@ -2113,43 +2113,43 @@
     "category": "theory",
     "difficulty": "hard",
     "text": {
-      "en": "A peer copies the public certificate in the lecture’s example but lacks the corresponding private key. Which part of the simplified exchange can it reproduce?",
-      "ar": "طرف نسخ الشهادة العامة بمثال المحاضرة بس ما معه المفتاح الخاص المقابل. أي جزء من التبادل المبسّط بقدر يعمله؟"
+      "en": "A peer copies the public certificate from the example but doesn’t have the matching private key. Which part of the exchange can it still do?",
+      "ar": "طرف نسخ الشهادة العامة بالمثال وما معه المفتاح الخاص المقابل. شو الجزء اللي لسه بقدر يعمله من التبادل؟"
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "Present the certificate, but not generate the matching proof.",
-          "ar": "يقدّم الشهادة، بس ما بقدر يولّد الإثبات المطابق."
+          "en": "Show the certificate only.",
+          "ar": "يعرض الشهادة بس."
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "Generate the matching proof, but not present the certificate.",
-          "ar": "يولّد الإثبات المطابق، بس ما بقدر يقدّم الشهادة."
+          "en": "Produce the matching proof only.",
+          "ar": "يولّد الإثبات المطابق بس."
         }
       },
       {
         "id": "c",
         "text": {
-          "en": "Present the certificate and generate the matching proof.",
-          "ar": "يقدّم الشهادة ويولّد الإثبات المطابق."
+          "en": "Show the certificate and produce the matching proof.",
+          "ar": "يعرض الشهادة ويولّد الإثبات المطابق."
         }
       },
       {
         "id": "d",
         "text": {
-          "en": "Neither present the certificate nor generate the matching proof.",
-          "ar": "ما بقدر يقدّم الشهادة ولا يولّد الإثبات المطابق."
+          "en": "It can do neither part.",
+          "ar": "ما بقدر يعمل أي خطوة من الثنتين."
         }
       }
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The certificate contains the public key and can be presented separately. The proof in the example requires the corresponding private key.",
-      "ar": "الشهادة فيها المفتاح العام وممكن تقديمها بشكل منفصل. الإثبات بالمثال بده المفتاح الخاص المقابل."
+      "en": "The peer can show the certificate it copied. It needs the matching private key to produce the proof described in the example.",
+      "ar": "الطرف بقدر يعرض الشهادة اللي نسخها. عشان يولّد الإثبات اللي بالمثال، لازم يكون معه المفتاح الخاص المقابل."
     },
     "sourceReferences": [
       {
@@ -2170,8 +2170,8 @@
     "category": "theory",
     "difficulty": "hard",
     "text": {
-      "en": "A legacy client offers suites X and Y, and the server supports Y and Z. Which selection can the server return if it accepts the offer?",
-      "ar": "Client قديم عرض X وY، والـServer بدعم Y وZ. أي اختيار بقدر الـServer يرجّع إذا قبل العرض؟"
+      "en": "In legacy SSL, the client offers cipher suites X and Y. The server supports Y and Z. Which choice can the server send back if it accepts?",
+      "ar": "بـ SSL القديم، الـ Client بعرض Cipher Suites اسمهم X وY. السيرفر بدعم Y وZ. إذا السيرفر قبل العرض، شو بقدر يختار؟"
     },
     "options": [
       {
@@ -2205,8 +2205,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Server Hello selects one suite supported by both peers. Y is the only shared option in this scenario.",
-      "ar": "Server Hello بتحدد Cipher Suite واحدة بدعمها الطرفين. Y هي الخيار المشترك الوحيد بهالحالة."
+      "en": "Server Hello names one cipher suite that both sides support. Here the only shared suite is Y.",
+      "ar": "رسالة Server Hello بتحدد Cipher Suite واحدة بدعمها الطرفين. هون الخيار المشترك الوحيد هو Y."
     },
     "sourceReferences": [
       {
@@ -2227,8 +2227,8 @@
     "category": "wireshark",
     "difficulty": "easy",
     "text": {
-      "en": "Which flags appear in order in the first three rows of the plain capture?",
-      "ar": "شو ترتيب الأعلام بأول ثلاث صفوف بلقطة Plain TCP؟"
+      "en": "Which TCP flags appear in the first three rows of the plain capture, in order?",
+      "ar": "شو ترتيب الـ TCP Flags بأول ثلاث صفوف بلقطة Plain TCP؟"
     },
     "options": [
       {
@@ -2262,8 +2262,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The Info column shows SYN, then SYN with ACK, then ACK in frames 1, 2 and 3.",
-      "ar": "عمود Info ببيّن SYN وبعدين SYN مع ACK وبعدين ACK بالفريمات 1 و2 و3."
+      "en": "Look at the Info column. The first frame has SYN, the second has SYN and ACK, and the third has ACK.",
+      "ar": "شوف عمود Info. الفريم الأول فيه SYN، والثاني فيه SYN وACK، والثالث فيه ACK."
     },
     "sourceReferences": [
       {

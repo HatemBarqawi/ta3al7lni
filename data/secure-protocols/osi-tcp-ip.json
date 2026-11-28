@@ -6,8 +6,8 @@
     "category": "osi",
     "difficulty": "easy",
     "text": {
-      "en": "How many layers does the OSI reference model define?",
-      "ar": "كم طبقة في نموذج OSI المرجعي؟"
+      "en": "How many layers are in the OSI model?",
+      "ar": "كم طبقة في نموذج OSI؟"
     },
     "options": [
       {
@@ -41,8 +41,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The model divides network communication into seven layers, each with a specific function.",
-      "ar": "النموذج بقسّم الاتصال عبر الشبكة لسبع طبقات، وكل طبقة إلها وظيفة محددة."
+      "en": "OSI splits network communication into seven layers. Each layer has its own job.",
+      "ar": "نموذج OSI بقسّم الاتصال عبر الشبكة لسبع طبقات، وكل طبقة إلها وظيفة."
     },
     "sourceReferences": [
       {
@@ -61,22 +61,22 @@
     "category": "osi",
     "difficulty": "medium",
     "text": {
-      "en": "In which direction does a message travel through the OSI layers at its endpoints?",
-      "ar": "بأي اتجاه بتمشي الرسالة بين طبقات OSI عند المرسل والمستقبل؟"
+      "en": "How does data move through the OSI layers at the sender and receiver?",
+      "ar": "البيانات بتمشي لفوق ولا لتحت بطبقات OSI عند المرسل وعند الجهاز المستقبِل؟"
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "Down at the sender and up at the receiver",
-          "ar": "لتحت عند المرسل ولفوق عند المستقبل"
+          "en": "Down the sender’s layers, up the receiver’s",
+          "ar": "لتحت بطبقات المرسل ولفوق بطبقات الجهاز المستقبِل"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "Up at the sender and down at the receiver",
-          "ar": "لفوق عند المرسل ولتحت عند المستقبل"
+          "en": "Up the sender’s layers, down the receiver’s",
+          "ar": "لفوق بطبقات المرسل ولتحت بطبقات الجهاز المستقبِل"
         }
       },
       {
@@ -96,8 +96,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Data moves down through the source stack, crosses the network, then moves up through the destination stack.",
-      "ar": "البيانات بتنزل بين طبقات المرسل، وبتمر عبر الشبكة، وبعدين بتطلع بين طبقات المستقبل."
+      "en": "Data goes down the sender’s layers, crosses the network, then goes up the receiver’s layers.",
+      "ar": "البيانات بتنزل بطبقات المرسل، وبتمرّ عبر الشبكة، وبعدين بتطلع بطبقات الجهاز المستقبِل."
     },
     "sourceReferences": [
       {
@@ -116,8 +116,8 @@
     "category": "osi",
     "difficulty": "easy",
     "text": {
-      "en": "How can the OSI model help with troubleshooting?",
-      "ar": "كيف نموذج OSI بساعد بتشخيص مشاكل الشبكة؟"
+      "en": "How does the OSI model help you find a network problem?",
+      "ar": "كيف نموذج OSI بساعدك تحدد وين مشكلة الشبكة؟"
     },
     "options": [
       {
@@ -151,8 +151,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The layers let an operator narrow a problem to a particular set of network functions.",
-      "ar": "تقسيم الوظائف على طبقات بساعد مسؤول الشبكة يحصر سبب المشكلة بوظائف طبقة معيّنة."
+      "en": "The layers help you narrow the problem to a particular network function.",
+      "ar": "لما الوظائف تكون مقسّمة على طبقات، بيسهل تحدد بأي طبقة تدور عالمشكلة."
     },
     "sourceReferences": [
       {
@@ -171,22 +171,22 @@
     "category": "osi",
     "difficulty": "medium",
     "text": {
-      "en": "What does a sending host do during encapsulation?",
-      "ar": "شو بعمل الجهاز المرسل أثناء الـ Encapsulation؟"
+      "en": "What does the sender do during Encapsulation?",
+      "ar": "شو بعمل الجهاز المرسل بعملية Encapsulation؟"
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "Adds control information as data moves down the stack",
-          "ar": "بضيف معلومات تحكّم والبيانات نازلة بين الطبقات"
+          "en": "Adds control information as data moves down the layers",
+          "ar": "بضيف معلومات تحكّم والبيانات بتنزل بين الطبقات"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "Removes control information as data moves down the stack",
-          "ar": "بشيل معلومات التحكّم والبيانات نازلة بين الطبقات"
+          "en": "Removes control information as data moves down the layers",
+          "ar": "بشيل معلومات التحكّم والبيانات بتنزل بين الطبقات"
         }
       },
       {
@@ -206,8 +206,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Each sending layer can add information that its counterpart at the destination can interpret and remove.",
-      "ar": "كل طبقة عند المرسل بتقدر تضيف معلومات بتقرأها وبتشيلها الطبقة المقابلة عند المستقبل."
+      "en": "As data moves down the layers, each layer can add control information. The matching layer at the receiver reads and removes it.",
+      "ar": "والبيانات نازلة بين الطبقات، كل طبقة ممكن تضيف معلومات تحكّم. الطبقة المقابلة عند المستقبِل بتقراها وبتشيلها."
     },
     "sourceReferences": [
       {
@@ -227,8 +227,8 @@
     "category": "osi",
     "difficulty": "medium",
     "text": {
-      "en": "Which OSI layer accounts for the different signaling used by fiber and UTP?",
-      "ar": "أي طبقة في OSI بتتعامل مع اختلاف الإشارة بين الفايبر وكيبل UTP؟"
+      "en": "Which OSI layer handles how bits are sent over fiber or UTP cable?",
+      "ar": "أي طبقة بـ OSI بتحدد كيف تنرسل البتّات على الفايبر أو كيبل UTP؟"
     },
     "options": [
       {
@@ -262,8 +262,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The Physical layer represents binary information using signals suited to the medium, such as light patterns on fiber.",
-      "ar": "طبقة Physical بتمثّل البتّات بإشارة تناسب الوسط، زي أنماط الضوء على الفايبر."
+      "en": "The Physical layer turns bits into signals that suit the medium, such as light signals on fiber.",
+      "ar": "طبقة Physical بتحوّل البتّات لإشارات بتناسب وسيلة النقل، زي إشارات الضوء بالفايبر."
     },
     "sourceReferences": [
       {
@@ -282,22 +282,22 @@
     "category": "osi",
     "difficulty": "medium",
     "text": {
-      "en": "For an IP packet carried in an Ethernet frame, which address types belong to the Data Link and Network layers?",
-      "ar": "لما حزمة IP تكون داخل فريم Ethernet، شو أنواع العناوين اللي بتستخدمها طبقتا Data Link وNetwork؟"
+      "en": "An IP packet is inside an Ethernet frame. Which addresses do the Data Link and Network layers use?",
+      "ar": "حزمة IP جوّا فريم Ethernet. شو نوع العناوين بطبقة Data Link وشو نوعها بطبقة Network؟"
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "Data Link uses MAC addresses and Network uses IP addresses",
-          "ar": "Data Link بتستخدم MAC وNetwork بتستخدم IP"
+          "en": "MAC at Data Link, IP at Network",
+          "ar": "عناوين MAC بطبقة Data Link، وعناوين IP بطبقة Network"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "Data Link uses IP addresses and Network uses MAC addresses",
-          "ar": "Data Link بتستخدم IP وNetwork بتستخدم MAC"
+          "en": "IP at Data Link, MAC at Network",
+          "ar": "عناوين IP بطبقة Data Link، وعناوين MAC بطبقة Network"
         }
       },
       {
@@ -317,8 +317,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "In this Ethernet/IP example, the Ethernet frame header carries source and destination MAC addresses. The IP packet header carries source and destination IP addresses.",
-      "ar": "بمثال Ethernet مع IP، هيدر فريم Ethernet فيه عناوين MAC للمصدر والوجهة. هيدر حزمة IP فيه عناوين IP للمصدر والوجهة."
+      "en": "The Ethernet frame header has the source and destination MAC addresses. The IP packet header has the source and destination IP addresses.",
+      "ar": "هيدر فريم Ethernet فيه عناوين MAC للمصدر والوجهة. هيدر حزمة IP فيه عناوين IP للمصدر والوجهة."
     },
     "sourceReferences": [
       {
@@ -338,8 +338,8 @@
     "category": "osi",
     "difficulty": "easy",
     "text": {
-      "en": "Which OSI layer selects a route between source and destination networks?",
-      "ar": "أي طبقة في OSI بتختار مسار بين شبكة المصدر وشبكة الوجهة؟"
+      "en": "Which OSI layer chooses a route between networks?",
+      "ar": "أي طبقة بـ OSI بتختار مسار بين الشبكات؟"
     },
     "options": [
       {
@@ -373,8 +373,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Routing across networks is a Network layer function.",
-      "ar": "اختيار المسار بين الشبكات من وظائف طبقة Network."
+      "en": "The Network layer routes packets between networks.",
+      "ar": "طبقة Network بتوجّه الحزم بين الشبكات."
     },
     "sourceReferences": [
       {
@@ -394,8 +394,8 @@
     "category": "osi",
     "difficulty": "easy",
     "text": {
-      "en": "Which pairing matches the chapter’s connection setup comparison?",
-      "ar": "أي زوج بطابق مقارنة الشابتر لطريقة إنشاء الاتصال؟"
+      "en": "Which statement correctly describes how TCP and UDP send data?",
+      "ar": "أي جملة بتوصف طريقة إرسال البيانات بـ TCP وUDP صح؟"
     },
     "options": [
       {
@@ -429,8 +429,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "UDP is the connectionless Transport protocol in the comparison. TCP establishes a connection before sending data.",
-      "ar": "UDP هو بروتوكول النقل بدون اتصال بالمقارنة. TCP بنشئ اتصال قبل ما يرسل البيانات."
+      "en": "TCP is connection-oriented. It sets up a connection before sending data. UDP is connectionless.",
+      "ar": "TCP بيفتح اتصال قبل ما يبعث البيانات، عشان هيك بنسميه Connection-oriented. أما UDP فبيبعث بدون اتصال مسبق، يعني Connectionless."
     },
     "sourceReferences": [
       {
@@ -450,8 +450,8 @@
     "category": "osi",
     "difficulty": "medium",
     "text": {
-      "en": "Why are sequence numbers assigned to segments in the chapter’s connection-oriented example?",
-      "ar": "ليش بنعطي الـ Segments أرقام تسلسلية بمثال النقل المعتمد على الاتصال؟"
+      "en": "Why are segments given sequence numbers in the chapter’s connection-oriented example?",
+      "ar": "بمثال النقل القائم على اتصال، ليش بنعطي كل Segment رقم تسلسلي؟"
     },
     "options": [
       {
@@ -485,8 +485,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Sequence numbers give the receiver the ordering information required for reassembly.",
-      "ar": "الأرقام التسلسلية بتعطي المستقبل الترتيب اللي بحتاجه عشان يعيد تجميع البيانات."
+      "en": "The numbers tell the receiver what order to put the pieces back in.",
+      "ar": "الأرقام بتدلّ الجهاز المستقبِل على ترتيب الأجزاء عشان يرجّع يجمعها صح."
     },
     "sourceReferences": [
       {
@@ -505,8 +505,8 @@
     "category": "osi",
     "difficulty": "easy",
     "text": {
-      "en": "Which OSI layer establishes, maintains, and terminates sessions?",
-      "ar": "أي طبقة في OSI بتنشئ الـ Sessions وبتحافظ عليها وبتنهيها؟"
+      "en": "Which OSI layer starts, manages, and ends sessions?",
+      "ar": "أي طبقة بـ OSI بتفتح الجلسات وبتديرها وبتسكّرها؟"
     },
     "options": [
       {
@@ -540,8 +540,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The Session layer manages the session lifecycle and can attempt recovery after an interruption.",
-      "ar": "طبقة Session بتدير الجلسة من بدايتها لنهايتها، وممكن تحاول ترجعها إذا انقطعت."
+      "en": "The Session layer manages the session from start to finish. It can try to restore it if it drops.",
+      "ar": "طبقة Session بتدير الجلسة من أولها لآخرها. وإذا انقطعت، ممكن تحاول ترجعها."
     },
     "sourceReferences": [
       {
@@ -560,8 +560,8 @@
     "category": "osi",
     "difficulty": "medium",
     "text": {
-      "en": "Which OSI layer translates between different data encodings?",
-      "ar": "أي طبقة في OSI بتحوّل البيانات بين طرق ترميز مختلفة؟"
+      "en": "Which OSI layer converts data between encodings?",
+      "ar": "أي طبقة بـ OSI بتحوّل البيانات من ترميز لترميز؟"
     },
     "options": [
       {
@@ -595,8 +595,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The Presentation layer handles data format translation, allowing systems with different encodings to exchange information.",
-      "ar": "طبقة Presentation بتحوّل صيغ البيانات عشان الأنظمة اللي بتستخدم ترميز مختلف تقدر تتبادل المعلومات."
+      "en": "The Presentation layer translates data so systems with different encodings can exchange it.",
+      "ar": "طبقة Presentation بتحوّل صيغة البيانات عشان الأجهزة اللي بتستخدم ترميزات مختلفة تقدر تتبادلها."
     },
     "sourceReferences": [
       {
@@ -616,8 +616,8 @@
     "category": "osi",
     "difficulty": "easy",
     "text": {
-      "en": "Which OSI layer provides services such as remote file access and mail forwarding?",
-      "ar": "أي طبقة في OSI بتوفّر خدمات زي الوصول للملفات عن بُعد وتمرير البريد؟"
+      "en": "Which OSI layer offers remote file access and mail forwarding?",
+      "ar": "أي طبقة بـ OSI بتوفر خدمات زي الوصول لملفات عن بُعد وتمرير الإيميلات؟"
     },
     "options": [
       {
@@ -651,8 +651,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Remote file access and mail forwarding are examples of network services exposed by the Application layer.",
-      "ar": "الوصول للملفات عن بُعد وتمرير البريد مثالين على خدمات الشبكة اللي بتوفّرها طبقة Application."
+      "en": "The Application layer makes these network services available to applications.",
+      "ar": "طبقة Application بتوفّر هاي الخدمات للتطبيقات عبر الشبكة."
     },
     "sourceReferences": [
       {
@@ -672,8 +672,8 @@
     "category": "tcp-ip",
     "difficulty": "medium",
     "text": {
-      "en": "What is the chapter’s TCP/IP layer order from top to bottom?",
-      "ar": "شو ترتيب طبقات TCP/IP من فوق لتحت حسب الشابتر؟"
+      "en": "In the chapter’s TCP/IP model, how are the layers ordered from top to bottom?",
+      "ar": "حسب الشابتر، شو ترتيب طبقات TCP/IP من فوق لتحت؟"
     },
     "options": [
       {
@@ -707,8 +707,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Application data goes to Transport, then Network, then the Network Interface in the four-layer model shown.",
-      "ar": "بالنموذج المعروض، بيانات التطبيق بتروح من Application لـ Transport، بعدها Network، وبالأخير Network Interface."
+      "en": "Data goes from Application to Transport, then Network, then Network Interface.",
+      "ar": "البيانات بتروح من Application لـ Transport، بعدها Network، وآخر إشي Network Interface."
     },
     "sourceReferences": [
       {
@@ -728,8 +728,8 @@
     "category": "tcp-ip",
     "difficulty": "medium",
     "text": {
-      "en": "What helps the operating system distinguish traffic for different application services in the TCP/IP overview?",
-      "ar": "حسب شرح TCP/IP، شو بساعد نظام التشغيل يميّز حركة البيانات لخدمات تطبيق مختلفة؟"
+      "en": "What lets the operating system tell the traffic for different services apart?",
+      "ar": "شو بيساعد نظام التشغيل يفرّق بين بيانات خدمات مختلفة؟"
     },
     "options": [
       {
@@ -763,8 +763,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The chapter describes ports as software-managed, numbered connection points used to distinguish traffic for different services.",
-      "ar": "الشابتر بشرح إن البورتات نقاط اتصال مرقّمة بديرها نظام التشغيل عشان يميّز حركة البيانات لخدمات مختلفة."
+      "en": "Ports are numbered points managed by the operating system. The port number helps identify the service the traffic is for.",
+      "ar": "البورتات نقاط إلها أرقام وبيديرها نظام التشغيل. رقم البورت بيساعده يعرف البيانات لأي خدمة."
     },
     "sourceReferences": [
       {
@@ -784,8 +784,8 @@
     "category": "tcp-ip",
     "difficulty": "easy",
     "text": {
-      "en": "Which pair gives the chapter’s default TCP ports for ordinary web traffic and protected web traffic, in that order?",
-      "ar": "أي زوج بعطي منافذ TCP الافتراضية بالشابتر لتصفّح الويب العادي وبعدين المحمي، بالترتيب؟"
+      "en": "What are the default TCP ports for HTTP and HTTPS, in that order?",
+      "ar": "شو أرقام بورتات TCP الافتراضية لـ HTTP وبعدين HTTPS؟"
     },
     "options": [
       {
@@ -819,8 +819,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The chapter lists TCP port 80 for HTTP and TCP port 443 for HTTPS.",
-      "ar": "الشابتر بذكر TCP بورت 80 لـ HTTP وبورت 443 لـ HTTPS."
+      "en": "HTTP uses TCP port 80 by default. HTTPS uses TCP port 443 by default.",
+      "ar": "HTTP بستخدم بورت TCP رقم 80 افتراضيًا، وHTTPS بستخدم بورت TCP رقم 443."
     },
     "sourceReferences": [
       {
@@ -839,8 +839,8 @@
     "category": "tcp-ip",
     "difficulty": "medium",
     "text": {
-      "en": "Two devices should work against the same server-side mailbox. Which mail access protocol best fits that goal?",
-      "ar": "جهازين لازم يشتغلوا على نفس صندوق البريد الموجود على الـServer. أي بروتوكول للوصول للبريد أنسب لهالهدف؟"
+      "en": "You want two devices to access the same mailbox on the server. Which protocol is the best fit?",
+      "ar": "بدك تفتح نفس صندوق البريد الموجود عالسيرفر من جهازين. أي بروتوكول أنسب؟"
     },
     "options": [
       {
@@ -874,8 +874,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "IMAP is designed to access and synchronize a server-side mailbox. POP3 can leave message copies on the server, while SMTP handles mail transfer.",
-      "ar": "IMAP مصمم للوصول لصندوق البريد على الـServer ومزامنته. POP3 ممكن يترك نسخ من الرسائل على الـServer، وSMTP مسؤول عن نقل البريد."
+      "en": "IMAP lets both devices work with the mailbox on the server. POP3 is mainly for downloading mail, and SMTP handles mail transfer.",
+      "ar": "IMAP بخلّي الجهازين يتعاملوا مع نفس صندوق البريد عالسيرفر. POP3 بالأساس لتنزيل الرسائل، وSMTP لنقل البريد."
     },
     "sourceReferences": [
       {
@@ -895,8 +895,8 @@
     "category": "tcp-ip",
     "difficulty": "medium",
     "text": {
-      "en": "Which service can distribute IP address and subnet mask settings to many devices?",
-      "ar": "أي خدمة بتقدر توزّع إعدادات عنوان IP والـ Subnet Mask على عدد كبير من الأجهزة؟"
+      "en": "Which service can give many devices an IP address and subnet mask?",
+      "ar": "أي خدمة بتقدر تعطي أجهزة كثيرة عناوين IP وإعدادات Subnet Mask؟"
     },
     "options": [
       {
@@ -930,8 +930,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "DHCP provides host configuration, including IP addresses and subnet masks.",
-      "ar": "DHCP بيوفّر إعدادات الشبكة للأجهزة، ومنها عنوان IP والـ Subnet Mask."
+      "en": "DHCP gives devices network settings, including an IP address and subnet mask.",
+      "ar": "DHCP بعطي الأجهزة إعدادات الشبكة، ومنها عنوان IP والـ Subnet Mask."
     },
     "sourceReferences": [
       {
@@ -950,8 +950,8 @@
     "category": "tcp-ip",
     "difficulty": "easy",
     "text": {
-      "en": "Which protocol resolves a website name to its IP address?",
-      "ar": "أي بروتوكول بحوّل اسم موقع لعنوان IP؟"
+      "en": "Which protocol looks up the IP address for a website’s domain name?",
+      "ar": "أي بروتوكول بجيب عنوان IP من اسم النطاق تبع الموقع؟"
     },
     "options": [
       {
@@ -985,8 +985,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "DNS maps domain names to IP addresses so a user can reach a site by name.",
-      "ar": "DNS بربط أسماء النطاقات بعناوين IP عشان المستخدم يقدر يوصل للموقع باسمه."
+      "en": "DNS links domain names to IP addresses so you can use a site’s name to reach it.",
+      "ar": "DNS بربط أسماء النطاقات بعناوين IP عشان تقدر توصل للموقع باسمه."
     },
     "sourceReferences": [
       {
@@ -1005,8 +1005,8 @@
     "category": "osi",
     "difficulty": "medium",
     "text": {
-      "en": "At the receiver, which layer groups incoming bits into frames before handing the contents to the Network layer?",
-      "ar": "عند المستقبل، أي طبقة بتجمع البتات الواصلة على شكل فريمات قبل ما تسلّم المحتوى لطبقة Network؟"
+      "en": "At the receiver, which layer turns incoming bits into frames before passing the contents to Network?",
+      "ar": "عند الجهاز المستقبِل، أي طبقة بتجمّع البتّات بفريمات قبل ما تسلّم المحتوى لطبقة Network؟"
     },
     "options": [
       {
@@ -1040,8 +1040,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The Physical layer provides the bits, and Data Link interprets them as frames. Network handles the packet carried inside.",
-      "ar": "طبقة Physical بتسلّم البتات، وData Link بتفسّرها كفريمات. طبقة Network بتتعامل مع الحزمة الموجودة جوّا."
+      "en": "Physical passes up the bits. Data Link groups them into frames, and Network handles the packet inside.",
+      "ar": "طبقة Physical بتسلّم البتّات. طبقة Data Link بتجمّعها بفريمات، وطبقة Network بتتعامل مع الحزمة اللي جوّا الفريم."
     },
     "sourceReferences": [
       {
@@ -1062,8 +1062,8 @@
     "category": "osi",
     "difficulty": "medium",
     "text": {
-      "en": "In the chapter’s connection-oriented example, what should happen when receipt of sent data goes unacknowledged?",
-      "ar": "بمثال النقل القائم على اتصال بالشابتر، شو المفروض يصير لما البيانات المرسلة ما يوصل تأكيد استلامها؟"
+      "en": "In the chapter’s connection-oriented example, what does the sender do if it gets no acknowledgment for data it sent?",
+      "ar": "بمثال النقل القائم على اتصال، شو بعمل المرسل إذا ما وصله تأكيد استلام البيانات؟"
     },
     "options": [
       {
@@ -1090,15 +1090,15 @@
       {
         "id": "d",
         "text": {
-          "en": "Send the same data as a separate UDP exchange.",
-          "ar": "يبعث نفس البيانات بتبادل UDP منفصل."
+          "en": "Send the same data in a separate UDP exchange.",
+          "ar": "يبعث نفس البيانات بشكل منفصل باستخدام UDP."
         }
       }
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The chapter pairs acknowledgments with retransmission to recover from missing data. This is a recovery mechanism, and a connection can still fail.",
-      "ar": "الشابتر بربط تأكيدات الاستلام بإعادة الإرسال للتعافي من فقدان البيانات. هاي آلية تعافي، ولسه ممكن يفشل الاتصال."
+      "en": "The sender retransmits data that hasn’t been acknowledged.",
+      "ar": "المرسل بعيد إرسال البيانات اللي ما وصله تأكيد باستلامها."
     },
     "sourceReferences": [
       {
