@@ -12,38 +12,32 @@ export function shuffle(items, random = Math.random) {
 
 export function pool(questions, config) {
   return questions.filter(question => question.subjectId === config.subject
-    && (config.chapter === combinedScope || (question.chapterId === config.chapter
-      && config.categories.includes(question.category)
-      && (config.difficulty === 'mixed' || question.difficulty === config.difficulty))));
+    && (config.chapter === combinedScope || question.chapterId === config.chapter)
+    && (!config.category || question.category === config.category));
 }
 
-export function createSession(questions, mode, count, minutes, now = Date.now(), random = Math.random) {
+export function createSession(questions, count, now = Date.now(), random = Math.random) {
   return {
-    mode, started: now, deadline: mode === 'exam' && minutes > 0 ? now + minutes * 60000 : null,
+    mode: 'practice', started: now, deadline: null,
     index: 0, entries: shuffle(questions, random).slice(0, count).map(question => ({
       id: question.id, order: shuffle(question.options.map(option => option.id), random),
-      selected: null, checked: false, flagged: false
+      selected: null, checked: false
     }))
   };
 }
 
-export function remaining(session, now = Date.now()) {
-  return session.deadline === null ? null : Math.max(0, Math.ceil((session.deadline - now) / 1000));
-}
-
 export function score(session, bank, now = Date.now()) {
   const items = session.entries.map(entry => {
-    const selected = session.mode === 'practice' && !entry.checked ? null : entry.selected;
+    const selected = entry.checked ? entry.selected : null;
     const outcome = selected === null ? 'unanswered' : selected === bank.get(entry.id).correctOptionId ? 'correct' : 'incorrect';
     return { id: entry.id, selected, outcome };
   });
   const counts = { correct: 0, incorrect: 0, unanswered: 0 };
   for (const item of items) counts[item.outcome]++;
-  const ended = session.deadline === null ? now : Math.min(now, session.deadline);
   return {
-    mode: session.mode, ended, items, ...counts,
+    mode: session.mode, ended: now, items, ...counts,
     percent: items.length ? Math.round(counts.correct / items.length * 100) : 0,
-    seconds: Math.max(0, Math.floor((ended - session.started) / 1000))
+    seconds: Math.max(0, Math.floor((now - session.started) / 1000))
   };
 }
 
@@ -69,10 +63,11 @@ export function breakdown(result, bank, field) {
 }
 
 export function validSession(session, bank) {
-  return Boolean(session && ['practice', 'exam'].includes(session.mode)
-    && Number.isFinite(session.started) && (session.deadline === null || Number.isFinite(session.deadline))
+  return Boolean(session && session.mode === 'practice'
+    && Number.isFinite(session.started) && session.deadline === null
     && Array.isArray(session.entries) && session.entries.length
     && Number.isInteger(session.index) && session.index >= 0 && session.index < session.entries.length
+    && new Set(session.entries.map(entry => entry?.id)).size === session.entries.length
     && session.entries.every(entry => {
       const question = bank.get(entry?.id);
       if (!question || !Array.isArray(entry.order)) return false;
@@ -80,6 +75,6 @@ export function validSession(session, bank) {
       return entry.order.length === ids.length && new Set(entry.order).size === ids.length
         && entry.order.every(id => ids.includes(id))
         && (entry.selected === null || ids.includes(entry.selected))
-        && typeof entry.checked === 'boolean' && typeof entry.flagged === 'boolean';
+        && typeof entry.checked === 'boolean' && (!entry.checked || entry.selected !== null);
     }));
 }

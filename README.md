@@ -2,7 +2,16 @@
 
 تعال حلني · دارس منيح؟ خلينا نشوف.
 
-A free bilingual quiz bank for university students. TLS / SSL covers legacy SSL theory, the plain TCP and TLS Python examples, and two supplied Wireshark screenshots. OSI and TCP/IP covers layers, encapsulation, and protocol roles from the lecture. Each question includes an explanation and references to the course material.
+A free bilingual practice bank for university students with 60 questions from two chapters. Each question includes an explanation and references to the course material.
+
+| Coverage | Questions | Source |
+| --- | ---: | --- |
+| Legacy SSL theory | 30 | `CH 3 - SSL.pdf`, 47 slides |
+| OSI and TCP/IP | 20 | `Ch 2- OSI and TCP-IP.pdf`, 55 slides |
+| Python | 6 | Four supplied screenshots of the plain TCP and TLS client and server scripts |
+| Wireshark | 4 | Two supplied screenshots of the plain TCP and TLS exchanges |
+
+The questions focus on protocol roles, layering, certificate verification, the handshake, and the supplied project examples. The original lecture PDFs and Python screenshots are kept outside the published project.
 
 ## Run locally
 
@@ -16,22 +25,20 @@ Open [the local site](http://127.0.0.1:8080). To use another port, pass it as an
 
 ## Study flow
 
-Pick a subject and chapter, then follow the three setup steps for category, mode, and question count. Back navigation preserves your choices. Advanced settings include difficulty, custom category selection, and a timer for exam mode. The question counts include 10, 20, or 30 when the filtered pool supports that size, alongside an All option.
+Choose both chapters or one chapter. Use the category selector to focus on a topic within one chapter. Start with the full selection or pick a shorter set when available. Questions and answer choices are shuffled.
 
-Choose Combined Exam in the chapter menu to take an untimed exam with every question from both chapters.
+- Check each answer for immediate feedback, an explanation, and course references.
+- Results include a breakdown by category and difficulty, answer review, and a retry for incorrect answers. Correct retries clear active mistakes while preserving past scores.
+- Use Exit quiz to save your place, return to the question, or discard the unfinished attempt. Language, theme, and progress are stored in this browser. Reset progress keeps language and theme.
 
-- Practice shows explanations and course references as you check each answer.
-- Exam lets you navigate, flag and change answers. An optional timer uses a saved deadline. If the deadline passes while the browser is closed, the exam is graded when the site is reopened.
-- Results include a breakdown by category and difficulty, elapsed time, explanations, course references, and a retry for incorrect answers. Exam references first appear in the submitted answer review.
-- The mistakes list spans sessions. A correct retry clears the active mistake while preserving past quiz results.
-- In either mode, Exit quiz opens a choice to save and resume later, continue the quiz, or discard the attempt. Discarding removes the unfinished quiz and its draft mistake changes. Timed exams keep counting during a saved exit.
+### Saved sessions from the previous release
 
-English and Jordanian Arabic, light and dark themes, and progress are stored on this browser and device. Reset progress clears quiz data and keeps language and theme preferences. A timed exam keeps counting while you visit the homepage. Private browsing, browser storage limits and clearing site data can affect persistence.
+A saved practice session resumes with its original order, position and answers when all question and option IDs are compatible. A saved exam or incompatible practice session gets an explanatory message and stays in local storage until a new session replaces it or progress is reset. These unfinished attempts are never graded by the update. Completed scores are kept as originally recorded. The mistake review shows questions in the current bank.
 
 ## Project layout
 
 - `index.html`, `styles.css` and `js/app.mjs` comprise the interface.
-- `js/engine.mjs` handles question order, timing, grading and mistake updates.
+- `js/engine.mjs` handles question order, grading and mistake updates.
 - `js/i18n.mjs`, `js/bank.mjs` and `js/storage.mjs` handle UI translations, content loading and persistence.
 - `data/catalog.json` lists subjects and chapters. `data/<subject>/<chapter>.json` holds the question pool for each chapter.
 - `assets/` holds question media. See [Question bank guide](QUESTION_BANK.md) for the schema and expansion steps.
@@ -42,16 +49,12 @@ English and Jordanian Arabic, light and dark themes, and progress are stored on 
 node --test
 ```
 
-The automated suite covers bank validation, count filtering, randomized ordering with stable IDs, scoring, deadline handling, restoration and mistake tracking. To exercise the browser UI, switch to Arabic and dark mode mid-quiz, reload and resume, finish a practice run, retry a mistake, then try a timed exam with skipped and flagged questions. At a narrow viewport, check code scrolling, image enlargement, and keyboard focus.
+The automated suite covers the 60-question bank, references, filters, question and option IDs, grading, saved-session compatibility, and mistake tracking. In a browser, check practice feedback and references, save and resume, switch to Arabic, and open a Wireshark capture at a narrow viewport.
 
 ## GitHub Pages
 
-Confirm the GitHub owner and repository URL, the intended release branch, and permission to configure Pages before release. If the repository already exists, use a checkout of that repository and apply the verified files there so the release preserves its history.
-
-1. After approval, place `index.html`, `styles.css`, and the `js/`, `data/` and `assets/` directories at the publishing root. Add an empty `.nojekyll` file there for direct static publishing. Run `node --test` from the project root before committing and pushing the approved branch.
-2. In the repository’s **Settings → Pages**, choose **Deploy from a branch**, select the approved branch and **/(root)**, then save. Check the deployment status in **Actions**. [GitHub Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-3. Open the URL shown in Pages settings and test a practice answer and an exam submission. In the browser network panel, verify that the stylesheet, JavaScript modules, catalog, chapter JSON and capture images load under the repository subpath. Confirm that `.mjs` responses have a JavaScript content type. The site uses relative URLs and requires no build.
+The site is published from `main` at the repository root. Run `node --test` before pushing. After deployment, verify that both chapters offer 60 questions in total and that practice feedback works at the [live site](https://hatembarqawi.github.io/ta3al7lni/).
 
 ## Limits
 
-Quiz data is browser-local and does not sync between devices. Because the static JSON contains answers, exam mode is for self-assessment. Syntax coloring currently covers Python. Packet captures are images with bilingual descriptions. The site does not parse capture files.
+Progress is stored on the current browser and does not sync across devices. Syntax coloring covers Python. Wireshark captures are displayed as images with bilingual descriptions.

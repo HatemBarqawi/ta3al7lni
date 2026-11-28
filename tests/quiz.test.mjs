@@ -2,8 +2,8 @@ import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { validQuestion } from '../js/bank.mjs';
-import { breakdown, combinedScope, createSession, pool, remaining, score, updateMistakes, validSession } from '../js/engine.mjs';
-import { defaults, load, save } from '../js/storage.mjs';
+import { breakdown, combinedScope, createSession, pool, score, updateMistakes, validSession } from '../js/engine.mjs';
+import { defaults, load, practiceNotice, save } from '../js/storage.mjs';
 import { translator } from '../js/i18n.mjs';
 
 const read = async path => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
@@ -11,13 +11,13 @@ const { subjects: [subject] } = await read('../data/catalog.json');
 const [chapter] = subject.chapters;
 const questions = await read('../data/secure-protocols/tls-ssl.json');
 const bank = new Map(questions.map(question => [question.id, question]));
-const config = { subject: subject.id, chapter: chapter.id, difficulty: 'mixed', categories: chapter.categories.map(item => item.id) };
+const config = { subject: subject.id, chapter: chapter.id, category: '' };
 
 test('the course bank has valid bilingual questions, references, and resolvable images', async () => {
-  assert.ok(questions.length > 0);
+  assert.equal(questions.length, 40);
   assert.equal(bank.size, questions.length);
-  for (const category of config.categories) {
-    assert.ok(questions.some(question => question.category === category));
+  for (const [category, count] of [['theory', 30], ['python', 6], ['wireshark', 4]]) {
+    assert.equal(questions.filter(question => question.category === category).length, count);
   }
   for (const question of questions) {
     assert.ok(!question.demo && validQuestion(question, subject, chapter), question.id);
@@ -28,21 +28,20 @@ test('the course bank has valid bilingual questions, references, and resolvable 
   assert.equal(validQuestion({ ...questions[0], image: '../unsafe.png', imageAlt: questions[0].text }, subject, chapter), false);
 });
 
-test('filtering handles mixed categories, difficulty, and an empty selection', () => {
-  assert.equal(pool(questions, config).length, questions.length);
-  assert.equal(pool(questions, { ...config, categories: [] }).length, 0);
-  const expected = questions.filter(question => question.category !== 'wireshark' && question.difficulty === 'medium');
-  assert.ok(expected.length > 0);
-  assert.deepEqual(pool(questions, { ...config, categories: ['python', 'theory'], difficulty: 'medium' }), expected);
+test('practice can filter questions by category', () => {
+  assert.deepEqual(pool(questions, config), questions);
+  assert.deepEqual(pool(questions, { ...config, category: 'python' }),
+    questions.filter(question => question.category === 'python'));
+  assert.deepEqual(pool(questions, { ...config, category: 'unknown' }), []);
 });
 
-test('OSI and TCP/IP questions are chapter-scoped and the combined exam preserves saved quizzes', async () => {
+test('each chapter has valid questions and combined practice contains exactly 60', async () => {
   const osiChapter = subject.chapters.find(item => item.id === 'osi-tcp-ip');
   const osiQuestions = await read('../data/secure-protocols/osi-tcp-ip.json');
   const all = [...questions, ...osiQuestions];
   const combinedBank = new Map(all.map(question => [question.id, question]));
   assert.equal(combinedBank.size, all.length);
-  assert.ok(osiQuestions.length);
+  assert.equal(osiQuestions.length, 20);
   for (const language of ['en', 'ar']) {
     const normalize = value => value.normalize('NFC').trim().replace(/\s+/g, ' ').toLowerCase();
     assert.equal(new Set(all.map(question => normalize(question.text[language]))).size, all.length);
@@ -57,24 +56,19 @@ test('OSI and TCP/IP questions are chapter-scoped and the combined exam preserve
     assert.ok(question.sourceReferences?.length, question.id);
   }
   assert.deepEqual(pool(all, config), questions);
-  assert.deepEqual(pool(all, { ...config, chapter: osiChapter.id, categories: osiChapter.categories.map(item => item.id) }), osiQuestions);
+  assert.deepEqual(pool(all, { ...config, chapter: osiChapter.id }), osiQuestions);
   const combined = pool([...all, { ...questions[0], subjectId: 'other' }],
-    { ...config, chapter: combinedScope, categories: [], difficulty: 'hard' });
+    { ...config, chapter: combinedScope });
   assert.deepEqual(combined, all);
   const auditedKeys = await read('./fixtures/legacy-answer-keys.json');
   assert.equal(auditedKeys.length, 97);
-  const oldQuiz = {
-    mode: 'practice', started: 1, deadline: null, index: 1,
-    entries: auditedKeys.map(([id, key]) => ({
-      id, order: ['d', 'b', 'a', 'c'], selected: key, checked: true, flagged: false
-    }))
-  };
-  assert.ok(validSession(oldQuiz, combinedBank));
-  assert.equal(score(oldQuiz, combinedBank).percent, 100);
-  const exam = createSession(combined, 'exam', combined.length, 0);
-  assert.ok(validSession(exam, combinedBank));
-  for (const entry of exam.entries) entry.selected = combinedBank.get(entry.id).correctOptionId;
-  assert.equal(score(exam, combinedBank).percent, 100);
+  for (const [id, key] of auditedKeys) {
+    if (combinedBank.has(id)) assert.equal(combinedBank.get(id).correctOptionId, key, id);
+  }
+  const practice = createSession(combined, 60);
+  assert.ok(validSession(practice, combinedBank));
+  assert.equal(practice.entries.length, 60);
+
 });
 
 test('optional source references accept chapters, source files, and Wireshark screenshots', () => {
@@ -98,8 +92,8 @@ test('optional source references accept chapters, source files, and Wireshark sc
 });
 
 test('new quizzes randomize questions and answer order while retaining correct IDs', () => {
-  const first = createSession(questions, 'practice', 10, 0, 1000, () => 0);
-  const second = createSession(questions, 'practice', 10, 0, 1000, () => 0.99);
+  const first = createSession(questions, 10, 1000, () => 0);
+  const second = createSession(questions, 10, 1000, () => 0.99);
   assert.equal(first.entries.length, 10);
   assert.notDeepEqual(first.entries.map(item => item.id), second.entries.map(item => item.id));
   assert.notDeepEqual(first.entries[0].order, second.entries[0].order);
@@ -110,16 +104,15 @@ test('new quizzes randomize questions and answer order while retaining correct I
   assert.equal(score(first, bank, 2000).percent, 100);
 });
 
-test('exam grading distinguishes omissions and uses the deadline for elapsed time', () => {
-  const session = createSession(questions.slice(0, 3), 'exam', 3, 1, 1000, () => 0.99);
-  session.entries[0].selected = bank.get(session.entries[0].id).correctOptionId;
-  const second = bank.get(session.entries[1].id);
-  session.entries[1].selected = second.options.find(option => option.id !== second.correctOptionId).id;
-  session.entries[2].flagged = true;
-  assert.equal(remaining(session, 5000), 56);
-  assert.equal(remaining(session, 70000), 0);
+test('practice scores checked answers and treats unchecked choices as unanswered', () => {
+  const session = createSession(questions.slice(0, 3), 3, 1000, () => 0.99);
+  const [first, second, third] = session.entries;
+  Object.assign(first, { selected: bank.get(first.id).correctOptionId, checked: true });
+  second.selected = bank.get(second.id).options.find(option => option.id !== bank.get(second.id).correctOptionId).id;
+  second.checked = true;
+  third.selected = bank.get(third.id).correctOptionId;
   const result = score(session, bank, 70000);
-  assert.deepEqual([result.correct, result.incorrect, result.unanswered, result.percent, result.seconds], [1, 1, 1, 33, 60]);
+  assert.deepEqual([result.correct, result.incorrect, result.unanswered, result.percent], [1, 1, 1, 33]);
   assert.deepEqual(breakdown(result, bank, 'category').get('theory'), { total: 3, correct: 1 });
 });
 
@@ -127,23 +120,32 @@ test('storage restores a quiz unchanged across preference updates and rejects st
   const values = new Map();
   const storage = () => ({ getItem: key => values.get(key) ?? null, setItem: (key, value) => values.set(key, value) });
   const state = defaults();
-  state.active = createSession(questions, 'exam', 15, 2, 1000);
+  state.active = createSession(questions, 15, 1000);
   state.active.index = 4;
   state.active.entries[4].selected = 'b';
-  state.active.entries[4].flagged = true;
+  state.active.entries[4].flagged = false; // Older practice sessions include this field.
+  state.history.push({ mode: 'exam', percent: 75, correct: 3 });
   state.language = 'ar';
   state.theme = 'dark';
   assert.equal(save(storage, state), true);
   assert.deepEqual(load(storage).state, state);
   assert.ok(validSession(load(storage).state.active, bank));
-  assert.equal(validSession(state.active, new Map()), false);
+  assert.equal(practiceNotice(state.active, bank, false), null);
+  const stale = structuredClone(state.active);
+  stale.entries[0].id = 'removed-question';
+  assert.equal(practiceNotice(stale, bank, false), 'expiredBank');
+  assert.equal(practiceNotice(stale, bank, true), 'partialSession');
+  const oldExam = { ...state.active, mode: 'exam', deadline: 2000 };
+  assert.equal(practiceNotice(oldExam, bank, false), 'retiredExam');
+  assert.equal(validSession(oldExam, bank), false);
+  assert.deepEqual(load(storage).state.history, [{ mode: 'exam', percent: 75, correct: 3 }]);
   assert.notEqual(translator('en')('question', { index: 5, total: 15 }), translator('ar')('question', { index: 5, total: 15 }));
   assert.equal(load(() => { throw new Error('Disabled'); }).failed, true);
 });
 
 test('correct retries clear active mistakes and preserve earlier scores', () => {
   const question = questions[0];
-  const session = createSession([question], 'practice', 1, 0, 1000);
+  const session = createSession([question], 1, 1000);
   const [entry] = session.entries;
   entry.selected = question.options.find(option => option.id !== question.correctOptionId).id;
   assert.equal(score(session, bank, 2000).unanswered, 1);

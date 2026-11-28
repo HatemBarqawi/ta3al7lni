@@ -1,7 +1,7 @@
 import { loadBank } from './bank.mjs';
-import { breakdown, combinedScope, createSession, difficulties, pool, remaining, score, updateMistakes, validSession } from './engine.mjs';
+import { breakdown, combinedScope, createSession, pool, score, updateMistakes } from './engine.mjs';
 import { translator } from './i18n.mjs';
-import { defaults, load, save } from './storage.mjs';
+import { defaults, load, practiceNotice, save } from './storage.mjs';
 
 const byId = id => document.getElementById(id);
 const main = byId('main');
@@ -10,10 +10,9 @@ const local = () => window.localStorage;
 let { state, failed: storageFailed } = load(local);
 let bank;
 let screen = 'loading';
-let notice;
 let modal;
-let setupStep = 1;
-let config = { mode: 'practice', difficulty: 'mixed', count: 'all', minutes: '', categories: [] };
+let sessionNotice;
+let config = { chapter: combinedScope, category: '', count: 'all' };
 
 const escape = text => String(text).replace(/[&<>"']/g, character => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -32,7 +31,6 @@ function text(value) {
 const checked = value => value ? ' checked' : '';
 const disabled = value => value ? ' disabled' : '';
 const button = (id, label, attributes = '') => '<button type="button" id="' + id + '" ' + attributes + '>' + t(label) + '</button>';
-const formatTime = seconds => [Math.floor(seconds / 60), seconds % 60].map(value => String(value).padStart(2, '0')).join(':');
 const stats = entries => '<dl class="stats">' + entries.map(([label, value]) => '<div><dt>' + t(label) + '</dt><dd>' + value + '</dd></div>').join('') + '</dl>';
 const currentSubject = () => bank.subjects.find(subject => subject.id === config.subject);
 const currentChapter = () => currentSubject().chapters.find(chapter => chapter.id === config.chapter);
@@ -40,7 +38,7 @@ const currentEntry = () => state.active.entries[state.active.index];
 const categoryOf = question => bank.subjects.find(subject => subject.id === question.subjectId)
   .chapters.find(chapter => chapter.id === question.chapterId).categories.find(category => category.id === question.category);
 const mistakes = () => {
-  const checkedAnswers = state.active?.mode === 'practice' ? score(state.active, bank.questions).items : [];
+  const checkedAnswers = state.active && !sessionNotice ? score(state.active, bank.questions).items : [];
   return updateMistakes(state.mistakes, checkedAnswers).filter(id => bank.questions.has(id));
 };
 const availableQuestions = () => pool([...bank.questions.values()], config);
@@ -55,13 +53,13 @@ function persist() {
 
 function setSubject(id) {
   config.subject = id;
-  setChapter(currentSubject().chapters[0].id);
+  setChapter(currentSubject().chapters.length > 1 ? combinedScope : currentSubject().chapters[0].id);
 }
 
 function setChapter(id) {
   config.chapter = id;
-  config.categories = currentChapter()?.categories.map(category => category.id) ?? [];
-  setupStep = 1;
+  config.category = '';
+  config.count = 'all';
 }
 
 function changeScreen(next) {
@@ -103,69 +101,42 @@ function render() {
     else image.addEventListener('error', onError, { once: true });
   }
   if (focused && byId(focused)) byId(focused).focus({ preventScroll: true });
-  refreshTimer();
 }
 
 function options(entries, selected) {
   return entries.map(([id, label]) => '<option value="' + id + '"' + (id === selected ? ' selected' : '') + '>' + label + '</option>').join('');
 }
 
-function setup(chapter) {
+function setup(subject) {
   const available = availableQuestions().length;
-  const stages = ['categories', 'mode', 'count'];
-  const categories = chapter.categories;
-  const preset = config.categories.length === categories.length ? 'all'
-    : config.categories.length === 1 ? 'one-' + config.categories[0] : 'custom';
-  const radio = (name, id, label, selected) => '<label class="choice tile"><input type="radio" name="' + name
-    + '" id="' + name + '-' + id + '" value="' + id + '"' + checked(id === selected) + '>' + label + '</label>';
-  const counts = [10, 20, 30].filter(count => count <= available).map(count => [String(count), count]);
-  const countChoice = counts.some(([id]) => id === config.count) ? config.count : 'all';
-  if (available) counts.push(['all', t('all', { count: available })]);
-  const fields = [
-    categories.map(category => radio('preset', 'one-' + category.id, text(category.shortName ?? category.name), preset)).join('')
-      + radio('preset', 'all', t('allCategories'), preset)
-      + (preset === 'custom' ? '<span class="small">' + t('customSelected') + '</span>' : ''),
-    ['practice', 'exam'].map(mode => radio('mode', mode, t(mode), config.mode)).join(''),
-    counts.map(([id, label]) => radio('count', id, label, countChoice)).join('')
-  ];
-  return '<section class="card"><h2>' + t('setup') + '</h2><form id="setup-form" novalidate>'
-    + '<ol class="steps" aria-label="' + t('setupProgress') + '">' + stages.map((key, i) =>
-      '<li' + (i + 1 === setupStep ? ' aria-current="step"' : '') + '><span aria-hidden="true">' + (i + 1) + '</span>' + t(key) + '</li>').join('') + '</ol>'
-    + '<fieldset class="wizard-step"><legend id="step-title" tabindex="-1">' + t(['chooseCategory', 'chooseMode', 'chooseCount'][setupStep - 1]) + '</legend>'
-    + '<div class="wizard-options">' + fields[setupStep - 1] + '</div></fieldset>'
-    + '<details id="advanced"><summary id="advanced-label">' + t('advanced') + '</summary><div class="stack advanced-fields">'
-    + '<label class="field">' + t('difficulty') + '<select id="difficulty">' + options(['mixed', ...difficulties].map(id => [id, t(id)]), config.difficulty) + '</select></label>'
-    + '<fieldset><legend>' + t('customCategories') + '</legend><div class="row">'
-    + categories.map(category => '<label class="choice"><input type="checkbox" id="category-' + category.id + '" data-category="' + category.id + '"'
-      + checked(config.categories.includes(category.id)) + '>' + text(category.shortName ?? category.name) + '</label>').join('') + '</div></fieldset>'
-    + (config.mode === 'exam' ? '<label class="field">' + t('timer') + '<input id="minutes" type="number" min="1" max="240" step="1" value="'
-      + escape(config.minutes) + '"></label><p class="small">' + t('timerAway') + '</p>' : '')
-    + '</div></details><p class="small availability" role="status">' + (available ? t('available', { count: available }) : t('empty')) + '</p>'
-    + '<div class="actions">' + (setupStep > 1 ? button('setup-back', 'back') : '')
-    + '<button class="primary" id="setup-forward" type="submit"' + disabled(!available) + '>'
-    + t(setupStep === 3 ? 'start' : 'continueSetup') + '</button></div></form></section>';
+  const chapterOptions = subject.chapters.map(item => [item.id, localized(item.name)]);
+  if (subject.chapters.length > 1) chapterOptions.unshift([combinedScope, t('bothChapters')]);
+  const categories = currentChapter()?.categories ?? [];
+  const counts = [['all', t('all', { count: available })],
+    ...[10, 20, 30].filter(count => count < available).map(count => [String(count), count])];
+  return '<section class="card"><h2>' + t('setup') + '</h2><form id="setup-form">'
+    + '<label class="field">' + t('chapter') + '<select id="chapter">' + options(chapterOptions, config.chapter) + '</select></label>'
+    + (categories.length > 1 ? '<label class="field">' + t('categories') + '<select id="category">'
+      + options([['', t('allCategories')], ...categories.map(item => [item.id, localized(item.name)])], config.category) + '</select></label>' : '')
+    + (counts.length > 1 ? '<label class="field">' + t('count') + '<select id="count">'
+      + options(counts, config.count) + '</select></label>' : '<p class="small availability" role="status">' + t('available', { count: available }) + '</p>')
+    + '<div class="actions"><button id="setup-forward" type="submit" class="primary"' + disabled(!available) + '>'
+    + t('start') + '</button></div></form></section>';
 }
 
 function home() {
   const subject = currentSubject();
-  const chapterOptions = subject.chapters.map(item => [item.id, localized(item.name)]);
-  if (subject.chapters.length > 1) chapterOptions.push([combinedScope, t('combinedExam')]);
   const best = state.history.reduce((highest, item) => Math.max(highest, item.percent), -1);
   const showDemo = [...bank.questions.values()].some(question => question.demo);
   return '<section class="hero"><div>' + (showDemo ? '<span class="badge">' + t('demo') + '</span>' : '')
     + '<h1 id="screen-title" tabindex="-1">' + t('welcome') + '</h1><p>' + t('intro') + '</p></div><div class="hero-art" aria-hidden="true"><span>?</span></div></section>'
     + (bank.warnings ? '<p role="status">' + t('partial') + '</p>' : '')
-    + (notice === 'expiredBank' ? '<p role="status">' + t(notice) + '</p>' : '')
+    + (sessionNotice ? '<p role="status">' + t(sessionNotice) + '</p>' : '')
     + '<div class="layout"><div class="stack"><section class="card course"><div><h2>' + t('subject') + '</h2><div class="row">'
     + bank.subjects.map(item => '<button type="button" id="subject-' + item.id + '" data-subject="' + item.id
       + '" aria-pressed="' + (item.id === subject.id) + '" class="' + (item.id === subject.id ? 'primary' : '') + '"><bdi lang="en" dir="ltr">' + escape(item.name.en) + '</bdi></button>').join('')
-    + '</div></div><label class="field">' + t('chapter') + '<select id="chapter">' + options(chapterOptions, config.chapter) + '</select></label>'
-    + '</section>' + (config.chapter === combinedScope
-      ? '<section class="card"><h2>' + t('combinedExam') + '</h2><p class="small">' + t('available', { count: availableQuestions().length }) + '</p>'
-        + button('start-combined', 'start', 'class="primary"') + '</section>'
-      : setup(currentChapter())) + '</div>'
-    + '<aside class="stack">' + (state.active ? '<section class="card"><h2>' + t('saved') + '</h2>'
-      + (state.active.deadline === null ? '' : '<p class="small">' + t('timerAway') + '</p>')
+    + '</div></div></section>' + setup(subject) + '</div>'
+    + '<aside class="stack">' + (state.active && !sessionNotice ? '<section class="card"><h2>' + t('saved') + '</h2>'
       + button('resume', 'resume', 'class="primary"') + '</section>' : '')
     + '<section class="card"><h2>' + t('progress') + '</h2>' + stats([['history', state.history.length], ['best', best < 0 ? '—' : '<bdi dir="ltr">' + best + '%</bdi>'], ['mistakes', mistakes().length]])
     + '<p class="small">' + t('local') + '</p><div class="actions">' + button('mistakes', 'reviewMistakes') + button('reset', 'reset') + '</div></section></aside></div>';
@@ -189,34 +160,23 @@ function quiz() {
   const active = state.active;
   const entry = currentEntry();
   const question = bank.questions.get(entry.id);
-  const practice = active.mode === 'practice';
   const total = active.entries.length;
   const index = active.index + 1;
-  const answered = active.entries.filter(item => item.selected !== null).length;
   const correct = entry.selected === question.correctOptionId;
-  const navigator = practice ? '' : '<p class="small">' + t('answered') + ' ' + answered + ' · ' + t('unanswered') + ' ' + (total - answered) + '</p>'
-    + '<nav class="navigator" aria-label="' + t('question', { index, total }) + '">'
-    + active.entries.map((item, i) => '<button type="button" id="nav-' + i + '" data-index="' + i + '" data-answered="' + Boolean(item.selected)
-      + '" aria-current="' + (i === active.index) + '" aria-label="' + (i + 1) + ' · ' + t(item.selected ? 'answered' : 'unanswered')
-      + (item.flagged ? ' · ' + t('flagged') : '') + '">' + (i + 1) + (item.flagged ? ' ⚑' : '') + '</button>').join('') + '</nav>';
-  return '<section class="card quiz"><div class="row spread"><span class="small">' + t(active.mode) + ' · ' + t('question', { index, total }) + '</span>'
-    + '<div class="row">' + (active.deadline === null ? '' : '<span id="timer" role="timer" aria-label="' + t('timerLabel') + '" dir="ltr"></span>')
-    + button('exit-quiz', 'exitQuiz') + '</div></div>'
-    + '<progress value="' + (practice ? active.entries.filter(item => item.checked).length : answered) + '" max="' + total + '" aria-label="' + t('progress') + '"></progress>'
-    + navigator + '<div class="row">' + (question.demo ? '<span class="badge">' + t('demo') + '</span>' : '') + '<span class="small">'
+  return '<section class="card quiz"><div class="row spread"><span class="small">' + t('practice') + ' · ' + t('question', { index, total }) + '</span>'
+    + button('exit-quiz', 'exitQuiz') + '</div>'
+    + '<progress value="' + active.entries.filter(item => item.checked).length + '" max="' + total + '" aria-label="' + t('progress') + '"></progress>'
+    + '<div class="row">' + (question.demo ? '<span class="badge">' + t('demo') + '</span>' : '') + '<span class="small">'
     + text(categoryOf(question).name) + ' · ' + t(question.difficulty) + '</span></div>'
     + '<h1 id="screen-title" tabindex="-1">' + text(question.text) + '</h1>' + resources(question, 'quiz')
     + '<fieldset class="answers"><legend>' + t('answers') + '</legend>'
     + entry.order.map(id => '<label class="choice"><input type="radio" id="answer-' + id + '" name="answer" value="' + id + '"'
-      + checked(entry.selected === id) + disabled(practice && entry.checked) + '>' + text(question.options.find(option => option.id === id).text) + '</label>').join('')
-    + '</fieldset>' + (practice && entry.checked ? '<div tabindex="-1" id="feedback" role="status"><h2 class="' + (correct ? 'good' : 'bad') + '">'
+      + checked(entry.selected === id) + disabled(entry.checked) + '>' + text(question.options.find(option => option.id === id).text) + '</label>').join('')
+    + '</fieldset>' + (entry.checked ? '<div tabindex="-1" id="feedback" role="status"><h2 class="' + (correct ? 'good' : 'bad') + '">'
       + t(correct ? 'correctFeedback' : 'incorrectFeedback') + '</h2>' + answerLine('rightAnswer', question, question.correctOptionId)
       + explanation(question) + '</div>' : '')
-    + '<div class="actions">' + (practice ? entry.checked ? button('next', index === total ? 'finish' : 'next', 'class="primary"')
-      : button('check', 'check', 'class="primary"' + disabled(entry.selected === null))
-      : button('previous', 'previous', disabled(index === 1)) + button('next', 'next', disabled(index === total))
-      + '<button type="button" id="flag" aria-pressed="' + entry.flagged + '">' + t(entry.flagged ? 'unflag' : 'flag') + '</button>'
-      + button('submit', 'submit', 'class="primary"')) + '</div></section>';
+    + '<div class="actions">' + (entry.checked ? button('next', index === total ? 'finish' : 'next', 'class="primary"')
+      : button('check', 'check', 'class="primary"' + disabled(entry.selected === null))) + '</div></section>';
 }
 
 function answerLine(label, question, id) {
@@ -263,9 +223,8 @@ function results() {
   const list = groups => '<ul>' + [...groups].map(group => '<li>' + group.label + ' · <bdi dir="ltr">' + group.correct + ' / ' + group.total + '</bdi></li>').join('') + '</ul>';
   const feedback = result.percent === 100 ? 'perfect' : result.percent >= 80 ? 'strong' : result.percent >= 50 ? 'fair' : 'keepGoing';
   return '<section class="card quiz"><h1 id="screen-title" tabindex="-1">' + t('results') + '</h1>'
-    + (notice === 'timeUp' ? '<p role="status">' + t(notice) + '</p>' : '')
     + '<h2 class="accent"><bdi dir="ltr">' + result.correct + ' / ' + result.items.length + ' · ' + result.percent + '%</bdi></h2><p>' + t(feedback) + '</p>'
-    + stats([['correct', result.correct], ['incorrect', result.incorrect], ['unanswered', result.unanswered], ['time', '<bdi dir="ltr">' + formatTime(result.seconds) + '</bdi>']])
+    + stats([['correct', result.correct], ['incorrect', result.incorrect], ['unanswered', result.unanswered]])
     + '<div class="fields"><div><h2>' + t('byCategory') + '</h2>' + list(category.values()) + '</div><div><h2>' + t('byDifficulty') + '</h2>' + list(difficulty) + '</div></div>'
     + '<div class="actions">' + (result.incorrect ? button('retry', 'retry', 'class="primary"') : '') + button('another', 'another') + '</div>'
     + '<h2>' + t('review') + '</h2>' + answersReview(result.items) + '</section>';
@@ -301,19 +260,16 @@ function confirmAction(key, run, values) {
 }
 
 function exitQuiz() {
-  if (expireIfDue()) return;
   showModal({
     key: 'exitPrompt',
-    description: state.active.deadline === null ? ['exitDescription'] : ['exitDescription', 'timerAway'],
+    description: ['exitDescription'],
     actions: {
       'save-exit': { label: 'saveExit', attributes: 'class="primary"', run: () => {
-        if (expireIfDue()) return;
         persist();
         goHome();
       } },
       dismiss: { label: 'continueQuiz' },
       'discard-exit': { label: 'discardExit', attributes: 'class="danger"', run: () => {
-        if (expireIfDue()) return;
         state.active = null;
         persist();
         goHome();
@@ -322,19 +278,18 @@ function exitQuiz() {
   });
 }
 
-function start(questions, mode, count, minutes) {
+function start(questions, count) {
   const run = () => {
-    state.active = createSession(questions, mode, count, minutes);
-    setupStep = 1;
-    notice = null;
+    state.active = createSession(questions, count);
+    sessionNotice = null;
     persist();
     changeScreen('quiz');
   };
-  if (state.active) confirmAction('replace', run);
+  if (state.active && !sessionNotice) confirmAction('replace', run);
   else run();
 }
 
-function finish(expired = false) {
+function finish() {
   if (!state.active) return;
   if (dialog.open) dialog.close();
   const result = score(state.active, bank.questions);
@@ -343,25 +298,8 @@ function finish(expired = false) {
   state.best[result.mode] = Math.max(state.best[result.mode] ?? 0, result.percent);
   state.latest = result;
   state.active = null;
-  notice = expired ? 'timeUp' : null;
   persist();
   changeScreen('results');
-}
-
-function refreshTimer() {
-  const timer = byId('timer');
-  if (!timer || !state.active) return;
-  const seconds = remaining(state.active);
-  const value = formatTime(seconds);
-  if (timer.textContent !== value) timer.textContent = value;
-}
-
-function expireIfDue() {
-  if (state.active && remaining(state.active) === 0) {
-    finish(true);
-    return true;
-  }
-  return false;
 }
 
 function moveTo(index) {
@@ -371,7 +309,6 @@ function moveTo(index) {
 }
 
 function goHome() {
-  notice = null;
   if (bank?.subjects.length) changeScreen('home');
 }
 
@@ -387,38 +324,17 @@ byId('theme').onclick = () => {
   render();
 };
 
-function changeStep(step) {
-  setupStep = step;
-  render();
-  byId('step-title').focus();
-}
-
 main.addEventListener('submit', event => {
   if (event.target.id !== 'setup-form') return;
   event.preventDefault();
   const questions = availableQuestions();
-  if (!questions.length) return;
-  if (setupStep < 3) {
-    changeStep(setupStep + 1);
-    return;
-  }
-  const timer = byId('minutes');
-  if (timer && !timer.validity.valid) {
-    byId('advanced').open = true;
-    timer.reportValidity();
-    return;
-  }
-  start(questions, config.mode, questionCount(questions.length), Number(config.minutes));
-});
-
-main.addEventListener('input', event => {
-  if (event.target.id === 'minutes') config.minutes = event.target.value;
+  if (questions.length) start(questions, questionCount(questions.length));
 });
 
 main.addEventListener('change', event => {
   const { target } = event;
   if (screen === 'quiz') {
-    if (expireIfDue() || target.name !== 'answer') return;
+    if (target.name !== 'answer' || currentEntry().checked) return;
     currentEntry().selected = target.value;
     persist();
     render();
@@ -426,22 +342,17 @@ main.addEventListener('change', event => {
   }
   if (screen !== 'home') return;
   if (target.id === 'chapter') setChapter(target.value);
-  if (target.id === 'difficulty') config.difficulty = target.value;
-  if (['mode', 'count'].includes(target.name)) config[target.name] = target.value;
-  if (target.name === 'preset') config.categories = target.value === 'all'
-    ? currentChapter().categories.map(item => item.id) : [target.value.slice(4)];
-  if (target.dataset.category) config.categories = [...main.querySelectorAll('[data-category]:checked')].map(input => input.dataset.category);
-  if (target.id !== 'minutes') render();
+  if (target.id === 'category') {
+    config.category = target.value;
+    config.count = 'all';
+  }
+  if (target.id === 'count') config.count = target.value;
+  render();
 });
 
 main.addEventListener('click', event => {
   const target = event.target.closest('button');
-  if (!target || (screen === 'quiz' && expireIfDue())) return;
-  if (screen === 'home' && target.id === 'start-combined' && config.chapter === combinedScope) {
-    const questions = availableQuestions();
-    start(questions, 'exam', questions.length, 0);
-    return;
-  }
+  if (!target) return;
   if (target.dataset.image) {
     showModal({ image: bank.questions.get(target.dataset.image) });
     return;
@@ -453,17 +364,13 @@ main.addEventListener('click', event => {
     }
     return;
   }
-  if (target.dataset.index !== undefined) {
-    moveTo(Number(target.dataset.index));
-    return;
-  }
   const actions = {
-    'setup-back': () => changeStep(setupStep - 1),
     'exit-quiz': exitQuiz,
-    resume: () => { if (!expireIfDue()) changeScreen('quiz'); },
+    resume: () => changeScreen('quiz'),
     mistakes: () => changeScreen('reviewMistakes'),
     reset: () => confirmAction('resetPrompt', () => {
       state = { ...defaults(), language: state.language, theme: state.theme };
+      sessionNotice = null;
       persist();
       changeScreen('home');
     }),
@@ -478,17 +385,6 @@ main.addEventListener('click', event => {
       if (state.active.index + 1 === state.active.entries.length) finish();
       else moveTo(state.active.index + 1);
     },
-    previous: () => moveTo(state.active.index - 1),
-    flag: () => {
-      currentEntry().flagged = !currentEntry().flagged;
-      persist();
-      render();
-    },
-    submit: () => {
-      const count = state.active.entries.filter(entry => entry.selected === null).length;
-      if (count) confirmAction('submitPrompt', () => { if (!expireIfDue()) finish(); }, { count });
-      else finish();
-    },
     another: goHome,
     retry: () => retry(state.latest.items.filter(item => item.outcome === 'incorrect').map(item => item.id)),
     'retry-all': () => retry(mistakes())
@@ -497,7 +393,7 @@ main.addEventListener('click', event => {
 });
 
 function retry(ids) {
-  start(ids.map(id => bank.questions.get(id)), 'practice', ids.length, 0);
+  start(ids.map(id => bank.questions.get(id)), ids.length);
 }
 
 dialog.addEventListener('click', event => {
@@ -508,24 +404,14 @@ dialog.addEventListener('click', event => {
   run?.();
 });
 
-const tick = () => { if (!expireIfDue()) refreshTimer(); };
-
 render();
 try {
   bank = await loadBank();
   if (!bank.subjects.length) throw new Error('No available questions');
   setSubject(bank.subjects[0].id);
-  if (state.active && !validSession(state.active, bank.questions)) {
-    state.active = null;
-    notice = 'expiredBank';
-    persist();
-  }
-  if (!expireIfDue()) {
-    screen = 'home';
-    render();
-  }
-  setInterval(tick, 250);
-  document.addEventListener('visibilitychange', tick);
+  sessionNotice = practiceNotice(state.active, bank.questions, bank.warnings);
+  screen = 'home';
+  render();
 } catch {
   screen = 'error';
   render();

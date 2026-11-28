@@ -1,44 +1,4 @@
 const messages = {
-  "setupProgress": {
-    "en": "Quiz setup progress",
-    "ar": "خطوات تجهيز الاختبار"
-  },
-  "chooseCategory": {
-    "en": "Choose a category",
-    "ar": "اختار القسم"
-  },
-  "chooseMode": {
-    "en": "Choose a mode",
-    "ar": "اختار وضع الاختبار"
-  },
-  "chooseCount": {
-    "en": "Choose a question count",
-    "ar": "اختار عدد الأسئلة"
-  },
-  "customSelected": {
-    "en": "Custom selection is active",
-    "ar": "الأقسام اللي اخترتها مفعّلة"
-  },
-  "advanced": {
-    "en": "Advanced settings",
-    "ar": "إعدادات متقدّمة"
-  },
-  "customCategories": {
-    "en": "Custom category selection",
-    "ar": "اختار الأقسام اللي بدك إياها"
-  },
-  "continueSetup": {
-    "en": "Continue",
-    "ar": "كمّل"
-  },
-  "back": {
-    "en": "Back",
-    "ar": "ارجع"
-  },
-  "timerAway": {
-    "en": "The exam timer keeps running while you’re away. When time expires, the exam is submitted automatically, or the next time you open the site if it was closed.",
-    "ar": "وقت الامتحان بضلّه ماشي وإنت برا. إذا خلص الوقت، الامتحان بتسلّم لحاله، أو أول ما ترجع تفتح الموقع إذا كنت مسكّره."
-  },
   "exitQuiz": {
     "en": "Exit quiz",
     "ar": "اطلع من الاختبار"
@@ -80,8 +40,8 @@ const messages = {
     "ar": "دارس منيح؟ خلينا نشوف."
   },
   "intro": {
-    "en": "Choose a subject, answer a few questions, and see where you stand.",
-    "ar": "اختار المادة، حل كم سؤال، وشوف وين مستواك."
+    "en": "Practice the two chapters and get feedback after each answer.",
+    "ar": "تدرّب على الشابترين وشوف شرح كل إجابة أول بأول."
   },
   "demo": {
     "en": "Demo content",
@@ -91,17 +51,13 @@ const messages = {
     "en": "Subject",
     "ar": "المادة"
   },
-  "combinedExam": {
-    "en": "Combined Exam",
-    "ar": "امتحان شامل"
-  },
   "chapter": {
     "en": "Chapter",
     "ar": "الشابتر"
   },
   "setup": {
-    "en": "Set up your quiz",
-    "ar": "جهّز اختبارك"
+    "en": "Set up practice",
+    "ar": "جهّز التدريب"
   },
   "progress": {
     "en": "Your progress",
@@ -135,17 +91,9 @@ const messages = {
     "en": "Clear your quiz history, mistakes, and saved session on this device?",
     "ar": "تمسح سجل الاختبارات والأخطاء والاختبار المحفوظ من هالجهاز؟"
   },
-  "mode": {
-    "en": "Mode",
-    "ar": "نوع الاختبار"
-  },
   "practice": {
     "en": "Practice mode",
     "ar": "وضع التدريب"
-  },
-  "exam": {
-    "en": "Exam mode",
-    "ar": "وضع الامتحان"
   },
   "categories": {
     "en": "Categories",
@@ -154,14 +102,6 @@ const messages = {
   "allCategories": {
     "en": "All categories",
     "ar": "كل الأقسام"
-  },
-  "difficulty": {
-    "en": "Difficulty",
-    "ar": "الصعوبة"
-  },
-  "mixed": {
-    "en": "Mixed",
-    "ar": "مشكل"
   },
   "easy": {
     "en": "Easy",
@@ -187,29 +127,21 @@ const messages = {
     "en": "All ({count})",
     "ar": "الكل ({count})"
   },
-  "timer": {
-    "en": "Time limit in minutes (optional)",
-    "ar": "الوقت بالدقايق (اختياري)"
-  },
   "start": {
-    "en": "Start quiz",
-    "ar": "يلا نبلّش"
+    "en": "Start practice",
+    "ar": "ابدأ التدريب"
   },
   "resume": {
-    "en": "Resume quiz",
-    "ar": "كمّل الاختبار"
+    "en": "Resume practice",
+    "ar": "كمّل التدريب"
   },
   "saved": {
-    "en": "Unfinished quiz",
-    "ar": "عندك اختبار لسا ما خلص"
+    "en": "Unfinished practice",
+    "ar": "عندك تدريب لسا ما خلص"
   },
   "replace": {
     "en": "Replace your unfinished quiz and start a new one?",
     "ar": "تترك الاختبار اللي لسا ما خلص وتبلّش واحد جديد؟"
-  },
-  "empty": {
-    "en": "Choose categories and a difficulty with available questions.",
-    "ar": "اختار أقسام ومستوى صعوبة فيهم أسئلة."
   },
   "loading": {
     "en": "Loading question bank…",
@@ -224,8 +156,8 @@ const messages = {
     "ar": "في أسئلة أو شابترات ما قدرنا نحمّلها."
   },
   "expiredBank": {
-    "en": "The saved quiz could not be resumed because the question bank changed.",
-    "ar": "ما قدرنا نكمّل الاختبار المحفوظ لأن بنك الأسئلة تغيّر."
+    "en": "Your saved practice can’t resume with the updated question bank. Start a new practice session. Your completed scores are still saved.",
+    "ar": "التدريب المحفوظ ما بقدر يكمّل مع بنك الأسئلة الجديد. ابدأ تدريب جديد. علاماتك السابقة لسا محفوظة."
   },
   "storage": {
     "en": "Browser storage is unavailable. Progress may be lost when you close or reload this page.",
@@ -275,49 +207,13 @@ const messages = {
     "en": "Next question",
     "ar": "السؤال الجاي"
   },
-  "previous": {
-    "en": "Previous question",
-    "ar": "السؤال اللي قبل"
-  },
   "finish": {
     "en": "Finish quiz",
     "ar": "خلّص الاختبار"
   },
-  "submit": {
-    "en": "Submit exam",
-    "ar": "سلّم الامتحان"
-  },
-  "submitPrompt": {
-    "en": "You have {count} unanswered questions. Submit anyway?",
-    "ar": "ضايل {count} سؤال ما جاوبت عليه. بدك تسلّم؟"
-  },
-  "answered": {
-    "en": "Answered",
-    "ar": "مجاوب"
-  },
   "unanswered": {
     "en": "Unanswered",
     "ar": "بدون إجابة"
-  },
-  "flagged": {
-    "en": "Flagged",
-    "ar": "معلّم للمراجعة"
-  },
-  "flag": {
-    "en": "Flag for review",
-    "ar": "علّم للمراجعة"
-  },
-  "unflag": {
-    "en": "Remove flag",
-    "ar": "شيل التعليم"
-  },
-  "timerLabel": {
-    "en": "Time remaining",
-    "ar": "الوقت الضايل"
-  },
-  "timeUp": {
-    "en": "Time expired. Your exam was submitted.",
-    "ar": "خلص الوقت وتسلّم امتحانك."
   },
   "close": {
     "en": "Close",
@@ -346,10 +242,6 @@ const messages = {
   "incorrect": {
     "en": "Incorrect",
     "ar": "غلط"
-  },
-  "time": {
-    "en": "Time spent",
-    "ar": "الوقت اللي أخدته"
   },
   "byCategory": {
     "en": "By category",
@@ -414,6 +306,18 @@ const messages = {
   "footer": {
     "en": "Made by a student, for students. ♡",
     "ar": "من طالب، للطلاب. ♡"
+  },
+  "bothChapters": {
+    "en": "Both chapters",
+    "ar": "الشابترين"
+  },
+  "retiredExam": {
+    "en": "Your saved exam is from the previous version. Start a practice session to continue studying. Your completed scores are still saved.",
+    "ar": "امتحانك المحفوظ من النسخة السابقة. ابدأ تدريب عشان تكمّل دراسة. علاماتك السابقة لسا محفوظة."
+  },
+  "partialSession": {
+    "en": "Reload to finish loading the questions for your saved practice.",
+    "ar": "حدّث الصفحة عشان تكمّل تحميل أسئلة التدريب المحفوظ."
   }
 };
 

@@ -1,4 +1,12 @@
+import { validSession } from './engine.mjs';
+
 const key = 'ta3al7lni.v1';
+
+export function practiceNotice(active, questions, incompleteBank) {
+  if (!active || validSession(active, questions)) return null;
+  if (active.mode === 'exam') return 'retiredExam';
+  return incompleteBank ? 'partialSession' : 'expiredBank';
+}
 
 export function defaults() {
   return { language: 'en', theme: 'light', active: null, history: [], mistakes: [], best: {}, latest: null };
