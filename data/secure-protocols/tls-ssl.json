@@ -1,0 +1,5638 @@
+[
+  {
+    "id": "tls-placement",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "In the SSL stack diagram, what is directly below the Record Protocol?",
+      "ar": "برسم طبقات SSL، شو موجود مباشرة تحت الـ Record Protocol؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "TCP",
+          "ar": "TCP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "IP",
+          "ar": "IP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "HTTP",
+          "ar": "HTTP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Alert",
+          "ar": "Alert"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The diagram places TCP between the SSL Record Protocol and IP.",
+      "ar": "الرسم بحط TCP بين SSL Record Protocol وIP."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-consumers",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which three SSL control protocols share the Record layer with HTTP in the diagram?",
+      "ar": "أي ثلاث بروتوكولات تحكّم في SSL بتستخدم طبقة Record مع HTTP حسب الرسم؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Change Cipher Spec, HTTP, IP",
+          "ar": "Change Cipher Spec وHTTP وIP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Handshake, Change Cipher Spec, Alert",
+          "ar": "Handshake وChange Cipher Spec وAlert"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Handshake, TCP, Alert",
+          "ar": "Handshake وTCP وAlert"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "TCP, IP, Alert",
+          "ar": "TCP وIP وAlert"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "All three control protocols are shown above Record alongside HTTP.",
+      "ar": "الثلاثة ظاهرين فوق طبقة Record بجانب HTTP."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-applications",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which set contains only application examples shown above legacy SSL?",
+      "ar": "أي مجموعة فيها بس أمثلة التطبيقات اللي فوق SSL القديم بالسلايد؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "HTTP, FTPS, HTTPS",
+          "ar": "HTTP وFTPS وHTTPS"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "SMTPS, FTP, HTTPS",
+          "ar": "SMTPS وFTP وHTTPS"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "SMTPS, FTPS, HTTPS",
+          "ar": "SMTPS وFTPS وHTTPS"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SMTP, FTPS, HTTPS",
+          "ar": "SMTP وFTPS وHTTPS"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "The slide groups the secure application examples above SSL, with TCP/IP underneath.",
+      "ar": "السلايد بجمع أمثلة التطبيقات الآمنة فوق SSL وبحط TCP/IP تحته."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-https-port",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "Why does the project use port 5443 for Secure TLS even though the lecture lists 443 for HTTPS?",
+      "ar": "ليش مثال Secure TLS بالمشروع بستخدم المنفذ 5443 مع إن المحاضرة بتذكر 443 لـHTTPS؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wireshark translates 443 into 5443.",
+          "ar": "Wireshark بحوّل 443 لـ5443."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "TLS 1.3 requires 5443.",
+          "ar": "TLS 1.3 بفرض 5443."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Port 443 is reserved for plain HTTP.",
+          "ar": "المنفذ 443 مخصص لـHTTP العادي."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The demo configures its own TCP port.",
+          "ar": "الكود التجريبي بحدد منفذ TCP خاص فيه."
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "The lecture gives 443 for HTTPS. The demo explicitly binds to 5443 and exchanges its own message and reply over TLS.",
+      "ar": "المحاضرة بتذكر 443 لـHTTPS. الكود التجريبي بعمل bind على 5443 وبتبادل رسالته وردّه عبر TLS."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          4
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          5,
+          16,
+          28,
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-negotiation",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which legacy SSL component is responsible for selecting security parameters shared by both peers?",
+      "ar": "أي جزء من SSL القديم مسؤول عن الاتفاق على إعدادات أمان بدعمها الطرفين؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Handshake Protocol",
+          "ar": "Handshake Protocol"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Alert Protocol",
+          "ar": "Alert Protocol"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Record Protocol",
+          "ar": "Record Protocol"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Change Cipher Spec Protocol",
+          "ar": "Change Cipher Spec Protocol"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The Handshake negotiates parameters the peers will use to protect their connection.",
+      "ar": "الـ Handshake هو اللي بتفاوض فيه الطرفين على الإعدادات اللي رح تحمي الاتصال."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          5,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-client-auth",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which authentication direction is described as optional in the lecture’s handshake?",
+      "ar": "أي اتجاه للتحقق من الهوية موصوف كخطوة اختيارية بالـ Handshake في المحاضرة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Neither direction uses certificates",
+          "ar": "ولا اتجاه بستخدم شهادات"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Server authenticates client",
+          "ar": "الـ Server بتحقق من هوية الـ Client"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Client authenticates server",
+          "ar": "الـ Client بتحقق من هوية الـ Server"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Both peers must authenticate each other in every example",
+          "ar": "الطرفين لازم يتحققوا من بعض بكل مثال"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The server can request a client certificate. The lecture describes client authentication as optional.",
+      "ar": "الـ Server بقدر يطلب شهادة من الـ Client. المحاضرة بتعرض التحقق من هوية الـ Client كخطوة اختيارية."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          5,
+          8,
+          35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-record-order",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "What order does the legacy Record diagram show after fragmentation?",
+      "ar": "شو ترتيب الخطوات بعد التجزئة برسم الـ Record القديم؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Append header, compress, encrypt, add MAC",
+          "ar": "إضافة Header، ضغط، تشفير، إضافة MAC"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encrypt, compress, add MAC, append header",
+          "ar": "تشفير، ضغط، إضافة MAC، إضافة Header"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Optionally compress, add MAC, encrypt, append header",
+          "ar": "ضغط اختياري، إضافة MAC، تشفير، إضافة الـheader"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Add MAC, encrypt, compress, append header",
+          "ar": "إضافة MAC، تشفير، ضغط، إضافة Header"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "The legacy diagram places optional compression before the MAC and the outer header after encryption.",
+      "ar": "الرسم القديم بحط الضغط الاختياري قبل الـ MAC، والـ Header الخارجي بعد التشفير."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          9,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-record-mac-purpose",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which legacy Record operation provides message authentication and integrity protection?",
+      "ar": "أي خطوة بالـ Record القديم بتوفر توثيق الرسالة وحماية سلامتها؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Splitting data into fragments",
+          "ar": "تجزئة البيانات"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Compressing the fragment",
+          "ar": "ضغط الجزء"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Writing the version fields",
+          "ar": "كتابة حقول الإصدار"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Applying a MAC",
+          "ar": "إضافة MAC"
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "The Record layer applies a MAC using the algorithm in the current cipher spec.",
+      "ar": "طبقة Record بتضيف MAC باستخدام الخوارزمية المحددة بإعدادات التشفير الحالية."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          8,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-record-mac-scope",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "If the legacy Record layer produces several records, at what granularity does it apply a MAC?",
+      "ar": "إذا طبقة Record القديمة طلّعت عدة Records، على أي مستوى بتطبق الـ MAC؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Per record",
+          "ar": "لكل Record"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Once per TCP connection",
+          "ar": "مرة لكل اتصال TCP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Once per application write",
+          "ar": "مرة لكل عملية كتابة من التطبيق"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Once per batch of records",
+          "ar": "مرة لكل دفعة Records"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Slide 40 specifies a MAC per record, and slide 9 shows the step on an individual fragment.",
+      "ar": "سلايد 40 بحدد MAC لكل Record، وسلايد 9 ببيّن الخطوة على جزء واحد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          9,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-record-fields",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which field belongs to the outer header in the legacy Record format diagram?",
+      "ar": "أي حقل موجود بالـ Header الخارجي برسم صيغة الـ Record القديمة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Certificate signature",
+          "ar": "توقيع الشهادة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Content Type",
+          "ar": "Content Type"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "MAC",
+          "ar": "MAC"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Pre-master secret",
+          "ar": "Pre-master secret"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Slide 10 places Content Type in the outer header with the protocol version and length. The encrypted fragment is carried after that header.",
+      "ar": "سلايد 10 بحط Content Type بالـheader الخارجي مع إصدار البروتوكول والطول. الجزء المشفّر بيجي بعد الـheader."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-record-encrypted",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the illustrated legacy format, what falls inside the encrypted region?",
+      "ar": "بصيغة الـ Record القديمة المرسومة، شو جوّا الجزء المشفّر؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The Record header and TCP header",
+          "ar": "الـ Record Header والـ TCP Header"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Only the fragment, with the MAC in the outer header",
+          "ar": "بس الجزء والـ MAC في الـ Header الخارجي"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The fragment, optionally compressed, together with its MAC",
+          "ar": "الجزء، وممكن يكون مضغوط، مع الـ MAC تبعه"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only the content type and version fields",
+          "ar": "بس نوع المحتوى وحقول الإصدار"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "The encryption marker spans the fragment and MAC. The header is added afterward.",
+      "ar": "علامة التشفير بتشمل الجزء والـ MAC. الـ Header بنضاف بعدين."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          9,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-certificate-public",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which key from the server certificate lets the browser verify the server’s proof in the lecture example?",
+      "ar": "أي مفتاح من شهادة الـ Server بخلي المتصفح يتحقق من إثبات هويته بمثال المحاضرة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Server’s private key",
+          "ar": "المفتاح الخاص للـ Server"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Client’s private key",
+          "ar": "المفتاح الخاص للـ Client"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Session key",
+          "ar": "مفتاح الجلسة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Server’s public key",
+          "ar": "المفتاح العام للـ Server"
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "The server proves possession of the matching private key, and the browser uses the certified public key to check the proof.",
+      "ar": "الـ Server بثبت إنه معه المفتاح الخاص المقابل، والمتصفح بستخدم المفتاح العام من الشهادة ليتحقق من الإثبات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          13,
+          17
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-certificate-expiry",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which certificate check fails when the current date is after its validity period?",
+      "ar": "أي فحص للشهادة بفشل إذا تاريخ اليوم بعد انتهاء صلاحيتها؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Validity-period check",
+          "ar": "فحص فترة الصلاحية"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Issuer trust check",
+          "ar": "فحص الثقة بالجهة المصدرة"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Domain-name comparison",
+          "ar": "مقارنة اسم النطاق"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Client signature check",
+          "ar": "فحص توقيع الـ Client"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The verifier checks whether the current date falls inside the certificate’s validity period.",
+      "ar": "الطرف اللي بفحص الشهادة بتأكد إن تاريخ اليوم ضمن فترة صلاحيتها."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          13,
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-certificate-name",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the historical browser warning on slide 27, issuer trust and dates pass. Which check can still fail?",
+      "ar": "بتحذير المتصفح القديم بسلايد 27، فحص الثقة بالجهة المصدّرة والتواريخ ناجحين. أي فحص لسه ممكن يفشل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The site must send a client certificate",
+          "ar": "لازم الموقع يرسل شهادة Client"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Matching the certificate identity to the requested hostname",
+          "ar": "مطابقة هوية الشهادة مع اسم المضيف المطلوب"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The issuer must become the website operator",
+          "ar": "لازم الجهة المصدرة تصير مشغّل الموقع"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The validity period must begin on the connection date",
+          "ar": "لازم فترة الصلاحية تبدأ بتاريخ الاتصال"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The historical warning flags a certificate name that is invalid or does not match the site. The verifier checks the presented identity against the requested hostname.",
+      "ar": "التحذير القديم ببيّن إنه اسم الشهادة غير صالح أو ما بطابق الموقع. الطرف اللي بتحقق بقارن الهوية الموجودة بالشهادة باسم المضيف المطلوب."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          27,
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-issuer-signature",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "hard",
+    "text": {
+      "en": "Which key verifies the issuer’s signature on a server certificate in the lecture diagram?",
+      "ar": "أي مفتاح بفحص توقيع الجهة المصدرة على شهادة الـ Server حسب الرسم؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The server’s private key",
+          "ar": "المفتاح الخاص للـ Server"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The client’s session key",
+          "ar": "مفتاح جلسة الـ Client"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The issuing CA’s public key",
+          "ar": "المفتاح العام للـ CA المصدرة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The server’s public key",
+          "ar": "المفتاح العام للـ Server"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "The verifier uses the issuer’s public key for the certificate signature. The server public key is the subject key being certified.",
+      "ar": "التحقق من توقيع الشهادة بستخدم المفتاح العام للجهة المصدرة. مفتاح الـ Server العام هو المفتاح اللي الشهادة بتوثقه."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-client-proof",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "hard",
+    "text": {
+      "en": "In the client verification diagram, what verifies the user’s signature on the random data?",
+      "ar": "برسم التحقق من الـ Client، شو بفحص توقيع المستخدم على البيانات العشوائية؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The issuing CA’s public key",
+          "ar": "المفتاح العام للـ CA المصدرة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The server’s private key",
+          "ar": "المفتاح الخاص للـ Server"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The certificate serial number",
+          "ar": "الرقم التسلسلي للشهادة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The user’s public key",
+          "ar": "المفتاح العام للمستخدم"
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "The user’s public key verifies the user’s signature. The CA’s public key verifies the issuer’s signature on the certificate.",
+      "ar": "مفتاح المستخدم العام بفحص توقيع المستخدم، ومفتاح الـ CA العام بفحص توقيع الجهة المصدرة على الشهادة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-client-directory",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which directory service is checked in the lecture’s client certificate verification diagram?",
+      "ar": "أي خدمة دليل بفحصوها برسم التحقق من شهادة الـClient بالمحاضرة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "An LDAP directory",
+          "ar": "دليل LDAP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A DNS resolver",
+          "ar": "DNS resolver"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "An HTTP cache",
+          "ar": "ذاكرة HTTP مؤقتة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "An NTP server",
+          "ar": "خادم NTP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The illustrated workflow checks the user’s LDAP entry for the certificate.",
+      "ar": "الرسم فيه فحص لسجل المستخدم بدليل LDAP للتأكد من وجود الشهادة فيه."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-pre-master-size",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "How long is the pre-master secret in the lecture’s historical key-transport example?",
+      "ar": "قديش طول الـ pre-master secret بمثال نقل المفتاح التاريخي بالمحاضرة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "128 bytes",
+          "ar": "128 بايت"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "48 bytes",
+          "ar": "48 بايت"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "32 bytes",
+          "ar": "32 بايت"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "16 bytes",
+          "ar": "16 بايت"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The slide specifies 48 bytes for the pre-master secret in this historical example.",
+      "ar": "السلايد بحدد طول الـ pre-master secret بـ 48 بايت بهالمثال التاريخي."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-pre-master-decrypt",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the historical example, what lets the server recover the pre-master encrypted with its public key?",
+      "ar": "بالمثال التاريخي، شو بخلي الـ Server يسترجع الـ pre-master المشفّر بمفتاحه العام؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The CA’s private key",
+          "ar": "المفتاح الخاص للـ CA"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The session key derived later",
+          "ar": "مفتاح الجلسة اللي بينتج بعدين"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Its matching private key",
+          "ar": "مفتاحه الخاص المقابل"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The client’s public key",
+          "ar": "المفتاح العام للـ Client"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "The lecture’s public-key transport example uses the server’s matching private key to recover the secret.",
+      "ar": "بمثال النقل بالمفتاح العام بالمحاضرة، الـ Server بستخدم مفتاحه الخاص المقابل ليسترجع السر."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          18,
+          23,
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-key-derivation",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which derivation order is described in the historical key exchange slide?",
+      "ar": "شو ترتيب اشتقاق المفاتيح بسلايد تبادل المفاتيح التاريخي؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Master secret, session key, pre-master secret",
+          "ar": "Master secret، ثم session key، ثم pre-master secret"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Session key, pre-master secret, master secret",
+          "ar": "Session key، ثم pre-master secret، ثم master secret"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Session key, master secret, pre-master secret",
+          "ar": "Session key، ثم master secret، ثم pre-master secret"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Pre-master secret, master secret, session key",
+          "ar": "Pre-master secret، ثم master secret، ثم session key"
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "Both sides use the pre-master to derive the master secret, then derive session key material from it.",
+      "ar": "الطرفين بشتقوا الـ master secret من الـ pre-master، وبعدها بشتقوا منه مادة مفتاح الجلسة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-bulk-key",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "After setup in the lecture diagram, which key protects application data?",
+      "ar": "بعد الإعداد برسم المحاضرة، أي مفتاح بحمي بيانات التطبيق؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The session key",
+          "ar": "مفتاح الجلسة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The server’s certificate public key",
+          "ar": "المفتاح العام بشهادة الـ Server"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The issuer’s signing key",
+          "ar": "مفتاح توقيع الجهة المصدرة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The encrypted pre-master value",
+          "ar": "قيمة الـ pre-master المشفّرة"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The diagram shows the session key being used on application data after key setup.",
+      "ar": "الرسم ببيّن استخدام مفتاح الجلسة على بيانات التطبيق بعد تجهيز المفاتيح."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          19,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-fresh-key",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "What advantage does the lecture give for using a fresh session key for each connection?",
+      "ar": "شو الفائدة اللي بتذكرها المحاضرة لاستخدام مفتاح جلسة جديد لكل اتصال؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Every peer can reuse the same traffic key indefinitely",
+          "ar": "كل طرف بقدر يعيد استخدام مفتاح البيانات للأبد"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "One compromised traffic key alone does not reveal other independently derived keys.",
+          "ar": "انكشاف مفتاح حركة بيانات واحد لحاله ما بكشف المفاتيح الثانية المشتقة بشكل مستقل."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Certificate expiry no longer needs checking",
+          "ar": "ببطل في داعي لفحص انتهاء صلاحية الشهادة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Every connection can skip negotiation",
+          "ar": "كل اتصال بقدر يتخطى التفاوض"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Independent traffic keys limit the effect of exposing a single traffic key. In the historical RSA transport flow, exposure of the server’s RSA private key can also expose secrets from recorded handshakes.",
+      "ar": "مفاتيح حركة البيانات المستقلة بتحدّ من أثر انكشاف مفتاح واحد. بآلية نقل المفاتيح القديمة باستخدام RSA، انكشاف المفتاح الخاص للـServer ممكن كمان يكشف أسرار Handshakes مسجّلة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          19,
+          20,
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-hello-offers",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "How do the cipher fields differ between Client Hello and Server Hello in the legacy slides?",
+      "ar": "كيف بتختلف حقول الـ Cipher بين Client Hello وServer Hello بالسلايدات القديمة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Both messages contain only the selected suite",
+          "ar": "الرسالتين فيهم بس الـ suite المختارة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Neither message carries cipher information",
+          "ar": "ولا رسالة فيها معلومات الـ Cipher"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Client offers a list and server reports its choice",
+          "ar": "الـ Client بقترح قائمة والـ Server بعلن اختياره"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Client reports a choice and server offers a list",
+          "ar": "الـ Client بعلن اختياره والـ Server بقترح قائمة"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "The client advertises supported ciphers, and the server replies with the selected cipher suite.",
+      "ar": "الـ Client بعلن الـ Ciphers اللي بدعمها، والـ Server برد بالـ Cipher Suite المختارة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          25,
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-hello-random",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which field is shown as 32 bytes in both legacy Hello messages?",
+      "ar": "أي حقل طوله 32 بايت بالـ Hello من الطرفين في وصف SSL القديم؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Certificate signature",
+          "ar": "توقيع الشهادة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Pre-master secret",
+          "ar": "Pre-master secret"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Selected cipher suite",
+          "ar": "الـ Cipher Suite المختارة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Random value",
+          "ar": "القيمة العشوائية"
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "Both Hello slides specify a 32-byte random value.",
+      "ar": "سلايدات الـ Hello بتحدد قيمة عشوائية بطول 32 بايت لكل طرف."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-hello-reject",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "What does the server send in the slide’s description if it does not accept Client Hello?",
+      "ar": "حسب وصف السلايد، شو ببعث الـ Server إذا ما قبل Client Hello؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Handshake failure alert",
+          "ar": "تنبيه Handshake failure"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Server Hello Done",
+          "ar": "Server Hello Done"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Certificate Verify",
+          "ar": "Certificate Verify"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Application Data",
+          "ar": "Application Data"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Slide 32 contrasts an accepted Client Hello followed by Server Hello with a handshake failure alert on rejection.",
+      "ar": "سلايد 32 بوضح إن القبول بتبعه Server Hello والرفض بتبعه تنبيه Handshake failure."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-hello-request",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the lecture’s legacy flow, how can a client respond to a server Hello Request?",
+      "ar": "حسب تسلسل SSL القديم بالمحاضرة، كيف ممكن الـ Client يرد على Hello Request من الـ Server؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Send another Hello Request or Server Hello Done",
+          "ar": "يبعث Hello Request ثاني أو Server Hello Done"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ignore it or send Client Hello",
+          "ar": "يتجاهله أو يبعث Client Hello"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Send Server Hello or a server certificate",
+          "ar": "يبعث Server Hello أو شهادة Server"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Send application data or Client Finished immediately",
+          "ar": "يبعث بيانات تطبيق أو Client Finished فورًا"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The legacy server request invites the client to begin negotiation, and the slide allows the client to ignore it.",
+      "ar": "الطلب القديم بدعو الـ Client يبدأ التفاوض، والسلايد بذكر إنه ممكن يتجاهله."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          30,
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-server-flight",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "What marks the end of the server’s initial group of handshake messages in the detailed legacy diagram?",
+      "ar": "شو بحدد نهاية مجموعة رسائل الـ Handshake الأولى من الـ Server بالرسم القديم المفصل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Server Finished",
+          "ar": "Server Finished"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Certificate Verify",
+          "ar": "Certificate Verify"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Server Hello Done",
+          "ar": "Server Hello Done"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Server Hello",
+          "ar": "Server Hello"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "Server Hello Done appears after the server’s initial messages and before the client’s next group.",
+      "ar": "Server Hello Done بتيجي بعد رسائل الـ Server الأولى وقبل مجموعة رسائل الـ Client التالية."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          21,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-required-client-cert",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "The legacy server requires a client certificate, but the client has no suitable certificate. What server response does the slide describe?",
+      "ar": "الـ Server في SSL القديم بطلب شهادة Client بشكل إلزامي، والـ Client ما معه شهادة مناسبة. شو رد الـ Server حسب السلايد؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Continue without authenticating the client",
+          "ar": "يكمل بدون ما يتحقق من هوية الـClient"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reissue the server certificate as a client certificate",
+          "ar": "يعيد إصدار شهادة الـ Server كشهادة Client"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Send Client Finished on behalf of the client",
+          "ar": "يبعث Client Finished بدل الـ Client"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fatal handshake failure",
+          "ar": "فشل Handshake من نوع fatal"
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "The slide distinguishes optional certificate requests from policy requiring a certificate. The latter results in a fatal failure here.",
+      "ar": "السلايد بميّز بين طلب الشهادة بشكل اختياري وبين إلزامها. إذا كانت إلزامية بهالحالة، النتيجة فشل fatal."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-legacy-final",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "What does Change Cipher Spec signal immediately before Finished in this legacy flow?",
+      "ar": "شو بتعلن Change Cipher Spec قبل Finished مباشرة بهالتسلسل القديم؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use the newly negotiated cipher settings",
+          "ar": "استخدم إعدادات التشفير اللي اتفقنا عليها"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Restart certificate verification",
+          "ar": "عيد التحقق من الشهادة"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Start a new TCP connection",
+          "ar": "ابدأ اتصال TCP جديد"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fall back to unprotected application traffic",
+          "ar": "ارجع لبيانات تطبيق بدون حماية"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The slide places Change Cipher Spec before Finished to signal use of the negotiated settings.",
+      "ar": "السلايد بحط Change Cipher Spec قبل Finished عشان يعلن استخدام الإعدادات المتفق عليها."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          21,
+          38,
+          44
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-legacy-data-timing",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the illustrated full legacy handshake, when does encrypted application data appear?",
+      "ar": "بالـ Handshake القديم الكامل المرسوم، متى بتظهر بيانات التطبيق المشفّرة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Before Client Key Exchange",
+          "ar": "قبل Client Key Exchange"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "After both Finished messages",
+          "ar": "بعد رسالتي Finished من الطرفين"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Between Client Hello and Server Hello",
+          "ar": "بين Client Hello وServer Hello"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Immediately after the server certificate",
+          "ar": "مباشرة بعد شهادة الـ Server"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The diagram places encrypted data after both sides send Finished.",
+      "ar": "الرسم بحط البيانات المشفّرة بعد ما الطرفين يرسلوا Finished."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          11,
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-alert-fields",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "What information does the legacy Alert layer convey?",
+      "ar": "شو المعلومات اللي بتنقلها طبقة Alert القديمة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Source port and destination port",
+          "ar": "منفذ المصدر ومنفذ الوجهة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The offered and selected cipher lists",
+          "ar": "قوائم الـ Ciphers المعروضة والمختارة"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Severity and a description",
+          "ar": "درجة الخطورة ووصف التنبيه"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The traffic key and certificate chain",
+          "ar": "مفتاح البيانات وسلسلة الشهادات"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "The slide describes a severity, such as fatal, and a description of the alert.",
+      "ar": "السلايد بوصف درجة الخطورة، زي fatal، مع وصف للتنبيه."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          8,
+          42
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-fatal-scope",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "hard",
+    "text": {
+      "en": "How does the lecture describe the scope of a fatal alert on one legacy connection?",
+      "ar": "كيف بتوصف المحاضرة نطاق تأثير تنبيه fatal على اتصال قديم؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "End all existing connections and invalidate the session ID.",
+          "ar": "ينهي كل الاتصالات القائمة ويلغي Session ID."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "End the affected connection and allow new connections under the same session ID.",
+          "ar": "ينهي الاتصال المتأثر وبسمح باتصالات جديدة بنفس Session ID."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep the affected connection open and invalidate the session ID.",
+          "ar": "بخلّي الاتصال المتأثر مفتوح وبيلغي Session ID."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "End the affected connection and invalidate the ID. Existing connections in that session may continue.",
+          "ar": "ينهي الاتصال المتأثر وبيلغي المعرّف. الاتصالات القائمة بنفس الـSession ممكن تكمّل."
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "A fatal alert closes the affected connection immediately. Invalidating the session ID blocks new connections using it. Other already-established connections in that session may continue.",
+      "ar": "الـFatal Alert بسكّر الاتصال المتأثر فوراً. إلغاء Session ID بمنع فتح اتصالات جديدة باستخدامه. الاتصالات القائمة أصلاً بنفس الـSession ممكن تكمّل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          42
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-transcript",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which historical SSL 3.0 design change helps detect alteration of earlier negotiation messages?",
+      "ar": "أي تغيير تاريخي بتصميم SSL 3.0 بساعد بكشف تعديل رسائل التفاوض السابقة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Finished incorporates a hash of earlier handshake messages.",
+          "ar": "رسالة Finished بتتضمن Hash لرسائل الـHandshake السابقة."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The record header omits the version",
+          "ar": "الـ Record Header بحذف الإصدار"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The session uses a fixed traffic key",
+          "ar": "الجلسة بتستخدم مفتاح بيانات ثابت"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The server repeats the certificate in each application record",
+          "ar": "الـ Server بكرر الشهادة بكل Record للتطبيق"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Finished binds the handshake transcript to the exchange. If earlier messages were changed in transit, the peers can detect the mismatch when checking Finished.",
+      "ar": "رسالة Finished بتربط سجل رسائل الـHandshake بالتبادل. لو تغيّرت رسائل سابقة بالطريق، الطرفين بقدروا يكتشفوا الاختلاف وقت فحص Finished."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          45
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-export-mac",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "According to the historical comparison, how much export-cipher MAC key material is attributed to SSL 3.0 versus SSL 2.0?",
+      "ar": "حسب المقارنة التاريخية، قديش طول مادة مفتاح MAC لـ Export Cipher في SSL 3.0 مقارنة بـ SSL 2.0؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "32 bits versus 48 bits",
+          "ar": "32 بت مقابل 48 بت"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "128 bits versus 40 bits",
+          "ar": "128 بت مقابل 40 بت"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "40 bits versus 128 bits",
+          "ar": "40 بت مقابل 128 بت"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "128 bytes versus 40 bytes",
+          "ar": "128 بايت مقابل 40 بايت"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Slide 46 attributes 128 bits to SSL 3.0 and 40 bits to SSL 2.0 in its historical export-cipher comparison. Treat these as the figures for that comparison.",
+      "ar": "سلايد 46 بذكر 128 بت لـSSL 3.0 و40 بت لـSSL 2.0 بمقارنة خوارزميات التصدير القديمة. الأرقام تخص المقارنة هاي."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          46
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-v3-flexibility",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which key-exchange examples does the lecture list under SSL 3.0’s generalized protocol?",
+      "ar": "أي أمثلة لتبادل المفاتيح بتذكرها المحاضرة تحت البروتوكول الأعم في SSL 3.0؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Diffie–Hellman and RC4",
+          "ar": "Diffie–Hellman وRC4"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "RSA and DES",
+          "ar": "RSA وDES"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Diffie–Hellman and Fortezza",
+          "ar": "Diffie–Hellman وFortezza"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fortezza and RC2",
+          "ar": "Fortezza وRC2"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "The SSL 3.0 comparison names Diffie–Hellman and Fortezza as key-exchange examples.",
+      "ar": "مقارنة SSL 3.0 بتذكر Diffie–Hellman وFortezza كأمثلة لتبادل المفاتيح."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          47
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-v3-chains",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which certificate capability does the lecture attribute to both peers in SSL 3.0?",
+      "ar": "أي قدرة متعلقة بالشهادات بتنسبها المحاضرة للطرفين في SSL 3.0؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sharing the server’s private key",
+          "ar": "مشاركة المفتاح الخاص للـ Server"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Renewing the other peer’s certificate",
+          "ar": "تجديد شهادة الطرف الثاني"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Omitting certificate trust checks",
+          "ar": "تخطي فحص الثقة بالشهادة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Sending certificate chains",
+          "ar": "إرسال سلاسل شهادات"
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "The comparison explicitly says that both server and client can send chains of certificates.",
+      "ar": "المقارنة بتذكر صراحة إن الـ Server والـ Client بقدروا يرسلوا سلاسل شهادات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          47
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-fragmentation",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "What does the first Record operation in the diagram do to a large block of application data?",
+      "ar": "شو بتعمل أول خطوة بالـ Record بكتلة كبيرة من بيانات التطبيق حسب الرسم؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Divides it into fragments for record processing",
+          "ar": "بقسّمها لأجزاء عشان تنعالج كسجلات"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Compresses the entire block before splitting it",
+          "ar": "بضغط الكتلة كاملة قبل تقسيمها"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Adds a MAC to the whole block before splitting it",
+          "ar": "بضيف MAC للكتلة كاملة قبل تقسيمها"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encrypts the whole block before splitting it",
+          "ar": "بشفّر الكتلة كاملة قبل تقسيمها"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Fragmentation breaks the input into smaller pieces before the protection steps shown in the diagram.",
+      "ar": "التجزئة بتقسم البيانات الداخلة لأجزاء أصغر قبل خطوات الحماية الظاهرة بالرسم."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          8,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-certificate-trust",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "The server presents a certificate chain with no path to a trust anchor accepted by the client. Which check fails?",
+      "ar": "الـServer قدّم سلسلة شهادات وما في مسار لمرجع ثقة بعتمده الـClient. أي فحص بفشل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Comparing the current date with certificate validity dates",
+          "ar": "مقارنة تاريخ اليوم مع تواريخ صلاحية الشهادة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Establishing trust in the certificate issuer through the chain",
+          "ar": "إثبات الثقة بالجهة المصدّرة للشهادة من خلال السلسلة"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Matching the requested hostname to the certificate identity",
+          "ar": "مطابقة اسم المضيف المطلوب مع هوية الشهادة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Checking the server’s proof of private-key possession",
+          "ar": "فحص إثبات إن المفتاح الخاص مع الـServer"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Slide 34 illustrates issuer trust. In a chain, an intermediate issuer can be validated through a path to a trust anchor the client accepts. Here that path is missing.",
+      "ar": "سلايد 34 بوضّح فحص الثقة بالجهة المصدّرة. بالسلسلة ممكن نتحقق من جهة وسيطة من خلال مسار لمرجع ثقة بعتمده الـClient. هون المسار مش موجود."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          14,
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-compress-offer",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "Where would you find the selected compression method in the historical negotiation described by the slides?",
+      "ar": "وين بتلاقي طريقة الضغط المختارة بالتفاوض التاريخي الموصوف بالسلايدات؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The client’s Finished message",
+          "ar": "رسالة Finished من الـ Client"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The first application message",
+          "ar": "أول رسالة تطبيق"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Server Hello",
+          "ar": "Server Hello"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The certificate’s serial number",
+          "ar": "الرقم التسلسلي للشهادة"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "The historical Client Hello offers compression methods. The historical Server Hello carries the selected method.",
+      "ar": "Client Hello في الوصف التاريخي بعرض طرق الضغط، وServer Hello فيه الطريقة المختارة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-legacy-cert-type",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "easy",
+    "text": {
+      "en": "What format does the lecture identify as typical for the server certificate in its legacy SSL flow?",
+      "ar": "أي صيغة بتذكرها المحاضرة كصيغة شائعة لشهادة الـ Server بتسلسل SSL القديم؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "SSL Record v3",
+          "ar": "SSL Record v3"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "TCP/IP",
+          "ar": "TCP/IP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "LDAP v3",
+          "ar": "LDAP v3"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "X.509 v3",
+          "ar": "X.509 v3"
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "The server certificate slide names X.509 version 3 as the usual example.",
+      "ar": "سلايد شهادة الـ Server بذكر X.509 الإصدار الثالث كمثال شائع."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-legacy-alert-layer",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the lecture’s architecture, where do Alert messages go for record processing?",
+      "ar": "حسب معمارية المحاضرة، لوين بتروح رسائل Alert عشان تنعالج كـ Records؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "To the SSL Record layer",
+          "ar": "إلى طبقة SSL Record"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Directly to IP",
+          "ar": "مباشرة لطبقة IP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "To the HTTP application",
+          "ar": "إلى تطبيق HTTP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "To the certificate directory",
+          "ar": "إلى دليل الشهادات"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The legacy SSL stack sends Alert messages to Record. When compression is negotiated, Record applies it to alerts as it does to other content.",
+      "ar": "ببنية SSL القديمة، رسائل Alert بتنرسل لطبقة Record. إذا الطرفين اتفقوا على الضغط، طبقة Record بتطبقه على التنبيهات زي باقي المحتوى."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          7,
+          41,
+          42
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-v3-handshake-timing",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which change in handshake timing does the historical comparison attribute to SSL 3.0?",
+      "ar": "أي تغيير بتوقيت الـ Handshake بتنسبه المقارنة التاريخية لـ SSL 3.0؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Server Hello is sent only after application data",
+          "ar": "Server Hello بتنرسل بس بعد بيانات التطبيق"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The client can initiate a handshake later on an existing connection",
+          "ar": "الـ Client بقدر يبدأ Handshake لاحقًا على اتصال موجود"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The handshake only occurs before the TCP connection",
+          "ar": "الـ Handshake بصير بس قبل اتصال TCP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client may initiate a handshake only at the beginning",
+          "ar": "الـ Client بقدر يبدأ Handshake بس ببداية الاتصال"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The slide contrasts the initial-only behavior in SSL 2.0 with the ability to initiate another handshake in SSL 3.0.",
+      "ar": "السلايد بقارن بين SSL 2.0 اللي المصافحة فيه بالبداية فقط وSSL 3.0 اللي بيسمح ببدء مصافحة لاحقًا."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          47
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-plain-family",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "What does the plain client’s AF_INET and SOCK_STREAM choice indicate in this example?",
+      "ar": "شو بيدل اختيار AF_INET وSOCK_STREAM بالـ Plain Client بهالمثال؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "An IPv6 stream socket",
+          "ar": "Socket تدفق على IPv6"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "An IPv6 datagram socket",
+          "ar": "سوكِت IPv6 من نوع datagram"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "An IPv4 stream socket",
+          "ar": "Socket تدفق على IPv4"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "An IPv4 datagram socket",
+          "ar": "Socket حزم منفصلة على IPv4"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "The client creates an IPv4 stream socket for its TCP connection.",
+      "ar": "الـ Client بعمل Socket تدفق على IPv4 لاتصال TCP."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/client.py",
+        "lineNumbers": [
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-plain-connect",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "easy",
+    "text": {
+      "en": "What destination does the plain client pass to connect((HOST, PORT)) after resolving both variables in the script?",
+      "ar": "بعد ما تتبّع قيم HOST وPORT بالكود، شو الوجهة اللي الـClient العادي بمررها لـconnect((HOST, PORT))؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "127.0.0.1 port 5443",
+          "ar": "127.0.0.1 على المنفذ 5443"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "localhost port 443",
+          "ar": "localhost على المنفذ 443"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "0.0.0.0 port 5000",
+          "ar": "0.0.0.0 على المنفذ 5000"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "127.0.0.1 port 5000",
+          "ar": "127.0.0.1 على المنفذ 5000"
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "The arguments to connect resolve to the configured loopback address and port 5000.",
+      "ar": "القيم اللي بتوصل لـ connect هي عنوان Loopback المحدد والمنفذ 5000."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/client.py",
+        "lineNumbers": [
+          3,
+          4,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-plain-bind",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which call associates the plain server socket with its configured local endpoint?",
+      "ar": "أي استدعاء بربط Socket الـ Plain Server بعنوانه ومنفذه المحليين؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "bind((HOST, PORT))",
+          "ar": "bind((HOST, PORT))"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "listen(1)",
+          "ar": "listen(1)"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "accept()",
+          "ar": "accept()"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "recv(1024)",
+          "ar": "recv(1024)"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The explicit bind uses HOST and PORT before listen and accept.",
+      "ar": "استدعاء bind بستخدم HOST وPORT قبل listen وaccept."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/server.py",
+        "lineNumbers": [
+          8,
+          9,
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-plain-accept",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which object receives the message and sends the reply in the plain server?",
+      "ar": "أي كائن بستقبل الرسالة وببعث الرد بالـ Plain Server؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "HOST, the address string",
+          "ar": "HOST اللي فيه نص العنوان"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "conn returned by accept()",
+          "ar": "conn اللي رجع من accept()"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "server, the listening socket",
+          "ar": "server، الـ Socket اللي بسمع للاتصالات"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "addr returned by accept()",
+          "ar": "addr اللي رجع من accept()"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The socket named server listens. Its accept() call returns conn, the socket that receives the message and sends the reply.",
+      "ar": "السوكِت اللي اسمها server بتستنى الاتصالات. الدالة accept() بترجّع conn، وهي السوكِت اللي بتستقبل الرسالة وبتبعت الرد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/server.py",
+        "lineNumbers": [
+          13,
+          17,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-plain-send",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "easy",
+    "text": {
+      "en": "What converts the plain client’s message string into bytes for transmission?",
+      "ar": "شو بحوّل نص رسالة الـ Plain Client لبايتات قبل الإرسال؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "client.connect()",
+          "ar": "client.connect()"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "client.recv(1024)",
+          "ar": "client.recv(1024)"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "message.encode()",
+          "ar": "message.encode()"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "message.decode()",
+          "ar": "message.decode()"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "The argument to sendall is the byte representation returned by encode.",
+      "ar": "القيمة الممررة لـ sendall هي البايتات اللي برجعها encode."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/client.py",
+        "lineNumbers": [
+          10,
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-plain-recv",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "What does 1024 represent in the plain client’s recv(1024) call?",
+      "ar": "شو بيمثل 1024 باستدعاء recv(1024) عند الـ Plain Client؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The exact reply length in bytes",
+          "ar": "طول الرد بالبايت بالضبط"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The local TCP port",
+          "ar": "منفذ TCP المحلي"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The number of characters printed",
+          "ar": "عدد الأحرف المطبوعة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The maximum bytes requested in that receive call",
+          "ar": "أقصى عدد بايتات مطلوبة بهالاستدعاء"
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "recv(1024) returns up to 1024 bytes. TCP is a byte stream, so one call can return only part of the reply. The code decodes whichever bytes that call returns.",
+      "ar": "recv(1024) بترجّع لحد 1024 بايت. TCP عبارة عن تدفّق بايتات، فممكن استدعاء واحد يرجّع جزء من الرد. الكود بعمل decode للبايتات اللي رجعت بهالاستدعاء."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/client.py",
+        "lineNumbers": [
+          14
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-plain-close",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "easy",
+    "text": {
+      "en": "In what order does the plain server explicitly close the two sockets?",
+      "ar": "بأي ترتيب الـ Plain Server بسكّر الـ Sockets صراحة بالكود؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accepted connection, then listening socket",
+          "ar": "الاتصال المقبول، بعدين Socket الاستماع"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Listening socket, then accepted connection",
+          "ar": "Socket الاستماع، بعدين الاتصال المقبول"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Both sockets close together in a with block",
+          "ar": "السوكِتين بسكّروا مع بعض ضمن with"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only the listening socket is closed",
+          "ar": "بنسكّر Socket الاستماع لحاله"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The last two calls are conn.close() followed by server.close().",
+      "ar": "آخر استدعاءين هم conn.close() وبعده server.close()."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/server.py",
+        "lineNumbers": [
+          22,
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-one-client",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which code structure makes each server script handle a single accepted connection per run?",
+      "ar": "أي جزء من بنية الكود بخلي كل نسخة Server تتعامل مع اتصال مقبول واحد بكل تشغيل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The loopback address allows exactly one connection per run",
+          "ar": "عنوان Loopback بسمح باتصال واحد فقط بكل تشغيل"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "One accept call followed by exchange and teardown, with no accept loop",
+          "ar": "استدعاء accept واحد وبعده تبادل رسائل وإغلاق، بدون حلقة accept"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "listen(1) limits the entire run to one accepted client",
+          "ar": "listen(1) بتحدد طول تشغيل البرنامج بـClient واحد مقبول"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "recv(1024) automatically closes the listening socket",
+          "ar": "recv(1024) بسكّر Socket الاستماع تلقائيًا"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Both scripts accept once, handle that connection and close the listening socket. The listen argument concerns the queue of pending connections.",
+      "ar": "النسختين بقبلوا اتصال واحد وبتعاملوا معه وبسكّروا Socket الاستماع. قيمة listen إلها علاقة بطابور الاتصالات المنتظرة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/server.py",
+        "lineNumbers": [
+          9,
+          13,
+          22,
+          23
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          17,
+          21,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-client-trust",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which argument specifies the trust file in the TLS client context?",
+      "ar": "أي وسيط بحدد ملف الثقة بسياق الـ TLS Client؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "server_hostname=\"localhost\"",
+          "ar": "server_hostname=\"localhost\""
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "ssl.PROTOCOL_TLS_SERVER",
+          "ar": "ssl.PROTOCOL_TLS_SERVER"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "cafile=\"server.crt\"",
+          "ar": "cafile=\"server.crt\""
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "keyfile=\"server.key\"",
+          "ar": "keyfile=\"server.key\""
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "The client initializes a server-authentication context with server.crt as its CA file.",
+      "ar": "الـ Client بجهز سياق للتحقق من هوية الـ Server، وبستخدم server.crt كملف الثقة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "secure_tls/client.py",
+        "lineNumbers": [
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-client-role",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "easy",
+    "text": {
+      "en": "What peer is the client context configured to authenticate via ssl.Purpose.SERVER_AUTH?",
+      "ar": "أي طرف سياق الـ Client مجهّز للتحقق من هويته باستخدام ssl.Purpose.SERVER_AUTH؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The client only",
+          "ar": "الـClient بس"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Both peers",
+          "ar": "الطرفين"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Neither peer",
+          "ar": "ولا طرف"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The server",
+          "ar": "الـServer"
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "SERVER_AUTH establishes the client context’s purpose as authenticating a server.",
+      "ar": "SERVER_AUTH بحدد وظيفة سياق الـ Client للتحقق من هوية الـ Server."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "secure_tls/client.py",
+        "lineNumbers": [
+          8,
+          9,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-server-context",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which constant configures the secure server’s SSLContext for the server role?",
+      "ar": "أي ثابت بجهز SSLContext على النسخة الآمنة لدور الـ Server؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "ssl.PROTOCOL_TLS_SERVER",
+          "ar": "ssl.PROTOCOL_TLS_SERVER"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "ssl.Purpose.SERVER_AUTH",
+          "ar": "ssl.Purpose.SERVER_AUTH"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "ssl.TLSVersion.TLSv1_2",
+          "ar": "ssl.TLSVersion.TLSv1_2"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "socket.SOCK_STREAM",
+          "ar": "socket.SOCK_STREAM"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The secure server constructs an SSLContext with the server protocol constant and then wraps the connection with server_side=True.",
+      "ar": "الـ TLS Server بعمل SSLContext بثابت دور الـ Server، وبغلّف الاتصال باستخدام server_side=True."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          7,
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-version-floor",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "What policy does the secure server’s minimum_version assignment express?",
+      "ar": "شو السياسة اللي بتحددها minimum_version بالـ TLS Server؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "SSL 3.0 is negotiated automatically",
+          "ar": "بيتم التفاوض على SSL 3.0 تلقائياً"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "TLS 1.2 is the minimum permitted version",
+          "ar": "TLS 1.2 هو أقل إصدار مسموح"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Only TLS 1.2 is permitted",
+          "ar": "المسموح بس TLS 1.2"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "TLS 1.2 is the maximum permitted version",
+          "ar": "TLS 1.2 هو أعلى إصدار مسموح"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "minimum_version sets a floor. The shown code has no matching TLS 1.2 ceiling.",
+      "ar": "minimum_version بتحدد الحد الأدنى. الكود الظاهر ما بحط TLS 1.2 كحد أعلى."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-server-key-file",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "easy",
+    "text": {
+      "en": "What pair of files does the secure server load as its certificate and private key, respectively?",
+      "ar": "أي ملفين الـ TLS Server بحمّلهم للشهادة والمفتاح الخاص بالترتيب؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "client.py and server.crt",
+          "ar": "client.py وserver.crt"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "server.py and server.key",
+          "ar": "server.py وserver.key"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "server.crt and server.key",
+          "ar": "server.crt وserver.key"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "server.key and server.crt",
+          "ar": "server.key وserver.crt"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "load_cert_chain assigns server.crt to certfile and server.key to keyfile.",
+      "ar": "load_cert_chain بيمرر server.crt لـ certfile وserver.key لـ keyfile."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-connect-wrap",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which operation follows TCP setup in both secure scripts?",
+      "ar": "أي عملية بتيجي بعد إنشاء اتصال TCP بالنسختين الآمنتين؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Load the server certificate and key after accepting TCP.",
+          "ar": "يحمّل شهادة ومفتاح الـServer بعد قبول اتصال TCP."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Set the minimum TLS version after establishing TCP.",
+          "ar": "يضبط الحد الأدنى لإصدار TLS بعد إنشاء اتصال TCP."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Send the encoded message on the original TCP socket.",
+          "ar": "يبعت الرسالة بعد تحويلها لبايتات على سوكِت TCP الأصلية."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wrap the connected socket using the TLS context.",
+          "ar": "يغلّف السوكِت المتصلة باستخدام TLS context."
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "The client wraps the socket from create_connection and the server wraps conn from accept.",
+      "ar": "الـ Client بغلّف الـ Socket اللي رجع من create_connection، والـ Server بغلّف conn اللي رجع من accept."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "secure_tls/client.py",
+        "lineNumbers": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          21,
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-connect-name",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "How does the TLS client distinguish the network destination from the name passed to the TLS layer?",
+      "ar": "كيف الـ TLS Client بميّز بين وجهة الشبكة والاسم اللي بمرّره لطبقة TLS؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Connect to 127.0.0.1:5443 and pass localhost as server_hostname",
+          "ar": "بتصل مع 127.0.0.1:5443 وبمرر localhost كـ server_hostname"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Connect to localhost:5000 and pass 127.0.0.1 as server_hostname",
+          "ar": "بتصل مع localhost:5000 وبمرر 127.0.0.1 كـ server_hostname"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Connect to 127.0.0.1:5443 and pass server.crt as server_hostname",
+          "ar": "بتصل مع 127.0.0.1:5443 وبمرر server.crt كـ server_hostname"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Connect to 127.0.0.1:443 and omit server_hostname",
+          "ar": "بتصل مع 127.0.0.1:443 وبدون server_hostname"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "create_connection uses 127.0.0.1:5443 as the TCP destination. The TLS client uses localhost for hostname verification, and Wireshark shows it as the SNI in Client Hello, frame 4.",
+      "ar": "create_connection بستخدم 127.0.0.1:5443 كوجهة TCP. الـTLS Client بستخدم localhost للتحقق من اسم المضيف، وWireshark بعرِضه كـSNI برسالة Client Hello بالفريم 4."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "secure_tls/client.py",
+        "lineNumbers": [
+          4,
+          5,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      {
+        "kind": "wireshark",
+        "screenshot": "image(7).png — frame 4"
+      }
+    ]
+  },
+  {
+    "id": "tls-tls-observability",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which calls report the connection’s negotiated TLS version and cipher?",
+      "ar": "أي استدعاءين ببيّنوا إصدار TLS والـ Cipher اللي اتفق عليهم الطرفين بالاتصال؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "create_default_context() and bind() before connection",
+          "ar": "create_default_context() وbind() قبل الاتصال"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "version() and cipher() on the wrapped socket",
+          "ar": "version() وcipher() على الـ Socket المغلّف"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "listen(1) and accept() on the listening socket",
+          "ar": "listen(1) وaccept() على Socket الاستماع"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "encode() and decode() on the message",
+          "ar": "encode() وdecode() على الرسالة"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Both scripts call version() and cipher() on the live wrapped socket. version() reports the negotiated protocol version and cipher() returns negotiated cipher information.",
+      "ar": "السكربتين بستدعوا version() وcipher() على السوكِت المغلّفة. version() بترجّع إصدار البروتوكول المتفق عليه وcipher() بترجّع معلومات عن التشفير المتفق عليه."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "secure_tls/client.py",
+        "lineNumbers": [
+          20,
+          21
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          25,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-tls-io-path",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which objects carry the application messages in the secure scripts?",
+      "ar": "أي كائنات بتمر فيها رسائل التطبيق بالنسختين الآمنتين؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "sock on the client and secure_conn on the server",
+          "ar": "sock عند الـClient وsecure_conn عند الـServer"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "secure_sock on the client and conn on the server",
+          "ar": "secure_sock عند الـClient وconn عند الـServer"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "secure_sock on the client and secure_conn on the server",
+          "ar": "secure_sock عند الـClient وsecure_conn عند الـServer"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "sock on the client and conn on the server",
+          "ar": "sock عند الـClient وconn عند الـServer"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "The application calls sendall and recv on the wrapped socket objects.",
+      "ar": "التطبيق بستدعي sendall وrecv على كائنات الـ Socket المغلّفة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "secure_tls/client.py",
+        "lineNumbers": [
+          25,
+          27
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          28,
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-same-reply",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which application behavior is preserved from the plain server to the TLS server?",
+      "ar": "أي سلوك للتطبيق ضل نفسه لما انتقلنا من الـ Plain Server للـ TLS Server؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Listening on port 5000",
+          "ar": "الاستماع على المنفذ 5000"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Sending the reply on an unwrapped socket",
+          "ar": "إرسال الرد على Socket بدون تغليف"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Closing the accepted socket with an explicit conn.close() call",
+          "ar": "إغلاق الاتصال المقبول باستدعاء conn.close() صراحة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Sending the same acknowledgement text",
+          "ar": "إرسال نفس نص تأكيد الاستلام"
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "Both send the byte string Message received successfully! using their respective connection objects.",
+      "ar": "النسختين ببعتوا البايتات للنص Message received successfully! باستخدام كائن الاتصال الخاص بكل نسخة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/server.py",
+        "lineNumbers": [
+          20
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-tls-cleanup",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "How is connection cleanup expressed in the secure client compared with the plain client?",
+      "ar": "كيف مكتوب إغلاق الاتصال بالـ TLS Client مقارنة بالـ Plain Client؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The secure client uses nested with blocks and the plain client calls close() explicitly",
+          "ar": "الـ TLS Client بستخدم كتل with متداخلة والـ Plain Client بستدعي close() صراحة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Both clients call close() explicitly on a TLS socket",
+          "ar": "الـ Clients الاثنين بستدعوا close() صراحة على TLS Socket"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The secure client only closes its context and the plain client uses with blocks",
+          "ar": "الـ TLS Client بس بسكّر الـ Context والـ Plain Client بستخدم كتل with"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Both clients rely on closing the listening socket",
+          "ar": "الـ Clients الاثنين بعتمدوا على إغلاق Socket الاستماع"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The secure client uses context managers for the original and wrapped sockets. The plain client ends with client.close().",
+      "ar": "الـ TLS Client بستخدم with للـ Socket الأصلي والمغلّف. الـ Plain Client بختم بـ client.close()."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/client.py",
+        "lineNumbers": [
+          18
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "secure_tls/client.py",
+        "lineNumbers": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          29
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-capture-plain-vs-secure",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "The project sends the same message in both examples. What changes in Secure TLS?",
+      "ar": "المشروع ببعت نفس الرسالة بالمثالين. شو اللي بتغيّر بـ Secure TLS؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The client sends the message using UDP.",
+          "ar": "الـ Client ببعت الرسالة باستخدام UDP."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "TLS encrypts the message sent over TCP.",
+          "ar": "TLS بشفّر الرسالة اللي بتنبعت فوق TCP."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The message is protected because it is converted to bytes.",
+          "ar": "الرسالة بتصير محمية لأنها تحوّلت لـ bytes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The message is protected by the port number alone.",
+          "ar": "رقم البورت لحاله بحمي الرسالة."
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Both Python clients contain the same message text. The plain client sends its bytes on TCP and the secure client sends them through a TLS-wrapped TCP socket. The selected frame in each screenshot is a SYN with no TCP payload.",
+      "ar": "الـClient بالكودين بحتوي على نفس نص الرسالة. العادي ببعت البايتات على TCP، والآمن ببعتها على سوكِت TCP مغلّفة بـTLS. الفريم المحدد بكل صورة هو SYN وما فيه TCP payload."
+    },
+    "image": "assets/tls13-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5443, showing TCP and TLS 1.3 rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5443، بتعرض حزم TCP وTLS 1.3 والـ Frame الأول المحدد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(7).png — selected frame 1"
+      },
+      {
+        "kind": "wireshark",
+        "screenshot": "image(8).png — selected frame 1"
+      },
+      {
+        "kind": "code",
+        "filename": "plain_tcp/client.py",
+        "lineNumbers": [
+          10,
+          12
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "secure_tls/client.py",
+        "lineNumbers": [
+          14,
+          17,
+          23,
+          25
+        ]
+      },
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-capture-project-ports",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which pair matches the TCP display filters above the two packet lists?",
+      "ar": "أي زوج بطابق فلاتر TCP الظاهرة فوق قائمتي الفريمات؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Plain TCP: 5443. Secure TLS: 5000.",
+          "ar": "Plain TCP على 5443 وSecure TLS على 5000."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Both examples use 5000.",
+          "ar": "المثالين على 5000."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Both examples use 5443.",
+          "ar": "المثالين على 5443."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Plain TCP: 5000. Secure TLS: 5443.",
+          "ar": "Plain TCP على 5000 وSecure TLS على 5443."
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "The display filters use 5000 for Plain TCP and 5443 for Secure TLS. Both values match the destination ports in frame 1 of the respective captures.",
+      "ar": "فلاتر العرض بتستخدم 5000 لـPlain TCP و5443 لـSecure TLS. القيمتين بطابقوا منافذ الوجهة بالفريم 1 بكل صورة."
+    },
+    "image": "assets/plain-tcp-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5000, showing packet rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5000، بتعرض قائمة الحزم والـ Frame الأول المحدد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(8).png — display filter and frame 1"
+      },
+      {
+        "kind": "wireshark",
+        "screenshot": "image(7).png — display filter and frame 1"
+      },
+      {
+        "kind": "code",
+        "filename": "plain_tcp/server.py",
+        "lineNumbers": [
+          4,
+          8
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          5,
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-capture-transport",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "Why does the Secure TLS capture also contain rows labeled TCP?",
+      "ar": "ليش بلقطة Secure TLS في سطور مكتوب عليها TCP كمان؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "TLS runs over TCP in this project.",
+          "ar": "TLS بشتغل فوق TCP بهالمشروع."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "TLS replaces TCP as the transport protocol.",
+          "ar": "TLS بحل محل TCP كبروتوكول نقل."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The secure connection uses UDP for transport.",
+          "ar": "الاتصال الآمن بستخدم UDP للنقل."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "TCP is the name of the TLS encryption algorithm.",
+          "ar": "TCP هو اسم خوارزمية التشفير بـ TLS."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Frames 1–3 establish the TCP connection before the Client Hello in frame 4. The server code wraps the accepted TCP socket with TLS.",
+      "ar": "الفريمات 1–3 بتنشئ اتصال TCP قبل Client Hello بالفريم 4. كود الـServer بغلّف سوكِت TCP المقبولة باستخدام TLS."
+    },
+    "image": "assets/tls13-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5443, showing TCP and TLS 1.3 rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5443، بتعرض حزم TCP وTLS 1.3 والـ Frame الأول المحدد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(7).png — frames 1–4"
+      },
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          6
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          15,
+          21,
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-tls-first",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "What frame number and Info label mark the first TLS row in Wireshark?",
+      "ar": "شو رقم الفريم ووصف Info لأول صف TLS بـWireshark؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Server Hello in frame 6",
+          "ar": "Server Hello بـ Frame 6"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Application Data in frame 9",
+          "ar": "Application Data بـ Frame 9"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "SYN in frame 1",
+          "ar": "SYN بـ Frame 1"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Client Hello in frame 4",
+          "ar": "Client Hello بـ Frame 4"
+        }
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": {
+      "en": "In the Wireshark capture, frame 4 is the first TLS row and its Info label is Client Hello. Slides 29 and 31 show the historical counterpart.",
+      "ar": "بصورة Wireshark أول صف TLS هو الفريم 4 وبعمود Info مكتوب Client Hello. سلايدات 29 و31 بتبيّن الرسالة المقابلة بسياق SSL القديم."
+    },
+    "image": "assets/tls13-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5443, showing TCP and TLS 1.3 rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5443، بتعرض حزم TCP وTLS 1.3 والـ Frame الأول المحدد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(7).png — frame 4"
+      },
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          29,
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-capture-server-hello",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "Frame 6 has multiple labels in Info. Which label identifies the server’s response to the client’s offer?",
+      "ar": "الفريم 6 فيه أكثر من تسمية بعمود Info. أي تسمية بتحدد رد الـServer على العرض اللي بعته الـClient؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Application Data",
+          "ar": "Application Data"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Client Hello",
+          "ar": "Client Hello"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Server Hello",
+          "ar": "Server Hello"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Change Cipher Spec",
+          "ar": "Change Cipher Spec"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "Server Hello in frame 6 answers Client Hello in frame 4. The other labels in frame 6 describe additional records carried in that frame.",
+      "ar": "Server Hello بالفريم 6 هو الرد على Client Hello بالفريم 4. التسميات الثانية بالفريم 6 بتوصف Records إضافية موجودة بنفس الفريم."
+    },
+    "image": "assets/tls13-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5443, showing TCP and TLS 1.3 rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5443، بتعرض حزم TCP وTLS 1.3 والـ Frame الأول المحدد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(7).png — frames 4 and 6"
+      },
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          29,
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-capture-observed-version",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which TLS version is shown in the Protocol column for the secure exchange?",
+      "ar": "أي إصدار TLS ظاهر بعمود Protocol للاتصال الآمن؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "TLS 1.0",
+          "ar": "TLS 1.0"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "TLS 1.3",
+          "ar": "TLS 1.3"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "SSL 3.0",
+          "ar": "SSL 3.0"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "TLS 1.2",
+          "ar": "TLS 1.2"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The TLS rows are labeled TLSv1.3 in the Protocol column.",
+      "ar": "سطور TLS مكتوب عليها TLSv1.3 بعمود Protocol."
+    },
+    "image": "assets/tls13-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5443, showing TCP and TLS 1.3 rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5443، بتعرض حزم TCP وTLS 1.3 والـ Frame الأول المحدد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(7).png"
+      }
+    ]
+  },
+  {
+    "id": "tls-tls-application-label",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "What can you tell from the Application Data label in the TLS capture?",
+      "ar": "شو بتقدر تعرف من كلمة Application Data بلقطة TLS؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The row proves that a specific certificate was accepted",
+          "ar": "السطر بثبت إنه تم قبول شهادة محددة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The label identifies which application string is in the record",
+          "ar": "التصنيف بحدد أي نص تطبيق موجود بالـ Record"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wireshark shows the record label, but the protected content is not readable in the screenshot.",
+          "ar": "Wireshark بفرجي اسم الـ Record، بس المحتوى المشفّر مش مقروء بالصورة."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The row visibly prints the Python client’s full message",
+          "ar": "السطر بعرض رسالة Python Client كاملة كنص واضح"
+        }
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": {
+      "en": "In TLS 1.3, Application Data can be the outer label for protected handshake messages, alerts or application bytes. Wireshark shows the outer labels in frames 6 and 8. The bytes pane shows frame 1, the TCP SYN.",
+      "ar": "بـTLS 1.3 ممكن Application Data تكون التسمية الخارجية لرسائل Handshake أو تنبيهات أو بايتات تطبيق محمية. Wireshark بعرِض التسميات الخارجية بالفريمين 6 و8. لوحة البايتات بتعرض الفريم 1، وهو TCP SYN."
+    },
+    "image": "assets/tls13-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5443, showing TCP and TLS 1.3 rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5443، بتعرض حزم TCP وTLS 1.3 والـ Frame الأول المحدد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(7).png — frames 6 and 8, selected frame 1"
+      },
+      {
+        "kind": "chapter",
+        "chapterName": "RFC 9846, §§5.2–5.3"
+      }
+    ]
+  },
+  {
+    "id": "tls-tls-version-evidence",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which pair correctly reports the server configuration floor and the version label in frame 6, respectively?",
+      "ar": "أي زوج بذكر الحد الأدنى بإعدادات الـServer وبعدين تسمية الإصدار بالفريم 6 بالترتيب؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Minimum TLS 1.3, observed TLS 1.2",
+          "ar": "الحد الأدنى TLS 1.3 والظاهر TLS 1.2"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Minimum TLS 1.2, observed TLS 1.3",
+          "ar": "الحد الأدنى TLS 1.2 والظاهر TLS 1.3"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Minimum TLS 1.2, observed TLS 1.2",
+          "ar": "الحد الأدنى TLS 1.2 والظاهر TLS 1.2"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Minimum TLS 1.3, observed TLS 1.3",
+          "ar": "الحد الأدنى TLS 1.3 والظاهر TLS 1.3"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The code’s floor is TLS 1.2, while Wireshark labels the secure exchange TLSv1.3.",
+      "ar": "الحد الأدنى بالكود هو TLS 1.2، وWireshark بصنّف التبادل الآمن TLSv1.3."
+    },
+    "image": "assets/tls13-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5443, showing TCP and TLS 1.3 rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5443، بتعرض حزم TCP وTLS 1.3 والـ Frame الأول المحدد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(7).png — frame 6, Protocol column"
+      },
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-compatibility-ccs",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "Wireshark shows Change Cipher Spec in the TLS 1.3 capture. Does it have the effect described on SSL slide 44?",
+      "ar": "Wireshark بعرِض Change Cipher Spec بلقطة TLS 1.3. إلها نفس التأثير المذكور بسلايد SSL رقم 44؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It is a compatibility record and does not switch cipher state.",
+          "ar": "هي Record للتوافق وما بتغيّر حالة التشفير."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It activates the negotiated cipher state just as in legacy SSL.",
+          "ar": "بتفعّل حالة التشفير المتفق عليها زي SSL القديم."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It resets the cipher state to plaintext.",
+          "ar": "بترجّع حالة التشفير لنص مكشوف."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It switches the session back to SSL 3.0.",
+          "ar": "بترجّع الجلسة لـSSL 3.0."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Legacy SSL used this message to activate pending settings. A TLS 1.3 compatibility Change Cipher Spec is ignored when received in the allowed handshake window.",
+      "ar": "بـSSL القديم كانت الرسالة بتفعّل الإعدادات المعلّقة. بـTLS 1.3 الطرف المستقبل بتجاهل رسالة التوافق هاي إذا وصلته ضمن الفترة المسموحة من الـHandshake."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          44
+        ]
+      },
+      {
+        "kind": "wireshark",
+        "screenshot": "image(7).png — frames 6 and 8"
+      },
+      {
+        "kind": "chapter",
+        "chapterName": "RFC 9846, §5 and Appendix E.4"
+      }
+    ]
+  },
+  {
+    "id": "tls-cipher-function",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the historical Record operation, which setting determines how to encrypt bytes, and which determines how to compute the MAC?",
+      "ar": "بعمليات Record القديمة، أي إعداد بحدد طريقة تشفير البايتات وأي واحد بحدد طريقة حساب MAC؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The symmetric cipher, then the MAC algorithm",
+          "ar": "خوارزمية التشفير المتماثل، وبعدين خوارزمية MAC"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The MAC algorithm, then the symmetric cipher",
+          "ar": "خوارزمية MAC، وبعدين خوارزمية التشفير المتماثل"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The compression method, then the symmetric cipher",
+          "ar": "طريقة الضغط، وبعدين خوارزمية التشفير المتماثل"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The symmetric cipher, then the compression method",
+          "ar": "خوارزمية التشفير المتماثل، وبعدين طريقة الضغط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The historical cipher spec determines the separate algorithms for confidentiality and record authentication.",
+      "ar": "الـCipher Spec القديم بحدد خوارزميات منفصلة للسرية والتحقق من سلامة وأصالة الـRecord."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          4,
+          8,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-identity-vs-integrity",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "hard",
+    "text": {
+      "en": "In the lecture’s historical example, a client verifies the server’s proof but a later record fails its MAC check. Which interpretation fits both results?",
+      "ar": "بالمثال القديم بالمحاضرة، الـClient تحقق من إثبات هوية الـServer بس Record لاحقة فشلت بفحص MAC. أي تفسير بناسب النتيجتين؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The server proved possession of its private key, but the later record failed integrity verification.",
+          "ar": "الـServer أثبت إن المفتاح الخاص معه، بس الـRecord اللاحقة فشلت بفحص السلامة."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The server failed the identity check, but the record passed its MAC check.",
+          "ar": "الـServer فشل بفحص الهوية، بس الـRecord نجحت بفحص MAC."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The proof passed, which also proves every later record is intact.",
+          "ar": "إثبات الهوية نجح، وهذا بثبت كمان سلامة كل Record لاحقة."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The failed MAC identifies the certificate issuer as untrusted.",
+          "ar": "فشل MAC بحدد إن جهة إصدار الشهادة مش موثوقة."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The certificate proof and record MAC protect different stages. A successful proof cannot substitute for verifying each protected record.",
+      "ar": "إثبات الهوية وفحص MAC بحموا مراحل مختلفة. نجاح إثبات الهوية ما بغني عن فحص كل Record محمية."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          8,
+          17,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-missing-cert-request",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the legacy flow shown, the server sends Server Hello Done without requesting a client certificate. What does the client do about its certificate?",
+      "ar": "بالتسلسل القديم بالرسم، الـServer بعث Server Hello Done بدون ما يطلب شهادة الـClient. شو بعمل الـClient بشهادته؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It omits the client certificate message.",
+          "ar": "بتخطّى رسالة شهادة الـClient."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It sends its certificate immediately after Server Hello Done.",
+          "ar": "ببعث شهادته مباشرة بعد Server Hello Done."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It sends a no-certificate alert instead of sending its certificate.",
+          "ar": "ببعث تنبيه no-certificate بدل شهادته."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It requests the server certificate again before sending its certificate.",
+          "ar": "بطلب شهادة الـServer مرة ثانية قبل ما يبعث شهادته."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Slide 35 makes sending the client certificate conditional on receiving a request. The no-certificate response belongs to the requested-but-unavailable case.",
+      "ar": "سلايد 35 بشرط وصول طلب قبل إرسال شهادة الـClient. رد no-certificate لحالة الشهادة المطلوبة لما ما تكون متوفرة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          29,
+          35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-verify-before-secret",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the lecture’s simplified historical sequence, which step comes between receiving the certificate and sending the secret?",
+      "ar": "بالتسلسل القديم المبسّط بالمحاضرة، أي خطوة بتيجي بين استلام الشهادة وإرسال السر؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Verify the server’s proof using the certified public key.",
+          "ar": "يتحقق من إثبات الـServer باستخدام المفتاح العام الموجود بالشهادة."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use the session key to verify the server’s proof.",
+          "ar": "يستخدم مفتاح الجلسة للتحقق من إثبات الـServer."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Send protected application data using the newly derived key.",
+          "ar": "يبعث بيانات التطبيق المحمية بالمفتاح المشتق الجديد."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Have the server decrypt the secret using its private key.",
+          "ar": "يخلّي الـServer يفك تشفير السر بمفتاحه الخاص."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The simplified exchange verifies the server’s proof first. The client sends the encrypted secret only afterward.",
+      "ar": "بالتبادل المبسّط أول إشي بتحقق الـClient من إثبات الـServer. بعدها ببعت السر المشفّر."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          15,
+          16,
+          17,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-certificate-vs-proof",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "hard",
+    "text": {
+      "en": "A peer copies the public certificate in the lecture’s example but lacks the corresponding private key. Which part of the simplified exchange can it reproduce?",
+      "ar": "طرف نسخ الشهادة العامة بمثال المحاضرة بس ما معه المفتاح الخاص المقابل. أي جزء من التبادل المبسّط بقدر يعمله؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Present the certificate, but not generate the matching proof.",
+          "ar": "يقدّم الشهادة، بس ما بقدر يولّد الإثبات المطابق."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Generate the matching proof, but not present the certificate.",
+          "ar": "يولّد الإثبات المطابق، بس ما بقدر يقدّم الشهادة."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Present the certificate and generate the matching proof.",
+          "ar": "يقدّم الشهادة ويولّد الإثبات المطابق."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Neither present the certificate nor generate the matching proof.",
+          "ar": "ما بقدر يقدّم الشهادة ولا يولّد الإثبات المطابق."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The certificate contains the public key and can be presented separately. The proof in the example requires the corresponding private key.",
+      "ar": "الشهادة فيها المفتاح العام وممكن تقديمها بشكل منفصل. الإثبات بالمثال بده المفتاح الخاص المقابل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          13,
+          15,
+          17
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-hello-request-repeat",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "A legacy server has sent Hello Request and the requested handshake is still in progress. What does slide 30 say about another Hello Request?",
+      "ar": "Server قديم بعث Hello Request والـHandshake المطلوبة لسه شغّالة. شو بحكي سلايد 30 عن طلب Hello Request ثاني؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wait until a handshake has completed before sending another request.",
+          "ar": "يستنى لحد ما تخلص Handshake قبل ما يبعث طلب ثاني."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Send a second request as soon as Client Hello arrives.",
+          "ar": "يبعث الطلب الثاني أول ما توصل Client Hello."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Send a second request immediately after Server Hello.",
+          "ar": "يبعث الطلب الثاني مباشرة بعد Server Hello."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Send a request after every record until the handshake finishes.",
+          "ar": "يبعث طلب بعد كل Record لحد ما تخلص الـHandshake."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Slide 30 says the server waits for handshake completion before repeating the request.",
+      "ar": "سلايد 30 بحكي إن الـServer بستنى انتهاء الـHandshake قبل ما يكرر الطلب."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-compress-disabled",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "hard",
+    "text": {
+      "en": "If a legacy SSL connection uses null compression with an active MAC and cipher, which stages still protect the fragment?",
+      "ar": "إذا اتصال SSL قديم بستخدم null compression ومعه MAC وتشفير شغّالين، أي مراحل لسه بتحمي الجزء؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Compute the MAC over the uncompressed fragment, then encrypt the fragment and MAC.",
+          "ar": "يحسب MAC على الجزء بدون ضغط، وبعدين يشفّر الجزء والـMAC."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encrypt the uncompressed fragment, then compute a MAC over the ciphertext.",
+          "ar": "يشفّر الجزء بدون ضغط، وبعدين يحسب MAC على النص المشفّر."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Compute the MAC over the fragment and send both without encryption.",
+          "ar": "يحسب MAC على الجزء وببعتهم الاثنين بدون تشفير."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encrypt the fragment and omit the MAC because compression is disabled.",
+          "ar": "يشفّر الجزء ويلغي MAC لأنه الضغط معطّل."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Null compression leaves the fragment unchanged. The historical pipeline still computes a MAC and encrypts the fragment with it.",
+      "ar": "خيار null compression بخلّي الجزء زي ما هو. بالخطوات القديمة لسه بينحسب MAC وبينشفّر الجزء معه."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          9,
+          40
+        ]
+      },
+      {
+        "kind": "chapter",
+        "chapterName": "RFC 6101, §§5.2.2–5.2.3"
+      }
+    ]
+  },
+  {
+    "id": "tls-shared-cipher",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "hard",
+    "text": {
+      "en": "A legacy client offers suites X and Y, and the server supports Y and Z. Which selection can the server return if it accepts the offer?",
+      "ar": "Client قديم عرض X وY، والـServer بدعم Y وZ. أي اختيار بقدر الـServer يرجّع إذا قبل العرض؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Y only",
+          "ar": "Y بس"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "X only",
+          "ar": "X بس"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Z only",
+          "ar": "Z بس"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "X and Z together",
+          "ar": "X وZ مع بعض"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Server Hello selects one suite supported by both peers. Y is the only shared option in this scenario.",
+      "ar": "Server Hello بتحدد Cipher Suite واحدة بدعمها الطرفين. Y هي الخيار المشترك الوحيد بهالحالة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          5,
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-finished-order",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "theory",
+    "difficulty": "medium",
+    "text": {
+      "en": "In slide 38’s legacy sequence, which event immediately follows Client Finished?",
+      "ar": "بتسلسل SSL القديم بسلايد 38، أي حدث بيجي مباشرة بعد Client Finished؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The server sends Change Cipher Spec.",
+          "ar": "الـServer ببعت Change Cipher Spec."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The client sends Change Cipher Spec.",
+          "ar": "الـClient ببعت Change Cipher Spec."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The server sends its certificate.",
+          "ar": "الـServer ببعت شهادته."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The client sends Client Key Exchange.",
+          "ar": "الـClient ببعت Client Key Exchange."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The slide shows the client’s Change Cipher Spec and Finished first. The server then sends its Change Cipher Spec and Finished.",
+      "ar": "السلايد ببيّن Change Cipher Spec وFinished من الـClient أول. بعدين الـServer ببعت Change Cipher Spec وFinished الخاصات فيه."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "CH 3 - SSL.pdf",
+        "slideNumbers": [
+          38
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tls-plain-remove-encode",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "hard",
+    "text": {
+      "en": "The plain client keeps message as a str. What happens if line 12 passes message directly to client.sendall instead of calling encode() first?",
+      "ar": "الـClient العادي خلّى message من نوع str. شو بصير إذا سطر 12 مرّر message مباشرة لـclient.sendall بدون encode()؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The send raises a type error because sendall expects bytes-like data.",
+          "ar": "الإرسال بعطي TypeError لأنه sendall بتتوقع بيانات من نوع bytes-like."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "sendall uses UTF-8 automatically and sends the same bytes.",
+          "ar": "sendall بتستخدم UTF-8 تلقائياً وبتبعت نفس البايتات."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "sendall sends the string using the encoding picked by the server.",
+          "ar": "sendall بتبعت النص بالترميز اللي اختاره الـServer."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The send succeeds and the server converts the string to bytes.",
+          "ar": "الإرسال بنجح والـServer بحوّل النص لبايتات."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The screenshot explicitly encodes the string before passing it to sendall. A Python str is not a bytes-like argument for that call.",
+      "ar": "الصورة بتبيّن تحويل النص لبايتات قبل تمريره لـsendall. النوع str ببايثون مش وسيط bytes-like لهالاستدعاء."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/client.py",
+        "lineNumbers": [
+          10,
+          12
+        ]
+      }
+    ],
+    "language": "python",
+    "code": "message = \"Hello Server! This is a secret message.\"\n\nclient.sendall(message.encode())"
+  },
+  {
+    "id": "tls-plain-reply-order",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the plain code, which event must happen on the server before the client can display the server’s acknowledgement?",
+      "ar": "بالكود العادي، شو لازم يصير بالـServer قبل ما الـClient يقدر يعرض رسالة تأكيد الاستلام؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The server calls conn.sendall with the acknowledgement bytes.",
+          "ar": "الـServer بستدعي conn.sendall مع بايتات رسالة التأكيد."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The server opens a second listener on port 5000.",
+          "ar": "الـServer بفتح سوكِت استماع ثانية على منفذ 5000."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The server calls recv again after sending its acknowledgement.",
+          "ar": "الـServer بستدعي recv مرة ثانية بعد إرسال التأكيد."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The server explicitly closes the listening socket before sending.",
+          "ar": "الـServer بسكّر سوكِت الاستماع بشكل صريح قبل ما يبعث."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The client sends first, then reads and displays its reply. The server reads, prints and sends the acknowledgement on conn.",
+      "ar": "الـClient ببعت أول، وبعدين بقرأ الرد وبعرضه. الـServer بقرأ وبطبع وببعت رسالة التأكيد على conn."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/client.py",
+        "lineNumbers": [
+          12,
+          14,
+          16
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "plain_tcp/server.py",
+        "lineNumbers": [
+          17,
+          18,
+          20
+        ]
+      }
+    ],
+    "language": "python",
+    "code": "# plain_tcp/client.py\nclient.sendall(message.encode())\n\nresponse = client.recv(1024).decode()\n\nprint(f\"Server says: {response}\")\n\n# plain_tcp/server.py\nmessage = conn.recv(1024).decode()\nprint(f\"Client says: {message}\")\n\nconn.sendall(b\"Message received successfully!\")"
+  },
+  {
+    "id": "tls-plain-handle-address",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the plain server, what is addr used for after accept() returns?",
+      "ar": "بالـServer العادي، لشو بستخدم addr بعد ما ترجع accept()؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Display the connected peer’s address.",
+          "ar": "يعرض عنوان الطرف المتصل."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Receive the client’s message.",
+          "ar": "يستقبل رسالة الـClient."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Send the acknowledgement bytes.",
+          "ar": "يبعث بايتات رسالة التأكيد."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Set the server’s listen backlog.",
+          "ar": "يضبط طابور الانتظار للـServer."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Line 15 interpolates addr into the connected-peer log. The program performs message I/O on conn.",
+      "ar": "سطر 15 بطبع addr ضمن رسالة بتعرض عنوان الطرف المتصل. البرنامج بتبادل الرسائل على conn."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/server.py",
+        "lineNumbers": [
+          13,
+          15,
+          17,
+          20
+        ]
+      }
+    ],
+    "language": "python",
+    "code": "conn, addr = server.accept()\n\nprint(f\"Connected by {addr}\")\n\nmessage = conn.recv(1024).decode()"
+  },
+  {
+    "id": "tls-plain-port-coordination",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "hard",
+    "text": {
+      "en": "If only the plain server’s PORT is changed from 5000 to 5001, what must change so the shown client still targets it?",
+      "ar": "إذا غيّرنا PORT بالـServer العادي من 5000 لـ5001 بس، شو لازم نغيّر عشان الـClient المعروض يضل يتصل فيه؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Set the client’s destination PORT to 5001.",
+          "ar": "نضبط PORT الوجهة عند الـClient على 5001."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Set the server’s listen backlog to 5001.",
+          "ar": "نضبط طابور الاستماع عند الـServer على 5001."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Set the client’s recv limit to 5001.",
+          "ar": "نضبط الحد الأقصى لـrecv عند الـClient على 5001."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Set the client’s HOST to 0.0.0.0 and keep PORT at 5000.",
+          "ar": "نضبط HOST عند الـClient على 0.0.0.0 ونخلّي PORT على 5000."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The server binds to its new port while the client still passes its own PORT to connect. Matching the new destination requires updating the client PORT.",
+      "ar": "الـServer بعمل bind عالمنفذ الجديد، والـClient لسه بمرر PORT من إعداداته لـconnect. عشان يطابق الوجهة الجديدة لازم نغيّر PORT عند الـClient."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/client.py",
+        "lineNumbers": [
+          3,
+          4,
+          8
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "plain_tcp/server.py",
+        "lineNumbers": [
+          3,
+          4,
+          8,
+          9
+        ]
+      }
+    ],
+    "language": "python",
+    "code": "# plain_tcp/client.py\nHOST = \"127.0.0.1\"\nPORT = 5000\nclient.connect((HOST, PORT))\n\n# plain_tcp/server.py\nHOST = \"127.0.0.1\"\nPORT = 5000\nserver.bind((HOST, PORT))\nserver.listen(1)"
+  },
+  {
+    "id": "tls-tls-both-read-first",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "hard",
+    "text": {
+      "en": "Suppose the secure client moves its blocking recv before sendall, and the server is unchanged. After a successful handshake, what happens if neither side closes and no timeout is set?",
+      "ar": "لو الـClient الآمن قدّم recv اللي بتستنّى على sendall، والـServer ضل زي ما هو، شو بصير بعد Handshake ناجحة إذا ولا طرف سكّر وما في Timeout؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Both sides wait for application bytes before either sends.",
+          "ar": "الطرفين بستنوّا بايتات التطبيق قبل ما أي واحد يبعث."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The server sends its acknowledgement as soon as the handshake ends.",
+          "ar": "الـServer ببعت رسالة التأكيد أول ما تخلص الـHandshake."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The client’s recv sends its message implicitly.",
+          "ar": "recv عند الـClient بتبعت رسالته تلقائياً."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The server’s recv delivers the Client Hello as application text.",
+          "ar": "recv عند الـServer بتسلّم Client Hello كنص للتطبيق."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Each program’s send call would now follow a blocking read. With no application bytes sent, neither reaches its send call.",
+      "ar": "هيك استدعاء الإرسال بكل برنامج بيجي بعد قراءة بتستنّى. بدون ما تنبعت بايتات التطبيق، ولا برنامج بوصل لاستدعاء الإرسال."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "secure_tls/client.py",
+        "lineNumbers": [
+          25,
+          27
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          28,
+          31
+        ]
+      }
+    ],
+    "language": "python",
+    "code": "# secure_tls/client.py\nsecure_sock.sendall(message.encode())\n\nresponse = secure_sock.recv(1024).decode()\n\n# secure_tls/server.py\nmessage = secure_conn.recv(1024).decode()\nprint(f\"Client says: {message}\")\n\nsecure_conn.sendall(b\"Message received successfully!\")"
+  },
+  {
+    "id": "tls-tls-omit-hostname",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "hard",
+    "text": {
+      "en": "What happens if server_hostname is omitted from the shown client’s wrap_socket call while the default server-authentication context is kept?",
+      "ar": "شو بصير إذا شلنا server_hostname من wrap_socket بالـClient المعروض وخلّينا Context التحقق الافتراضي للـServer؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wrapping fails because hostname checking requires a server hostname.",
+          "ar": "التغليف بفشل لأن فحص اسم المضيف بده اسم الـServer."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The TCP destination IP automatically becomes the verified hostname.",
+          "ar": "عنوان IP لوجهة TCP بصير تلقائياً اسم المضيف اللي بينفحص."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The certificate filename becomes the verified hostname.",
+          "ar": "اسم ملف الشهادة بصير اسم المضيف اللي بينفحص."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The client verifies the hostname from the first application reply.",
+          "ar": "الـClient بتحقق من اسم المضيف من أول رد للتطبيق."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The default server-authentication context enables hostname checking. The explicit argument supplies the name for that check.",
+      "ar": "Context التحقق الافتراضي للـServer بفعّل فحص اسم المضيف. الوسيط الصريح بعطي الاسم اللازم للفحص."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "secure_tls/client.py",
+        "lineNumbers": [
+          8,
+          9,
+          10,
+          14,
+          15,
+          16,
+          17
+        ]
+      }
+    ],
+    "language": "python",
+    "code": "context = ssl.create_default_context(\n    ssl.Purpose.SERVER_AUTH,\n    cafile=\"server.crt\"\n)\n\nwith socket.create_connection((HOST, PORT)) as sock:\n    with context.wrap_socket(\n        sock,\n        server_hostname=\"localhost\"\n    ) as secure_sock:"
+  },
+  {
+    "id": "tls-plain-remove-decode",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "medium",
+    "text": {
+      "en": "If the plain client removes decode() from line 14, what type does response hold when that receive succeeds?",
+      "ar": "إذا الـClient العادي شال decode() من سطر 14، شو نوع response لما ينجح الاستقبال؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "bytes",
+          "ar": "bytes"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "str",
+          "ar": "str"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "int",
+          "ar": "int"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "socket",
+          "ar": "socket"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "recv returns bytes. The shown decode call converts them to str before the print statement.",
+      "ar": "recv بترجّع bytes. استدعاء decode الظاهر بحوّلها لـstr قبل الطباعة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "plain_tcp/client.py",
+        "lineNumbers": [
+          14,
+          16
+        ]
+      }
+    ],
+    "language": "python",
+    "code": "response = client.recv(1024).decode()\n\nprint(f\"Server says: {response}\")"
+  },
+  {
+    "id": "tls-tls-cert-load-failure",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "hard",
+    "text": {
+      "en": "If the secure server’s load_cert_chain raises an exception that the script does not catch, how far does the shown code get?",
+      "ar": "إذا load_cert_chain بالـServer الآمن طلعت Exception والكود ما التقطها، لوين بوصل تنفيذ الكود المعروض؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It stops before creating or binding the listener.",
+          "ar": "بوقّف قبل إنشاء سوكِت الاستماع أو ربطها."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It binds and listens but stops after accept().",
+          "ar": "بعمل bind وlisten بس بوقّف بعد accept()."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It accepts TCP and then fails only inside wrap_socket.",
+          "ar": "بقبل TCP وبفشل بس داخل wrap_socket."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It falls back to accepting plain TCP and returns a reply.",
+          "ar": "برجع يقبل TCP عادي وببعث رد."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The certificate load is before socket creation, bind and listen. An uncaught exception stops execution before those calls.",
+      "ar": "تحميل الشهادة قبل إنشاء السوكِت وbind وlisten. الـException اللي ما تم التقاطها بتوقّف التنفيذ قبل هالاستدعاءات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          7,
+          10,
+          11,
+          12,
+          15,
+          16,
+          17
+        ]
+      }
+    ],
+    "language": "python",
+    "code": "context.load_cert_chain(\n    certfile=\"server.crt\",\n    keyfile=\"server.key\"\n)\n\nserver = socket.socket(socket.AF_INET, socket.SOCK_STREAM)\nserver.bind((HOST, PORT))\nserver.listen(1)"
+  },
+  {
+    "id": "tls-tls-client-read-limit",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "python",
+    "difficulty": "hard",
+    "text": {
+      "en": "If the secure client changes its single recv(1024) to recv(1) and reads no further, how much of the server’s acknowledgement can that line read?",
+      "ar": "إذا الـClient الآمن غيّر recv(1024) الوحيدة لـrecv(1) وما قرأ زيادة، قديش من رسالة التأكيد بقدر هالسطر يقرأ؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "At most one byte",
+          "ar": "بايت واحد كحد أقصى"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Exactly one full TLS record",
+          "ar": "TLS Record كاملة بالضبط"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Exactly one full application reply",
+          "ar": "رد التطبيق كامل بالضبط"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The entire reply because the server calls sendall",
+          "ar": "الرد كامل لأنه الـServer بستدعي sendall"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The size limits the bytes returned by that call. TLS and the peer’s sendall call do not make recv(1) return the full reply.",
+      "ar": "الحجم بحدد أقصى عدد بايتات بترجع بهالاستدعاء. TLS وsendall عند الطرف الثاني ما بخلّوا recv(1) ترجع الرد كامل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "code",
+        "filename": "secure_tls/client.py",
+        "lineNumbers": [
+          25,
+          27,
+          29
+        ]
+      },
+      {
+        "kind": "code",
+        "filename": "secure_tls/server.py",
+        "lineNumbers": [
+          31
+        ]
+      }
+    ],
+    "language": "python",
+    "code": "# secure_tls/client.py\nresponse = secure_sock.recv(1024).decode()\n\n# secure_tls/server.py\nsecure_conn.sendall(b\"Message received successfully!\")"
+  },
+  {
+    "id": "tls-capture-plain-handshake",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which flags appear in order in the first three rows of the plain capture?",
+      "ar": "شو ترتيب الأعلام بأول ثلاث صفوف بلقطة Plain TCP؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "SYN → SYN, ACK → ACK",
+          "ar": "SYN → SYN, ACK → ACK"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "ACK → SYN → SYN, ACK",
+          "ar": "ACK → SYN → SYN, ACK"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "SYN → ACK → FIN, ACK",
+          "ar": "SYN → ACK → FIN, ACK"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "PSH, ACK → SYN → ACK",
+          "ar": "PSH, ACK → SYN → ACK"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The Info column shows SYN, then SYN with ACK, then ACK in frames 1, 2 and 3.",
+      "ar": "عمود Info ببيّن SYN وبعدين SYN مع ACK وبعدين ACK بالفريمات 1 و2 و3."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(8).png — frames 1–3"
+      }
+    ],
+    "image": "assets/plain-tcp-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5000, showing packet rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5000، بتعرض قائمة الحزم والـ Frame الأول المحدد."
+    }
+  },
+  {
+    "id": "tls-capture-plain-payload-size",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "In frame 4 of the plain capture, what TCP payload length does Info show after Len=?",
+      "ar": "بالفريم 4 من لقطة Plain TCP، شو طول TCP payload المكتوب بعمود Info بعد Len=؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "39 bytes",
+          "ar": "39 بايت"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "105 bytes",
+          "ar": "105 بايت"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "66 bytes",
+          "ar": "66 بايت"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "0 bytes",
+          "ar": "0 بايت"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Info shows Len=39 for the TCP payload. The separate Length column shows 105 for the whole captured frame.",
+      "ar": "عمود Info ببيّن Len=39 للـTCP payload. عمود Length المنفصل فيه 105 للفريم الملتقط كامل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(8).png — frame 4, Length and Info columns"
+      }
+    ],
+    "image": "assets/plain-tcp-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5000, showing packet rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5000، بتعرض قائمة الحزم والـ Frame الأول المحدد."
+    }
+  },
+  {
+    "id": "tls-capture-plain-reply-direction",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which of frames 4–6 carries TCP payload from the plain server back to the client?",
+      "ar": "أي فريم من 4 لـ6 بحمل TCP payload من الـServer العادي راجع للـClient؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Frame 6",
+          "ar": "الفريم 6"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Frame 4",
+          "ar": "الفريم 4"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Frame 5",
+          "ar": "الفريم 5"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Frames 4 and 5",
+          "ar": "الفريمين 4 و5"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Frame 6 travels from port 5000 to 49744 with Len=30. Frame 5 has the same direction with Len=0, and frame 4 travels the opposite way.",
+      "ar": "الفريم 6 رايح من المنفذ 5000 لـ49744 ومعه Len=30. الفريم 5 بنفس الاتجاه بس Len=0، والفريم 4 بالاتجاه المعاكس."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(8).png — frames 4–6"
+      }
+    ],
+    "image": "assets/plain-tcp-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5000, showing packet rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5000، بتعرض قائمة الحزم والـ Frame الأول المحدد."
+    }
+  },
+  {
+    "id": "tls-capture-plain-first-fin",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which endpoint sends the first FIN shown in the plain capture?",
+      "ar": "أي طرف بعث أول FIN ظاهر بلقطة Plain TCP؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The server endpoint on port 5000",
+          "ar": "طرف الـServer على المنفذ 5000"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The client endpoint on port 49744",
+          "ar": "طرف الـClient على المنفذ 49744"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Both endpoints in the same frame",
+          "ar": "الطرفين بنفس الفريم"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Neither endpoint in the displayed rows",
+          "ar": "ولا طرف بالصفوف الظاهرة"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Frame 8 is the first row with FIN and goes from 5000 to 49744. The client’s FIN appears in frame 9.",
+      "ar": "الفريم 8 أول صف فيه FIN ورايح من 5000 لـ49744. الـFIN عند الـClient بظهر بالفريم 9."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(8).png — frames 8–10"
+      }
+    ],
+    "image": "assets/plain-tcp-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5000, showing packet rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5000، بتعرض قائمة الحزم والـ Frame الأول المحدد."
+    }
+  },
+  {
+    "id": "tls-capture-selected-syn-bytes",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "The plain capture highlights frame 1. What does the visible bytes pane show?",
+      "ar": "لقطة Plain TCP محددة الفريم 1. شو بتعرض لوحة البايتات الظاهرة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The bytes of the selected initial TCP SYN",
+          "ar": "بايتات TCP SYN الأولى المحددة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The bytes of the first client message in frame 4",
+          "ar": "بايتات أول رسالة من الـClient بالفريم 4"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Only the server’s acknowledgement text",
+          "ar": "نص تأكيد الاستلام من الـServer بس"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The concatenated payloads of all displayed frames",
+          "ar": "الـPayloads المجمّعة من كل الفريمات الظاهرة"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Frame 1 is selected and its Info shows SYN with Len=0. The bytes pane corresponds to that selected frame.",
+      "ar": "الفريم 1 هو المحدد وعمود Info ببيّن SYN مع Len=0. لوحة البايتات تابعة لهالفريم."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(8).png — selected frame 1 and frame 4"
+      }
+    ],
+    "image": "assets/plain-tcp-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5000, showing packet rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5000، بتعرض قائمة الحزم والـ Frame الأول المحدد."
+    }
+  },
+  {
+    "id": "tls-capture-sni-visible",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "What SNI hostname does Wireshark display in the secure Client Hello row?",
+      "ar": "شو اسم المضيف SNI اللي بعرضه Wireshark بصف Client Hello الآمن؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "localhost",
+          "ar": "localhost"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "127.0.0.1",
+          "ar": "127.0.0.1"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "server.crt",
+          "ar": "server.crt"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "5443",
+          "ar": "5443"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The Info column in frame 4 shows SNI=localhost. The Source and Destination columns show the loopback IP separately.",
+      "ar": "عمود Info بالفريم 4 ببيّن SNI=localhost. عمودَي المصدر والوجهة ببيّنوا عنوان IP للـLoopback بشكل منفصل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(7).png — frame 4, Info column"
+      }
+    ],
+    "image": "assets/tls13-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5443, showing TCP and TLS 1.3 rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5443، بتعرض حزم TCP وTLS 1.3 والـ Frame الأول المحدد."
+    }
+  },
+  {
+    "id": "tls-capture-secure-client-port",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "In the secure capture, which source port does frame 1 show for the initiating TCP client?",
+      "ar": "بلقطة Secure TLS، شو منفذ المصدر اللي ببيّنه الفريم 1 للـClient اللي بدأ اتصال TCP؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "37320",
+          "ar": "37320"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "5443",
+          "ar": "5443"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "49744",
+          "ar": "49744"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "5000",
+          "ar": "5000"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The SYN in frame 1 goes from 37320 to 5443. The server reverses those endpoints in frame 2.",
+      "ar": "الـSYN بالفريم 1 رايح من 37320 لـ5443. الـServer بعكس الطرفين بالفريم 2."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(7).png — frames 1 and 2"
+      }
+    ],
+    "image": "assets/tls13-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5443, showing TCP and TLS 1.3 rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5443، بتعرض حزم TCP وTLS 1.3 والـ Frame الأول المحدد."
+    }
+  },
+  {
+    "id": "tls-capture-loopback-endpoints",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "wireshark",
+    "difficulty": "easy",
+    "text": {
+      "en": "Why do the Source and Destination columns show the same IP in the secure capture?",
+      "ar": "ليش عمودَي المصدر والوجهة بعرضوا نفس عنوان IP بلقطة Secure TLS؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Both peers communicate on the local loopback interface.",
+          "ar": "الطرفين بتواصلوا على واجهة Loopback المحلية."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wireshark replaces the destination IP with the source IP.",
+          "ar": "Wireshark بستبدل عنوان IP للوجهة بعنوان المصدر."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "TLS hides the true destination IP in the packet list.",
+          "ar": "TLS بخفّي عنوان IP الحقيقي للوجهة بقائمة الفريمات."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The filter requires the client and server to use the same IP.",
+          "ar": "الفلتر بفرض على الـClient والـServer يستخدموا نفس عنوان IP."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The capture title shows the Loopback interface and the two endpoints use 127.0.0.1 with different TCP ports.",
+      "ar": "عنوان اللقطة ببيّن واجهة Loopback، والطرفين بستخدموا 127.0.0.1 مع منافذ TCP مختلفة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "wireshark",
+        "screenshot": "image(7).png — frames 1–4 and capture title"
+      }
+    ],
+    "image": "assets/tls13-capture.png",
+    "imageAlt": {
+      "en": "Wireshark loopback trace filtered to TCP port 5443, showing TCP and TLS 1.3 rows and the selected first frame.",
+      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5443، بتعرض حزم TCP وTLS 1.3 والـ Frame الأول المحدد."
+    }
+  }
+]

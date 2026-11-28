@@ -1,0 +1,2221 @@
+[
+  {
+    "id": "osi-tcp-ip-layered-model",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "easy",
+    "text": {
+      "en": "How many layers does the OSI reference model define?",
+      "ar": "كم طبقة في نموذج OSI المرجعي؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Seven",
+          "ar": "سبع"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Four",
+          "ar": "أربع"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Five",
+          "ar": "خمس"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Six",
+          "ar": "ست"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The model divides network communication into seven layers, each with a specific function.",
+      "ar": "النموذج بقسّم الاتصال عبر الشبكة لسبع طبقات، وكل طبقة إلها وظيفة محددة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-data-direction",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "In which direction does a message travel through the OSI layers at its endpoints?",
+      "ar": "بأي اتجاه بتمشي الرسالة بين طبقات OSI عند المرسل والمستقبل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Down at the sender and up at the receiver",
+          "ar": "لتحت عند المرسل ولفوق عند المستقبل"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Up at the sender and down at the receiver",
+          "ar": "لفوق عند المرسل ولتحت عند المستقبل"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Down at both endpoints",
+          "ar": "لتحت عند الطرفين"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Up at both endpoints",
+          "ar": "لفوق عند الطرفين"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Data moves down through the source stack, crosses the network, then moves up through the destination stack.",
+      "ar": "البيانات بتنزل بين طبقات المرسل، وبتمر عبر الشبكة، وبعدين بتطلع بين طبقات المستقبل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-troubleshooting",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "easy",
+    "text": {
+      "en": "How can the OSI model help with troubleshooting?",
+      "ar": "كيف نموذج OSI بساعد بتشخيص مشاكل الشبكة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It helps isolate the layer where the issue occurs",
+          "ar": "بساعد نحدد الطبقة اللي فيها المشكلة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It assigns IP addresses automatically",
+          "ar": "بوزّع عناوين IP تلقائياً"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It changes the signal used by the cable",
+          "ar": "بغيّر الإشارة اللي بستخدمها الكيبل"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It retransmits missing segments",
+          "ar": "بعيد إرسال مقاطع البيانات المفقودة"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The layers let an operator narrow a problem to a particular set of network functions.",
+      "ar": "تقسيم الوظائف على طبقات بساعد مسؤول الشبكة يحصر سبب المشكلة بوظائف طبقة معيّنة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-encapsulation",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "What does a sending host do during encapsulation?",
+      "ar": "شو بعمل الجهاز المرسل أثناء الـ Encapsulation؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Adds control information as data moves down the stack",
+          "ar": "بضيف معلومات تحكّم والبيانات نازلة بين الطبقات"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Removes control information as data moves down the stack",
+          "ar": "بشيل معلومات التحكّم والبيانات نازلة بين الطبقات"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Adds information only after the data reaches the destination",
+          "ar": "بضيف معلومات بس بعد ما توصل البيانات للوجهة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Removes information from the original application data",
+          "ar": "بشيل معلومات من بيانات التطبيق الأصلية"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Each sending layer can add information that its counterpart at the destination can interpret and remove.",
+      "ar": "كل طبقة عند المرسل بتقدر تضيف معلومات بتقرأها وبتشيلها الطبقة المقابلة عند المستقبل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-signals",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which OSI layer accounts for the different signaling used by fiber and UTP?",
+      "ar": "أي طبقة في OSI بتتعامل مع اختلاف الإشارة بين الفايبر وكيبل UTP؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Physical",
+          "ar": "Physical"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Data Link",
+          "ar": "Data Link"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Network",
+          "ar": "Network"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Transport",
+          "ar": "Transport"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The Physical layer represents binary information using signals suited to the medium, such as light patterns on fiber.",
+      "ar": "طبقة Physical بتمثّل البتّات بإشارة تناسب الوسط، زي أنماط الضوء على الفايبر."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-mac-sublayer",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which responsibility pairing matches the Data Link sublayers in slide 15?",
+      "ar": "أي توزيع للمهام بطابق الطبقات الفرعية لـData Link بسلايد 15؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "MAC addresses frames and regulates medium access. LLC handles multiplexing.",
+          "ar": "MAC بعنون الفريمات وبنظّم الوصول للوسيط. LLC بتتعامل مع Multiplexing."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "LLC addresses frames and regulates medium access. MAC handles multiplexing.",
+          "ar": "LLC بعنون الفريمات وبنظّم الوصول للوسيط. MAC بتتعامل مع Multiplexing."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "MAC handles multiplexing and frame addressing. LLC regulates medium access.",
+          "ar": "MAC بتتعامل مع Multiplexing وعنونة الفريمات. LLC بتنظّم الوصول للوسيط."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "LLC handles multiplexing and medium access. MAC only addresses frames.",
+          "ar": "LLC بتتعامل مع Multiplexing والوصول للوسيط. MAC بتعنون الفريمات بس."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The MAC sublayer handles frame addressing and access to the physical medium. LLC handles tasks such as multiplexing.",
+      "ar": "طبقة MAC بتتعامل مع عناوين الـ Frames والوصول لوسط النقل. طبقة LLC إلها وظائف زي دمج عدة تدفقات على نفس الوسط."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          15
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-frame-addressing",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "For an IP packet carried in an Ethernet frame, which address types belong to the Data Link and Network layers?",
+      "ar": "لما حزمة IP تكون داخل فريم Ethernet، شو أنواع العناوين اللي بتستخدمها طبقتا Data Link وNetwork؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Data Link uses MAC addresses and Network uses IP addresses",
+          "ar": "Data Link بتستخدم MAC وNetwork بتستخدم IP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Data Link uses IP addresses and Network uses MAC addresses",
+          "ar": "Data Link بتستخدم IP وNetwork بتستخدم MAC"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Both use MAC addresses",
+          "ar": "الثنتين بستخدموا MAC"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Both use IP addresses",
+          "ar": "الثنتين بستخدموا IP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "In this Ethernet/IP example, the Ethernet frame header carries source and destination MAC addresses. The IP packet header carries source and destination IP addresses.",
+      "ar": "بمثال Ethernet مع IP، هيدر فريم Ethernet فيه عناوين MAC للمصدر والوجهة. هيدر حزمة IP فيه عناوين IP للمصدر والوجهة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          16,
+          19
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-ppp",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which protocol is explicitly described on slide 18 as carrying multiple network protocols over a direct point-to-point link?",
+      "ar": "أي بروتوكول بسلايد 18 موصوف بشكل صريح إنه بحمل أكثر من بروتوكول شبكة على وصلة مباشرة بين نقطتين؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "PPP",
+          "ar": "PPP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "HDLC",
+          "ar": "HDLC"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "SLIP",
+          "ar": "SLIP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SDLC",
+          "ar": "SDLC"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "PPP stands for Point-to-Point Protocol and carries the data in frames on a direct link.",
+      "ar": "PPP اختصار لـ Point-to-Point Protocol، وبنقل البيانات على الوصلة المباشرة على شكل Frames."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-routing",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which OSI layer selects a route between source and destination networks?",
+      "ar": "أي طبقة في OSI بتختار مسار بين شبكة المصدر وشبكة الوجهة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Network",
+          "ar": "Network"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Data Link",
+          "ar": "Data Link"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Presentation",
+          "ar": "Presentation"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Session",
+          "ar": "Session"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Routing across networks is a Network layer function.",
+      "ar": "اختيار المسار بين الشبكات من وظائف طبقة Network."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          19,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-tcp-udp",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which pairing matches the chapter’s connection setup comparison?",
+      "ar": "أي زوج بطابق مقارنة الشابتر لطريقة إنشاء الاتصال؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "UDP is connectionless. TCP is connection-oriented.",
+          "ar": "UDP بدون اتصال مسبق. TCP قائم على اتصال."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "TCP is connectionless. UDP is connection-oriented.",
+          "ar": "TCP بدون اتصال مسبق. UDP قائم على اتصال."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Both are connection-oriented.",
+          "ar": "الاثنين قائمين على اتصال."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Both are connectionless.",
+          "ar": "الاثنين بدون اتصال مسبق."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "UDP is the connectionless Transport protocol in the comparison. TCP establishes a connection before sending data.",
+      "ar": "UDP هو بروتوكول النقل بدون اتصال بالمقارنة. TCP بنشئ اتصال قبل ما يرسل البيانات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-streaming",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "easy",
+    "text": {
+      "en": "According to the chapter’s comparison, which protocol is associated with use cases such as live streaming when low delay matters?",
+      "ar": "حسب مقارنة الشابتر، أي بروتوكول مربوط باستخدامات زي البث المباشر لما التأخير القليل مهم؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "UDP",
+          "ar": "UDP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "TCP",
+          "ar": "TCP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "FTP",
+          "ar": "FTP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SMTP",
+          "ar": "SMTP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Slide 25 lists live streaming as an example use for UDP. Actual applications can use different transports and the observed delay depends on the network and application.",
+      "ar": "سلايد 25 بعطي البث المباشر كمثال لاستخدام UDP. التطبيقات الفعلية ممكن تستخدم بروتوكولات نقل مختلفة، والتأخير الفعلي بعتمد على الشبكة والتطبيق."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-sequencing",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "Why are sequence numbers assigned to segments in the chapter’s connection-oriented example?",
+      "ar": "ليش بنعطي الـ Segments أرقام تسلسلية بمثال النقل المعتمد على الاتصال؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "To help the receiver reassemble the data in order",
+          "ar": "عشان المستقبل يعيد تجميع البيانات بالترتيب"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "To identify the physical medium",
+          "ar": "عشان نعرف وسط النقل"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "To select a route between networks",
+          "ar": "عشان نختار مسار بين الشبكات"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "To identify the application protocol’s port",
+          "ar": "عشان نحدد بورت بروتوكول التطبيق"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Sequence numbers give the receiver the ordering information required for reassembly.",
+      "ar": "الأرقام التسلسلية بتعطي المستقبل الترتيب اللي بحتاجه عشان يعيد تجميع البيانات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-session-lifecycle",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which OSI layer establishes, maintains, and terminates sessions?",
+      "ar": "أي طبقة في OSI بتنشئ الـ Sessions وبتحافظ عليها وبتنهيها؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Session",
+          "ar": "Session"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Presentation",
+          "ar": "Presentation"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Physical",
+          "ar": "Physical"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Network",
+          "ar": "Network"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The Session layer manages the session lifecycle and can attempt recovery after an interruption.",
+      "ar": "طبقة Session بتدير الجلسة من بدايتها لنهايتها، وممكن تحاول ترجعها إذا انقطعت."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-duplex",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "Two devices can communicate in both directions, but only one can transmit at a time. What is this mode?",
+      "ar": "جهازين بقدروا يتواصلوا بالاتجاهين، بس جهاز واحد بقدر يرسل بكل لحظة. شو نوع الاتصال؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Half-duplex",
+          "ar": "Half-duplex"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Full-duplex",
+          "ar": "Full-duplex"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Simplex",
+          "ar": "Simplex"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Multiplexing",
+          "ar": "Multiplexing"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Half-duplex permits communication in both directions at different times.",
+      "ar": "Half-duplex بسمح بالاتصال بالاتجاهين، كل اتجاه بوقت مختلف."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-encoding",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which OSI layer translates between different data encodings?",
+      "ar": "أي طبقة في OSI بتحوّل البيانات بين طرق ترميز مختلفة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Presentation",
+          "ar": "Presentation"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Application",
+          "ar": "Application"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Session",
+          "ar": "Session"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Transport",
+          "ar": "Transport"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The Presentation layer handles data format translation, allowing systems with different encodings to exchange information.",
+      "ar": "طبقة Presentation بتحوّل صيغ البيانات عشان الأنظمة اللي بتستخدم ترميز مختلف تقدر تتبادل المعلومات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          32,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-compression",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which Presentation layer function reduces the number of bits to transmit?",
+      "ar": "أي وظيفة من طبقة Presentation بتقلّل عدد البتّات اللي بدها تنرسل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Compression",
+          "ar": "الضغط"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encryption",
+          "ar": "التشفير"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Routing",
+          "ar": "التوجيه"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Framing",
+          "ar": "تكوين الـ Frames"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Compression reduces the amount of data that must be transmitted.",
+      "ar": "الضغط بقلّل كمية البيانات اللي لازم تنرسل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-application-services",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which OSI layer provides services such as remote file access and mail forwarding?",
+      "ar": "أي طبقة في OSI بتوفّر خدمات زي الوصول للملفات عن بُعد وتمرير البريد؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Application",
+          "ar": "Application"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Session",
+          "ar": "Session"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Network",
+          "ar": "Network"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Data Link",
+          "ar": "Data Link"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Remote file access and mail forwarding are examples of network services exposed by the Application layer.",
+      "ar": "الوصول للملفات عن بُعد وتمرير البريد مثالين على خدمات الشبكة اللي بتوفّرها طبقة Application."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          36,
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-protocol-suite",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "easy",
+    "text": {
+      "en": "What does the chapter call a set of related protocols such as TCP/IP?",
+      "ar": "شو بسمّي الشابتر مجموعة بروتوكولات مرتبطة ببعض زي TCP/IP؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A protocol suite",
+          "ar": "حزمة بروتوكولات"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A frame",
+          "ar": "Frame"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A port",
+          "ar": "بورت"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A physical medium",
+          "ar": "وسط نقل"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "TCP/IP is a protocol suite: a set of protocols that work together to support communication.",
+      "ar": "TCP/IP حزمة بروتوكولات، يعني مجموعة بروتوكولات بتشتغل مع بعض عشان تدعم الاتصال."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          38,
+          39
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-model-order",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "medium",
+    "text": {
+      "en": "What is the chapter’s TCP/IP layer order from top to bottom?",
+      "ar": "شو ترتيب طبقات TCP/IP من فوق لتحت حسب الشابتر؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Application → Transport → Network → Network Interface",
+          "ar": "Application، ثم Transport، ثم Network، ثم Network Interface"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Application → Network → Transport → Network Interface",
+          "ar": "Application، ثم Network، ثم Transport، ثم Network Interface"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Transport → Application → Network → Network Interface",
+          "ar": "Transport، ثم Application، ثم Network، ثم Network Interface"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Network Interface → Application → Transport → Network",
+          "ar": "Network Interface، ثم Application، ثم Transport، ثم Network"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Application data goes to Transport, then Network, then the Network Interface in the four-layer model shown.",
+      "ar": "بالنموذج المعروض، بيانات التطبيق بتروح من Application لـ Transport، بعدها Network، وبالأخير Network Interface."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          44,
+          45
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-ports",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "medium",
+    "text": {
+      "en": "What helps the operating system distinguish traffic for different application services in the TCP/IP overview?",
+      "ar": "حسب شرح TCP/IP، شو بساعد نظام التشغيل يميّز حركة البيانات لخدمات تطبيق مختلفة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Port numbers",
+          "ar": "أرقام البورتات"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Signal patterns",
+          "ar": "أنماط الإشارة"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Sequence numbers",
+          "ar": "الأرقام التسلسلية"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "MAC addresses",
+          "ar": "عناوين MAC"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The chapter describes ports as software-managed, numbered connection points used to distinguish traffic for different services.",
+      "ar": "الشابتر بشرح إن البورتات نقاط اتصال مرقّمة بديرها نظام التشغيل عشان يميّز حركة البيانات لخدمات مختلفة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          43,
+          44
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-web-ports",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which pair gives the chapter’s default TCP ports for ordinary web traffic and protected web traffic, in that order?",
+      "ar": "أي زوج بعطي منافذ TCP الافتراضية بالشابتر لتصفّح الويب العادي وبعدين المحمي، بالترتيب؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "80 and 443",
+          "ar": "80 و443"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "443 and 80",
+          "ar": "443 و80"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "22 and 23",
+          "ar": "22 و23"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "25 and 110",
+          "ar": "25 و110"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The chapter lists TCP port 80 for HTTP and TCP port 443 for HTTPS.",
+      "ar": "الشابتر بذكر TCP بورت 80 لـ HTTP وبورت 443 لـ HTTPS."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          46
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-file-protocol",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which file transfer protocol is listed with UDP port 69?",
+      "ar": "أي بروتوكول لنقل الملفات مذكور مع UDP بورت 69؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "TFTP",
+          "ar": "TFTP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "FTP",
+          "ar": "FTP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "SFTP",
+          "ar": "SFTP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SCP",
+          "ar": "SCP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "TFTP is listed with UDP port 69. The other file transfer entries on the slide use TCP.",
+      "ar": "TFTP مذكور مع UDP بورت 69. باقي بروتوكولات نقل الملفات بالسلايد بتستخدم TCP."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          48
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-mail-access",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "medium",
+    "text": {
+      "en": "Two devices should work against the same server-side mailbox. Which mail access protocol best fits that goal?",
+      "ar": "جهازين لازم يشتغلوا على نفس صندوق البريد الموجود على الـServer. أي بروتوكول للوصول للبريد أنسب لهالهدف؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "IMAP",
+          "ar": "IMAP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "SMTP",
+          "ar": "SMTP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "POP3",
+          "ar": "POP3"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "DNS",
+          "ar": "DNS"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "IMAP is designed to access and synchronize a server-side mailbox. POP3 can leave message copies on the server, while SMTP handles mail transfer.",
+      "ar": "IMAP مصمم للوصول لصندوق البريد على الـServer ومزامنته. POP3 ممكن يترك نسخ من الرسائل على الـServer، وSMTP مسؤول عن نقل البريد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          49,
+          50
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-dhcp",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which service can distribute IP address and subnet mask settings to many devices?",
+      "ar": "أي خدمة بتقدر توزّع إعدادات عنوان IP والـ Subnet Mask على عدد كبير من الأجهزة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "DHCP",
+          "ar": "DHCP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "DNS",
+          "ar": "DNS"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "NTP",
+          "ar": "NTP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SNMP",
+          "ar": "SNMP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "DHCP provides host configuration, including IP addresses and subnet masks.",
+      "ar": "DHCP بيوفّر إعدادات الشبكة للأجهزة، ومنها عنوان IP والـ Subnet Mask."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          51
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-dns",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which protocol resolves a website name to its IP address?",
+      "ar": "أي بروتوكول بحوّل اسم موقع لعنوان IP؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "DNS",
+          "ar": "DNS"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "DHCP",
+          "ar": "DHCP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "NTP",
+          "ar": "NTP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SMTP",
+          "ar": "SMTP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "DNS maps domain names to IP addresses so a user can reach a site by name.",
+      "ar": "DNS بربط أسماء النطاقات بعناوين IP عشان المستخدم يقدر يوصل للموقع باسمه."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          51
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-clock-sync",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which service synchronizes clocks on networked devices?",
+      "ar": "أي خدمة بتزامن الساعة بين الأجهزة على الشبكة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "NTP",
+          "ar": "NTP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "SNMP",
+          "ar": "SNMP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "DNS",
+          "ar": "DNS"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "DHCP",
+          "ar": "DHCP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "NTP synchronizes time across networked devices.",
+      "ar": "NTP بزامن الوقت بين الأجهزة المتصلة بالشبكة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          52
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-monitoring",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which protocol does the chapter associate with centrally monitoring the status of network devices?",
+      "ar": "أي بروتوكول بربطه الشابتر بمراقبة حالة أجهزة الشبكة من جهاز مركزي؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "SNMP",
+          "ar": "SNMP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "NTP",
+          "ar": "NTP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "HTTP",
+          "ar": "HTTP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "RDP",
+          "ar": "RDP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The chapter describes SNMP as a network management protocol that lets a central system monitor device status.",
+      "ar": "الشابتر بشرح إن SNMP بروتوكول لإدارة الشبكة وبسمح لجهاز مركزي يراقب حالة الأجهزة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          52
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-remote-desktop",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which remote access protocol does the chapter associate with a graphical interface?",
+      "ar": "أي بروتوكول للوصول عن بُعد بربطه الشابتر بواجهة رسومية؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "RDP",
+          "ar": "RDP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "TELNET",
+          "ar": "TELNET"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "DNS",
+          "ar": "DNS"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SFTP",
+          "ar": "SFTP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "RDP provides a graphical interface for interacting with a remote device.",
+      "ar": "RDP بوفّر واجهة رسومية للتعامل مع جهاز عن بُعد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          53
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-peer-decapsulation",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "A receiving host strips the header added by the sender’s Network layer. In the chapter’s model, which receiving layer interprets that header?",
+      "ar": "جهاز مستقبل بشيل الهيدر اللي ضافته طبقة Network عند المرسل. حسب نموذج الشابتر، أي طبقة عند المستقبل بتفسّر هالهيدر؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Network",
+          "ar": "Network"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Data Link",
+          "ar": "Data Link"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Transport",
+          "ar": "Transport"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Presentation",
+          "ar": "Presentation"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The receiving stack undoes the encapsulation at the corresponding layer. A Network header is therefore processed by the receiving Network layer.",
+      "ar": "الطبقات عند المستقبل بتفك التغليف بالطبقة المقابلة. عشان هيك طبقة Network عند المستقبل بتعالج هيدر Network."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          8,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-physical-to-network",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "At the receiver, which layer groups incoming bits into frames before handing the contents to the Network layer?",
+      "ar": "عند المستقبل، أي طبقة بتجمع البتات الواصلة على شكل فريمات قبل ما تسلّم المحتوى لطبقة Network؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Data Link",
+          "ar": "Data Link"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Physical",
+          "ar": "Physical"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Transport",
+          "ar": "Transport"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Session",
+          "ar": "Session"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The Physical layer provides the bits, and Data Link interprets them as frames. Network handles the packet carried inside.",
+      "ar": "طبقة Physical بتسلّم البتات، وData Link بتفسّرها كفريمات. طبقة Network بتتعامل مع الحزمة الموجودة جوّا."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          12,
+          16,
+          19
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-link-flow",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "On a single link, a sender can deliver frames faster than its peer can buffer them. Which Data Link function addresses that mismatch in the chapter?",
+      "ar": "على وصلة واحدة، المرسل بقدر يبعت فريمات أسرع من قدرة الطرف الثاني على تخزينها بالـBuffer. أي وظيفة من Data Link بتعالج هالفرق بالشابتر؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Flow control",
+          "ar": "التحكم بالتدفّق"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Access control",
+          "ar": "التحكم بالوصول للوسيط"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Frame addressing",
+          "ar": "عنونة الفريمات"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Error detection",
+          "ar": "كشف الأخطاء"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Link flow control coordinates sender and receiver rates to reduce the risk of overflowing the receiver’s buffer.",
+      "ar": "التحكم بالتدفّق على الوصلة بنسّق سرعات المرسل والمستقبل عشان يقلل احتمال امتلاء الـBuffer عند المستقبل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-ack-recovery",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the chapter’s connection-oriented example, what should happen when receipt of sent data goes unacknowledged?",
+      "ar": "بمثال النقل القائم على اتصال بالشابتر، شو المفروض يصير لما البيانات المرسلة ما يوصل تأكيد استلامها؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Retransmit the unacknowledged data.",
+          "ar": "يعيد إرسال البيانات اللي ما وصل تأكيدها."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Mark all subsequent data as received.",
+          "ar": "يعتبر كل البيانات اللاحقة مستلمة."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Assign the receiver a different port.",
+          "ar": "يعطي المستقبل منفذ مختلف."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Send the same data as a separate UDP exchange.",
+          "ar": "يبعث نفس البيانات بتبادل UDP منفصل."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The chapter pairs acknowledgments with retransmission to recover from missing data. This is a recovery mechanism, and a connection can still fail.",
+      "ar": "الشابتر بربط تأكيدات الاستلام بإعادة الإرسال للتعافي من فقدان البيانات. هاي آلية تعافي، ولسه ممكن يفشل الاتصال."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-receiver-format",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "The sender transforms its local encoding into a common format. Which conversion does the receiver perform in the chapter’s model?",
+      "ar": "المرسل حوّل الترميز المحلي لصيغة مشتركة. أي تحويل بعمله المستقبل حسب نموذج الشابتر؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Common format to the receiver’s local format",
+          "ar": "من الصيغة المشتركة لصيغة المستقبل المحلية"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Receiver’s local format to the sender’s local format",
+          "ar": "من صيغة المستقبل المحلية لصيغة المرسل المحلية"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Sender’s local format to the common format",
+          "ar": "من صيغة المرسل المحلية للصيغة المشتركة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Common format back to the sender’s local format",
+          "ar": "من الصيغة المشتركة لصيغة المرسل المحلية"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The application on the receiving side gets data in a format it can interpret after the Presentation layer translates the shared representation.",
+      "ar": "التطبيق عند المستقبل بستلم بيانات بصيغة بقدر يفسّرها بعد ما طبقة Presentation تحوّل الصيغة المشتركة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          32,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-directory-service",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "An application needs information about objects from distributed databases. Which example service on slide 37 addresses this need?",
+      "ar": "تطبيق بده معلومات عن عناصر موجودة بقواعد بيانات موزعة. أي خدمة من أمثلة سلايد 37 بتلبي هالحاجة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Directory services",
+          "ar": "خدمات الدليل"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Mail forwarding",
+          "ar": "تمرير البريد"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Remote file transfer",
+          "ar": "نقل الملفات عن بُعد"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Remote file management",
+          "ar": "إدارة الملفات عن بُعد"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The slide describes directory services as providing information about objects from distributed sources.",
+      "ar": "السلايد بيوصف خدمات الدليل إنها بتوفّر معلومات عن عناصر من مصادر موزعة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-pap-reply",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the PAP exchange shown, what does the server send after checking the username and password?",
+      "ar": "بتبادل PAP المبين، شو الـServer ببعت بعد فحص اسم المستخدم وكلمة السر؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "An accept or reject response",
+          "ar": "رد قبول أو رفض"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A second username and password",
+          "ar": "اسم مستخدم وكلمة سر ثانيين"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A list of transport ports",
+          "ar": "قائمة بمنافذ النقل"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A session encryption key",
+          "ar": "مفتاح تشفير للجلسة"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "In the two-message diagram the client supplies credentials and the server returns the authentication decision.",
+      "ar": "بالرسم اللي فيه رسالتين، الـClient ببعث بيانات الدخول والـServer برجع قرار المصادقة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          29,
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-pptp-components",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "osi",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the PPTP diagram description, what goes through the tunnel and what uses TCP for control?",
+      "ar": "بوصف PPTP، شو بيمرّ بالنفق وشو بستخدم TCP للتحكم؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "PPP packets go through the tunnel. The control channel uses TCP.",
+          "ar": "حزم PPP بتمر بالنفق. قناة التحكم بتستخدم TCP."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "TCP packets go through the tunnel. The control channel uses PPP.",
+          "ar": "حزم TCP بتمر بالنفق. قناة التحكم بتستخدم PPP."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "PPP packets go through the tunnel. The control channel uses UDP.",
+          "ar": "حزم PPP بتمر بالنفق. قناة التحكم بتستخدم UDP."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "IP addresses go through the tunnel. The control channel uses PAP.",
+          "ar": "عناوين IP بتمر بالنفق. قناة التحكم بتستخدم PAP."
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Slide 28 distinguishes the encapsulated PPP packets from the separate TCP control channel.",
+      "ar": "سلايد 28 بفرّق بين حزم PPP المغلّفة وقناة التحكم المنفصلة اللي بتستخدم TCP."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          28
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-dual-transport-port",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which service is shown in the chapter using the same port number with both TCP and UDP?",
+      "ar": "أي خدمة مبينة بالشابتر إنها بتستخدم نفس رقم المنفذ مع TCP وUDP؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "DNS on port 53",
+          "ar": "DNS على المنفذ 53"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "DHCP on port 67",
+          "ar": "DHCP على المنفذ 67"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "TFTP on port 69",
+          "ar": "TFTP على المنفذ 69"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "NTP on port 123",
+          "ar": "NTP على المنفذ 123"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The DNS entry lists TCP and UDP port 53. The other listed examples here are UDP entries.",
+      "ar": "مدخل DNS بذكر المنفذ 53 مع TCP وUDP. باقي الأمثلة هون مدرجة مع UDP."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          48,
+          51,
+          52
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-shared-ssh-port",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "medium",
+    "text": {
+      "en": "The chapter lists SFTP and SCP on TCP port 22. Which remote shell service does it list on that same port?",
+      "ar": "الشابتر بذكر SFTP وSCP على منفذ TCP رقم 22. أي خدمة Remote Shell بذكرها على نفس المنفذ؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "SSH",
+          "ar": "SSH"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "TELNET",
+          "ar": "TELNET"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "RDP",
+          "ar": "RDP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SMTP",
+          "ar": "SMTP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The file transfer entries and the SSH entry all list TCP port 22 in these slides.",
+      "ar": "مداخل نقل الملفات هاي ومدخل SSH كلهم بذكروا منفذ TCP رقم 22 بالسلايدات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          48,
+          53
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-port-vs-ip",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "hard",
+    "text": {
+      "en": "Two applications receive traffic at the same destination IP address. What distinguishes their transport endpoints if each listens on a different port?",
+      "ar": "تطبيقين بستقبلوا بيانات على نفس عنوان IP للوجهة. شو بميّز نقاط الاتصال بطبقة النقل إذا كل واحد بسمع على منفذ مختلف؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The destination transport port",
+          "ar": "منفذ الوجهة بطبقة النقل"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The destination IP address",
+          "ar": "عنوان IP للوجهة"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The source IP address alone",
+          "ar": "عنوان IP للمصدر لحاله"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The data-link frame size",
+          "ar": "حجم الفريم بطبقة Data Link"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The Network layer uses the IP address to identify the host. With that address shared, transport destination ports distinguish the listening application endpoints.",
+      "ar": "طبقة Network بتستخدم عنوان IP لتحديد الجهاز. لما العنوان يكون نفسه، منافذ الوجهة بطبقة النقل بتميّز نقاط الاستماع للتطبيقات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          43,
+          44
+        ]
+      }
+    ]
+  },
+  {
+    "id": "osi-tcp-ip-remote-text-security",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tcp-ip",
+    "difficulty": "medium",
+    "text": {
+      "en": "An administrator needs an encrypted remote shell. Which option fits the chapter’s comparison between TELNET, SSH and RDP?",
+      "ar": "مسؤول شبكة بده Remote Shell مشفّر. أي خيار بناسب مقارنة الشابتر بين TELNET وSSH وRDP؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "SSH on TCP 22",
+          "ar": "SSH على TCP 22"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "TELNET on TCP 23",
+          "ar": "TELNET على TCP 23"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "RDP on TCP 3389",
+          "ar": "RDP على TCP 3389"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SSH on TCP 23",
+          "ar": "SSH على TCP 23"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The slide lists SSH as Secure Shell on TCP 22, TELNET as insecure, and RDP as a graphical option.",
+      "ar": "السلايد بذكر SSH كـSecure Shell على TCP 22، وTELNET كخيار غير آمن، وRDP كخيار بواجهة رسومية."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "OSI Model and TCP/IP Model",
+        "slideNumbers": [
+          53
+        ]
+      }
+    ]
+  }
+]

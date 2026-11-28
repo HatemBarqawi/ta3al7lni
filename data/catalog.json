@@ -1,0 +1,53 @@
+{
+  "subjects": [
+    {
+      "id": "secure-protocols",
+      "name": {
+        "en": "Communication Secure Protocols",
+        "ar": "Communication Secure Protocols"
+      },
+      "chapters": [
+        {
+          "id": "tls-ssl",
+          "name": {
+            "en": "TLS / SSL",
+            "ar": "TLS / SSL"
+          },
+          "categories": [
+            {
+              "id": "theory",
+              "shortName": { "en": "Chapter", "ar": "الشابتر" },
+              "name": {
+                "en": "Chapter Questions",
+                "ar": "أسئلة الشابتر"
+              }
+            },
+            {
+              "id": "python",
+              "name": {
+                "en": "Python Code",
+                "ar": "كود Python"
+              }
+            },
+            {
+              "id": "wireshark",
+              "shortName": { "en": "Wireshark", "ar": "Wireshark" },
+              "name": {
+                "en": "Wireshark Analysis",
+                "ar": "تحليل Wireshark"
+              }
+            }
+          ]
+        },
+        {
+          "id": "osi-tcp-ip",
+          "name": { "en": "OSI and TCP/IP", "ar": "OSI وTCP/IP" },
+          "categories": [
+            { "id": "osi", "name": { "en": "OSI Model", "ar": "نموذج OSI" } },
+            { "id": "tcp-ip", "name": { "en": "TCP/IP Model and Protocols", "ar": "نموذج وبروتوكولات TCP/IP" } }
+          ]
+        }
+      ]
+    }
+  ]
+}

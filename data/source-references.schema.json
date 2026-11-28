@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Question sourceReferences field",
+  "type": "array",
+  "items": {
+    "oneOf": [
+      {
+        "type": "object",
+        "required": [
+          "kind",
+          "chapterName"
+        ],
+        "properties": {
+          "kind": {
+            "const": "chapter"
+          },
+          "chapterName": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "slideNumbers": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          }
+        }
+      },
+      {
+        "type": "object",
+        "required": [
+          "kind",
+          "filename"
+        ],
+        "properties": {
+          "kind": {
+            "const": "code"
+          },
+          "filename": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "lineNumbers": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            }
+          }
+        }
+      },
+      {
+        "type": "object",
+        "required": [
+          "kind",
+          "screenshot"
+        ],
+        "properties": {
+          "kind": {
+            "const": "wireshark"
+          },
+          "screenshot": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      }
+    ]
+  }
+}
