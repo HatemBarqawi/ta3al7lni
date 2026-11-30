@@ -10,6 +10,7 @@ const read = async path => JSON.parse(await readFile(new URL(path, import.meta.u
 const { subjects: [subject] } = await read('../data/catalog.json');
 const [chapter] = subject.chapters;
 const questions = await read('../data/secure-protocols/tls-ssl.json');
+const osiQuestions = await read('../data/secure-protocols/osi-tcp-ip.json');
 const bank = new Map(questions.map(question => [question.id, question]));
 const config = { subject: subject.id, chapter: chapter.id, category: '' };
 
@@ -51,7 +52,6 @@ test('practice can filter questions by category', () => {
 
 test('each chapter has valid questions and combined practice contains exactly 60', async () => {
   const osiChapter = subject.chapters.find(item => item.id === 'osi-tcp-ip');
-  const osiQuestions = await read('../data/secure-protocols/osi-tcp-ip.json');
   const all = [...questions, ...osiQuestions];
   const combinedBank = new Map(all.map(question => [question.id, question]));
   assert.equal(combinedBank.size, all.length);
@@ -66,8 +66,10 @@ test('each chapter has valid questions and combined practice contains exactly 60
   for (const question of osiQuestions) {
     assert.ok(validQuestion(question, subject, osiChapter), question.id);
     assert.ok(question.sourceReferences?.every(reference => reference.kind === 'chapter'
+      && reference.chapterName === 'OSI Model and TCP/IP Model'
       && reference.slideNumbers?.length && reference.slideNumbers.every(slide => slide <= 55)), question.id);
     assert.ok(question.sourceReferences?.length, question.id);
+    assert.ok(!question.code && !question.image, question.id);
   }
   assert.deepEqual(pool(all, config), questions);
   assert.deepEqual(pool(all, { ...config, chapter: osiChapter.id }), osiQuestions);
@@ -83,6 +85,23 @@ test('each chapter has valid questions and combined practice contains exactly 60
   assert.ok(validSession(practice, combinedBank));
   assert.equal(practice.entries.length, 60);
 
+});
+
+test('the OSI revision keeps compatible saved answers and rejects sessions with retired questions', () => {
+  const revisedBank = new Map([...questions, ...osiQuestions].map(question => [question.id, question]));
+  const retainedId = 'osi-tcp-ip-encapsulation';
+  const retiredId = 'osi-tcp-ip-data-direction';
+  const saved = JSON.parse(JSON.stringify({
+    mode: 'practice', started: 1000, deadline: null, index: 0,
+    entries: [{ id: retainedId, order: ['c', 'a', 'd', 'b'], selected: 'a', checked: true }]
+  }));
+  assert.equal(practiceNotice(saved, revisedBank, false), null);
+  assert.equal(score(saved, revisedBank, 2000).percent, 100);
+
+  const stale = structuredClone(saved);
+  stale.entries.push({ id: retiredId, order: ['b', 'd', 'a', 'c'], selected: 'a', checked: true });
+  assert.equal(validSession(stale, revisedBank), false);
+  assert.equal(practiceNotice(stale, revisedBank, false), 'expiredBank');
 });
 
 test('optional source references accept chapters, source files, and Wireshark screenshots', () => {
