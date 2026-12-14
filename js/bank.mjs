@@ -21,9 +21,9 @@ export function validQuestion(question, subject, chapter) {
   return Boolean(question && key(question.id) && question.subjectId === subject.id && question.chapterId === chapter.id
     && chapter.categories.some(category => category.id === question.category)
     && difficulties.includes(question.difficulty) && bilingual(question.text) && bilingual(question.explanation)
-    && Array.isArray(question.options) && question.options.length === 4
+    && Array.isArray(question.options) && question.options.length === (question.category === 'tf' ? 2 : 4)
     && question.options.every(option => key(option?.id) && bilingual(option.text))
-    && new Set(question.options.map(option => option.id)).size === 4
+    && new Set(question.options.map(option => option.id)).size === question.options.length
     && question.options.some(option => option.id === question.correctOptionId)
     && (question.code === undefined || typeof question.code === 'string')
     && (question.language === undefined || key(question.language))
@@ -39,9 +39,8 @@ async function read(url) {
   return response.json();
 }
 
-export async function loadBank() {
-  const base = new URL('../data/', import.meta.url);
-  const catalog = await read(new URL('catalog.json', base));
+export async function loadBank(readData = path => read(new URL(`../data/${path}`, import.meta.url))) {
+  const catalog = await readData('catalog.json');
   if (!Array.isArray(catalog.subjects)) throw new Error('Invalid catalog');
   const subjects = [];
   const questions = new Map();
@@ -66,7 +65,7 @@ export async function loadBank() {
       }
       chapterIds.add(chapter.id);
       try {
-        const rows = await read(new URL(`${subject.id}/${chapter.id}.json`, base));
+        const rows = await readData(`${subject.id}/${chapter.id}.json`);
         if (!Array.isArray(rows)) throw new Error('Invalid chapter');
         let available = false;
         for (const question of rows) {

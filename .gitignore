@@ -1,6 +1,7 @@
 node_modules/
 coverage/
 test-results/
+/dist/ta3al7lni-offline.html
 .DS_Store
 Thumbs.db
 /QUESTION_BANK_AUDIT.md

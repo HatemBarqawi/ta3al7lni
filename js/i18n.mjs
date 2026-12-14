@@ -40,8 +40,8 @@ const messages = {
     "ar": "دارس منيح؟ خلينا نشوف."
   },
   "intro": {
-    "en": "Practice the two chapters and get feedback after each answer.",
-    "ar": "تدرّب على الشابترين وشوف شرح كل إجابة أول بأول."
+    "en": "Review all four chapters with multiple choice, true or false and original slide diagrams.",
+    "ar": "راجع الشباتر الأربعة بأسئلة اختيار من متعدد وصح أو غلط ورسمات من السلايدات."
   },
   "demo": {
     "en": "Demo content",
@@ -96,12 +96,12 @@ const messages = {
     "ar": "وضع التدريب"
   },
   "categories": {
-    "en": "Categories",
-    "ar": "الأقسام"
+    "en": "Question type",
+    "ar": "نوع السؤال"
   },
   "allCategories": {
-    "en": "All categories",
-    "ar": "كل الأقسام"
+    "en": "All question types",
+    "ar": "كل أنواع الأسئلة"
   },
   "easy": {
     "en": "Easy",
@@ -244,8 +244,8 @@ const messages = {
     "ar": "غلط"
   },
   "byCategory": {
-    "en": "By category",
-    "ar": "حسب القسم"
+    "en": "By question type",
+    "ar": "حسب نوع السؤال"
   },
   "byDifficulty": {
     "en": "By difficulty",
@@ -303,13 +303,21 @@ const messages = {
     "en": "Image unavailable",
     "ar": "الصورة مش متاحة"
   },
+  "offlineReady": {
+    "en": "Ready to use offline. Reopen this link in the same browser.",
+    "ar": "جاهز بدون نت. افتح نفس الرابط من نفس المتصفح."
+  },
+  "offlineFile": {
+    "en": "This file works offline.",
+    "ar": "هالملف بشتغل بدون نت."
+  },
   "footer": {
     "en": "Made by a student, for students. ♡",
     "ar": "من طالب، للطلاب. ♡"
   },
   "bothChapters": {
-    "en": "Both chapters",
-    "ar": "الشابترين"
+    "en": "All four chapters",
+    "ar": "كل الشباتر"
   },
   "retiredExam": {
     "en": "Your saved exam is from the previous version. Start a practice session to continue studying. Your completed scores are still saved.",

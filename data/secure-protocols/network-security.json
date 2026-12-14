@@ -1,0 +1,1585 @@
+[
+  {
+    "id": "exam-4-1",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "Both sides agree on a secret session key before exchanging encrypted data.",
+      "ar": "الطرفين بتفقوا على مفتاح جلسة سرّي قبل تبادل البيانات المشفّرة."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The objectives include authentication, session key establishment and encrypted exchange.",
+      "ar": "الأهداف بتشمل المصادقة وإنشاء مفتاح جلسة وتبادل البيانات بشكل مشفّر."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-2",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Look at the right column. Which protocol protects the Network layer?",
+      "ar": "شوف العمود اليمين. أي بروتوكول بحمي طبقة Network؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "IPsec",
+          "ar": "IPsec"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "S/MIME",
+          "ar": "S/MIME"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "SSL",
+          "ar": "SSL"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SMTP",
+          "ar": "SMTP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The rightmost stack protects the Network layer, where the chapter places IPsec.",
+      "ar": "العمود اليمين بحمي طبقة الشبكة، وهي الطبقة اللي بشتغل فيها IPsec."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          6,
+          7
+        ]
+      }
+    ],
+    "image": "assets/ch4-s7-4.png",
+    "imageAlt": {
+      "en": "Security at three layers",
+      "ar": "الحماية بثلاث طبقات"
+    }
+  },
+  {
+    "id": "exam-4-3",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "S/MIME works at the Application layer.",
+      "ar": "بشتغل S/MIME بطبقة Application."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The chapter pairs S/MIME with application security and IPsec with network security.",
+      "ar": "الشابتر بربط S/MIME بحماية التطبيقات وIPsec بحماية الشبكة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-4",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "What are the mail servers between the sender and recipient called?",
+      "ar": "بالرسم، شو بنسمّي خوادم البريد بين المرسل والمستلم؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Message Transfer Agents",
+          "ar": "وكلاء نقل البريد"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "User Agents",
+          "ar": "وكلاء المستخدم"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Certificate authorities",
+          "ar": "جهات تصديق"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SNMP agents",
+          "ar": "وكلاء SNMP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The mail servers labeled MTA relay mail between user agents.",
+      "ar": "خوادم البريد المشار إلها بـ MTA بتمرّر الرسائل بين الطرفين."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          8,
+          9
+        ]
+      }
+    ],
+    "image": "assets/ch4-s9-5.png",
+    "imageAlt": {
+      "en": "Mail infrastructure",
+      "ar": "بنية نظام البريد"
+    }
+  },
+  {
+    "id": "exam-4-5",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which two protocols can the recipient use to retrieve email in the diagram?",
+      "ar": "حسب الرسم، أي بروتوكولين بستخدمهم المستلم لاسترجاع البريد؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "POP and IMAP",
+          "ar": "POP and IMAP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "SMTP and FTP",
+          "ar": "SMTP and FTP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "SMTP and SNMP",
+          "ar": "SMTP and SNMP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "HTTP and SSH",
+          "ar": "HTTP and SSH"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "POP and IMAP retrieve mail. SMTP handles forwarding.",
+      "ar": "الـ POP والـ IMAP لاسترجاع البريد، والـ SMTP لتمريره."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          10,
+          13
+        ]
+      }
+    ],
+    "image": "assets/ch4-s13-6.png",
+    "imageAlt": {
+      "en": "Mail delivery and retrieval",
+      "ar": "إرسال البريد واسترجاعه"
+    }
+  },
+  {
+    "id": "exam-4-6",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "MIME only supports text in the basic Latin alphabet.",
+      "ar": "الـ MIME بسمح بس بنصوص مكتوبة بالأحرف اللاتينية الأساسية."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "MIME extends email to other scripts and non-text media such as images and video.",
+      "ar": "الـ MIME بسمح بأبجديات إضافية ومحتوى مثل الصور والفيديو."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-7",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which property keeps an email readable only by its intended recipient?",
+      "ar": "أي خاصية بتخلّي محتوى الإيميل مقروء بس للمستلم المقصود؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Privacy",
+          "ar": "Privacy"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Integrity",
+          "ar": "Integrity"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Authentication",
+          "ar": "Authentication"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Non-Repudiation",
+          "ar": "Non-Repudiation"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Privacy limits readable content to the intended recipients.",
+      "ar": "الخصوصية بتحصر قراءة المحتوى بالمستلمين المقصودين."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-8",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Look at the lower left. Which key does the sender use to encrypt Ks?",
+      "ar": "شوف أسفل يسار الرسم. بأي مفتاح بشفّر المرسل مفتاح الجلسة Ks؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Recipient public key",
+          "ar": "العام للمستلم"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Recipient private key",
+          "ar": "الخاص للمستلم"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Sender public key",
+          "ar": "العام للمرسل"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Sender private key",
+          "ar": "الخاص للمرسل"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The sender encrypts Ks with the recipient’s public key. The recipient recovers it with the matching private key.",
+      "ar": "المرسل بشفّر Ks بالعام للمستلم، والمستلم بسترجعه بمفتاحه الخاص."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          14,
+          15
+        ]
+      }
+    ],
+    "image": "assets/ch4-s15-7.png",
+    "imageAlt": {
+      "en": "Protecting a message and session key",
+      "ar": "حماية الرسالة ومفتاح الجلسة"
+    }
+  },
+  {
+    "id": "exam-4-9",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the diagram, sender A signs the digest with A’s public key.",
+      "ar": "بالرسم، المرسل A بوقّع بصمة الرسالة بمفتاحه العام."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The arrow into the signing step is labeled A’s private key.",
+      "ar": "السهم الداخل على خطوة التوقيع مكتوب عليه مفتاح A الخاص."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          16,
+          17
+        ]
+      }
+    ],
+    "image": "assets/ch4-s17-8.png",
+    "imageAlt": {
+      "en": "Creating a signature",
+      "ar": "إنشاء التوقيع"
+    }
+  },
+  {
+    "id": "exam-4-10",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "At the Compare step, what two things does B compare?",
+      "ar": "عند كلمة Compare أسفل الرسم، شو الشيئين اللي بقارنهم B؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Two message digests",
+          "ar": "بصمتين للرسالة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Two public keys",
+          "ar": "مفتاحين عامين"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Two certificates",
+          "ar": "شهادتين"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Two session keys",
+          "ar": "مفتاحي جلسة"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "B compares the digest from the signature with a fresh hash of the received message.",
+      "ar": "المستلم بقارن البصمة المستخرجة من التوقيع ببصمة بحسبها من الرسالة المستلمة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          16,
+          17
+        ]
+      }
+    ],
+    "image": "assets/ch4-s17-9.png",
+    "imageAlt": {
+      "en": "Verifying a signature",
+      "ar": "التحقق من التوقيع"
+    }
+  },
+  {
+    "id": "exam-4-11",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "The diagram shows two paths from the local MTA to two recipients.",
+      "ar": "بالرسم، الـ Local MTA برسل الرسالة باتجاه مستلمين اثنين."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The sender’s mail program manages the recipient list locally.",
+      "ar": "برنامج البريد عند المرسل بدير قائمة المستلمين محليًا."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          18
+        ]
+      }
+    ],
+    "image": "assets/ch4-s18-10.png",
+    "imageAlt": {
+      "en": "Direct delivery to two recipients",
+      "ar": "إرسال مباشر لمستلمين"
+    }
+  },
+  {
+    "id": "exam-4-12",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "For three direct recipients, how many encrypted copies of Ks does the sender make?",
+      "ar": "إذا في 3 مستلمين مباشرين، كم نسخة مشفّرة من مفتاح Ks بجهّز المرسل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "3",
+          "ar": "3"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "1",
+          "ar": "1"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "2",
+          "ar": "2"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "6",
+          "ar": "6"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The sender encrypts Ks once with each recipient’s public key.",
+      "ar": "المرسل بشفّر Ks مرة بالمفتاح العام لكل مستلم."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          19
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-13",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Where does the path split toward the mailing list members?",
+      "ar": "بالرسم، عند أي نقطة بتتفرّع الرسالة لأعضاء القائمة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Exploder MTA",
+          "ar": "Exploder MTA"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Sender UA",
+          "ar": "Sender UA"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Local MTA",
+          "ar": "Local MTA"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Recipient UA",
+          "ar": "Recipient UA"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The Exploder maintains the list and forwards the message to its members.",
+      "ar": "الـ Exploder بدير القائمة وبمرّر الرسالة لأعضائها."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          20
+        ]
+      }
+    ],
+    "image": "assets/ch4-s20-11.png",
+    "imageAlt": {
+      "en": "Mailing list delivery",
+      "ar": "مسار البريد عبر قائمة توزيع"
+    }
+  },
+  {
+    "id": "exam-4-14",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "The Exploder changes the encrypted message Ks(m) for each recipient in the diagram.",
+      "ar": "حسب الرسم، الـ Exploder بغيّر محتوى الرسالة المشفّر Ks(m) لكل مستلم."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The content stays the same. The Exploder encrypts Ks separately for each member.",
+      "ar": "المحتوى بضل نفسه، والـ Exploder بعيد تشفير المفتاح Ks لكل عضو."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          21,
+          22
+        ]
+      }
+    ],
+    "image": "assets/ch4-s22-12.png",
+    "imageAlt": {
+      "en": "Key distribution through an Exploder",
+      "ar": "توزيع المفاتيح عبر خادم القائمة"
+    }
+  },
+  {
+    "id": "exam-4-15",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which key does the Exploder use to decrypt the incoming session key Ks?",
+      "ar": "بأي مفتاح بفكّ الـ Exploder تشفير مفتاح الجلسة Ks اللي وصله؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "List private key",
+          "ar": "الخاص للقائمة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "List public key",
+          "ar": "العام للقائمة"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Sender private key",
+          "ar": "الخاص للمرسل"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "R1 public key",
+          "ar": "العام للمستلم الأول"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The sender uses List PUB and the Exploder uses List PVT to recover Ks.",
+      "ar": "المرسل بستخدم العام للقائمة والـ Exploder بفك التشفير بالخاص للقائمة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-16",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Who invented PGP?",
+      "ar": "مين ابتكر PGP؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Phil Zimmermann",
+          "ar": "Phil Zimmermann"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "David L. Mills",
+          "ar": "David L. Mills"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Kevin Mitnick",
+          "ar": "Kevin Mitnick"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Netscape",
+          "ar": "Netscape"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The chapter names Phil Zimmermann as the inventor of PGP.",
+      "ar": "السلايد بذكر فيل زيمرمان كمبتكر PGP."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-17",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "PGP uses both secret-key and public-key encryption to protect email.",
+      "ar": "بستخدم PGP التشفير بالمفتاح السرّي وبالمفتاح العام لحماية البريد."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "A secret key protects the message and public-key encryption protects that key.",
+      "ar": "المفتاح السرّي بحمي الرسالة، والتشفير بالمفتاح العام بحمي المفتاح السرّي."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-18",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "What passes from Digital Signature to Privacy in the diagram?",
+      "ar": "بالرسم، شو بنتقل من قسم التوقيع إلى قسم التشفير (Privacy)؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Email plus signed digest",
+          "ar": "الرسالة مع البصمة الموقعة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Only the private key",
+          "ar": "المفتاح الخاص لحاله"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Only the digest",
+          "ar": "البصمة لحالها"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only the public key",
+          "ar": "المفتاح العام لحاله"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The sender attaches the signed digest to the message, then encrypts both.",
+      "ar": "المرسل بضيف البصمة الموقّعة للرسالة، وبعدين بشفّرهم مع بعض."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          25,
+          26
+        ]
+      }
+    ],
+    "image": "assets/ch4-s26-13.png",
+    "imageAlt": {
+      "en": "PGP at the sender",
+      "ar": "خطوات PGP عند المرسل"
+    }
+  },
+  {
+    "id": "exam-4-19",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "At the top of the diagram, B recovers the secret key with B’s private key.",
+      "ar": "بأعلى الرسم، B بسترجع المفتاح السرّي باستخدام مفتاحه الخاص."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The recovered key feeds the next decryption step for the protected message.",
+      "ar": "المفتاح المسترجع بدخل بالخطوة التالية لفك تشفير الرسالة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          27,
+          28
+        ]
+      }
+    ],
+    "image": "assets/ch4-s28-14.png",
+    "imageAlt": {
+      "en": "PGP at the receiver",
+      "ar": "خطوات PGP عند المستلم"
+    }
+  },
+  {
+    "id": "exam-4-20",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "Different PGP versions can cause compatibility problems.",
+      "ar": "اختلاف إصدارات PGP ممكن يسبّب مشاكل توافق."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Both parties need compatible versions.",
+      "ar": "لازم الطرفين يستخدموا نسخ متوافقة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          29
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-21",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "PGP guarantees you can recover your files if you forget your password.",
+      "ar": "إذا نسيت كلمة المرور، PGP بضمنلك ترجع ملفاتك."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The slide lists lack of password recovery as a potential cause of lost access.",
+      "ar": "السلايد بذكر إن غياب استرجاع كلمة المرور ممكن يسبب فقدان الوصول للملفات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-22",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which SNMP component runs the software that monitors and controls devices?",
+      "ar": "أي جزء من نظام SNMP بشغّل برامج مراقبة الأجهزة والتحكم فيها؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "NMS",
+          "ar": "NMS"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "MIB",
+          "ar": "MIB"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "MTA",
+          "ar": "MTA"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "UA",
+          "ar": "UA"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The Network Management System runs the management applications.",
+      "ar": "نظام إدارة الشبكة NMS بشغّل تطبيقات المراقبة والتحكم."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-23",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which abbreviation appears just below each agent?",
+      "ar": "بالرسم، شو الاختصار المكتوب تحت كل Agent مباشرة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "MIB",
+          "ar": "MIB"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "NMS",
+          "ar": "NMS"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "SMTP",
+          "ar": "SMTP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "RMON",
+          "ar": "RMON"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Each of the three device branches shows a MIB below its agent.",
+      "ar": "بكل واحد من الفروع الثلاثة بتلاقي MIB تحت الـ Agent."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          33
+        ]
+      }
+    ],
+    "image": "assets/ch4-s33-16.png",
+    "imageAlt": {
+      "en": "Network management architecture",
+      "ar": "بنية إدارة الشبكة"
+    }
+  },
+  {
+    "id": "exam-4-24",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which SNMP request gets a large amount of data in one go?",
+      "ar": "أي طلب في SNMP بجيب بيانات كثيرة دفعة وحدة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "GetBulkRequest",
+          "ar": "GetBulkRequest"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "GetNextRequest",
+          "ar": "GetNextRequest"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "SetRequest",
+          "ar": "SetRequest"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Trap",
+          "ar": "Trap"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "GetBulkRequest retrieves multiple values in one operation.",
+      "ar": "طلب GetBulkRequest بجلب مجموعة قيم بعملية وحدة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          34,
+          35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-25",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "We can repeat GetNextRequest to see what data the agent has.",
+      "ar": "بنقدر نكرّر GetNextRequest عشان نعرف شو البيانات المتاحة عند الـ Agent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The manager can continue until no further data is available.",
+      "ar": "المدير بقدر يكمّل طلب البيانات لحد ما تنتهي."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-26",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which SNMP message changes a variable on the agent?",
+      "ar": "أي رسالة في SNMP بتغيّر قيمة متغيّر عند الـ Agent؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "SetRequest",
+          "ar": "SetRequest"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "GetRequest",
+          "ar": "GetRequest"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "GetNextRequest",
+          "ar": "GetNextRequest"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "GetBulkRequest",
+          "ar": "GetBulkRequest"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "SetRequest changes values. Get requests retrieve them.",
+      "ar": "الـ SetRequest بتغيّر القيم، وطلبات Get بتقرأها."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          35,
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-27",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "An agent must wait for the manager to ask before sending a Trap.",
+      "ar": "الـ Agent لازم يستنى طلب من المدير قبل ما يبعث Trap."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "An agent can send a Trap on its own when a fault occurs.",
+      "ar": "الـ Agent بقدر يبعث Trap من حاله عند حدوث عطل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-28",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which tool tracks frame counts and network usage?",
+      "ar": "أي أداة بتراقب عدد الـ Frames ونسبة استخدام الشبكة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "RMON",
+          "ar": "RMON"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "MIME",
+          "ar": "MIME"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "PGP",
+          "ar": "PGP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "PAP",
+          "ar": "PAP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "RMON analyzes performance and can track traffic and errors locally.",
+      "ar": "الـ RMON بحلل الأداء وبقدر يراقب الحركة والأخطاء محليًا."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          37,
+          38
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-29",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "The SNMPv3 integrity check detects changes to a packet in transit.",
+      "ar": "فحص Integrity في SNMPv3 بكشف إذا الحزمة تغيّرت بالطريق."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Integrity checks detect alterations. Encryption helps protect against eavesdropping.",
+      "ar": "فحص السلامة بكشف التعديلات والتشفير بحمي من التنصّت."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          39
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-30",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which SNMPv3 level checks the sender’s identity without encrypting the message?",
+      "ar": "أي مستوى في SNMPv3 بتحقّق من هوية المرسل بدون تشفير الرسالة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "authNoPriv",
+          "ar": "authNoPriv"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "authPriv",
+          "ar": "authPriv"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "noAuthNoPriv",
+          "ar": "noAuthNoPriv"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "GetRequest",
+          "ar": "GetRequest"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "authNoPriv provides authentication without privacy. authPriv adds encryption.",
+      "ar": "الـ authNoPriv فيه مصادقة بدون خصوصية، والـ authPriv بضيف التشفير."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-31",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "The authPriv level checks the sender’s identity and encrypts the message.",
+      "ar": "مستوى authPriv بتحقّق من هوية المرسل وبشفّر الرسالة."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "This level combines authentication with encryption.",
+      "ar": "هذا المستوى بجمع بين التحقق من الهوية والتشفير."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          40
+        ]
+      }
+    ]
+  }
+]

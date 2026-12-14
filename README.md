@@ -2,16 +2,14 @@
 
 تعال حلني · دارس منيح؟ خلينا نشوف.
 
-A free bilingual practice bank for university students with 60 questions from two chapters. Each question includes an explanation and references to the course material. Version 1.1 clarifies the Arabic and English wording and adds varied encouragement after each answer.
+Exam review for Communication Secure Protocols. The 110 bilingual questions include 63 multiple-choice and 47 true/false items. Thirty use one of 27 original figures. Slide numbers refer to the four PowerPoint files in filename order.
 
-| Coverage | Questions | Source |
-| --- | ---: | --- |
-| Legacy SSL theory | 30 | `CH 3 - SSL.pdf`, 47 slides |
-| OSI and TCP/IP | 20 | `Ch 2- OSI and TCP-IP.pdf`, 55 slides |
-| Python | 6 | Four supplied screenshots of the plain TCP and TLS client and server scripts |
-| Wireshark | 4 | Two supplied screenshots of the plain TCP and TLS exchanges |
-
-The questions focus on protocol roles, layering, certificate verification, the handshake, and the supplied project examples. The original lecture PDFs and Python screenshots are kept outside the published project.
+| Chapter | Slides | Questions | With figures |
+| --- | ---: | ---: | ---: |
+| Introduction | 14 | 14 | 0 |
+| OSI and TCP/IP | 55 | 34 | 9 |
+| SSL | 47 | 31 | 9 |
+| Network Security Protocols | 40 | 31 | 12 |
 
 ## Run locally
 
@@ -23,9 +21,21 @@ node serve.mjs
 
 Open [the local site](http://127.0.0.1:8080). To use another port, pass it as an argument, for example `node serve.mjs 8081`. Serve the files over HTTP so the browser can load the ES modules and JSON. No package installation or build is required.
 
+## Study offline
+
+Open the site with an internet connection and wait for “Ready to use offline” at the bottom of the page. You can then close it and reopen the same link in the same browser without internet. All four chapters, explanations, images, and saved progress are available. Clearing this site's browser data requires another online visit.
+
+For a first visit without internet, build and share the standalone HTML file.
+
+```sh
+node build-offline.mjs
+```
+
+Copy `dist/ta3al7lni-offline.html` to the student's device and open it in a browser that can run local HTML files. The file includes the interface, all four chapters, and the images. Progress is stored where the browser allows storage for local files. Rebuild the file when the bank or interface changes.
+
 ## Study flow
 
-Choose both chapters or one chapter. Use the category selector to focus on a topic within one chapter. Start with the full selection or pick a shorter set when available. Questions and answer choices are shuffled.
+Choose all four chapters or one chapter. Choose a question type or focus on diagrams. Start with the full selection or pick a shorter set when available. Questions and multiple-choice answers are shuffled. True always precedes False.
 
 - Check each answer for immediate feedback, an explanation, and course references.
 - Results include a breakdown by category and difficulty, answer review, and a retry for incorrect answers. Correct retries clear active mistakes while preserving past scores.
@@ -49,12 +59,14 @@ A saved practice session resumes with its original order, position and answers w
 node --test
 ```
 
-The automated suite covers the 60-question bank, references, filters, question and option IDs, grading, saved-session compatibility, and mistake tracking. In a browser, check practice feedback and references, save and resume, switch to Arabic, and open a Wireshark capture at a narrow viewport.
+The automated suite covers the 110-question bank, references, filters, question and option IDs, grading, saved-session compatibility, and mistake tracking. In a browser, check practice feedback and references, save and resume, switch to Arabic, and open a slide diagram at a narrow viewport.
 
 ## GitHub Pages
 
-The site is published from `main` at the repository root. Run `node --test` before pushing. After deployment, verify that both chapters offer 60 questions in total and that practice feedback works at the [live site](https://hatembarqawi.github.io/ta3al7lni/).
+The site is published from `main` at the repository root. If a file in the offline cache changes, bump the cache version in `sw.js` before deploying. Add new public modules, chapter files, and question images to the precache when introducing them. A downloaded update takes effect once all tabs running the previous version are closed.
+
+Run `node --test` before pushing. After deployment, verify that all four chapters offer 110 questions in total and that practice feedback works at the [live site](https://hatembarqawi.github.io/ta3al7lni/). Wait for the offline message, disconnect, and reopen the link in the same browser.
 
 ## Limits
 
-Progress is stored on the current browser and does not sync across devices. Syntax coloring covers Python. Wireshark captures are displayed as images with bilingual descriptions.
+Progress is stored on the current browser and does not sync across devices. Slide diagrams retain their original language.

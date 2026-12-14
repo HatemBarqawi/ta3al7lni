@@ -4,7 +4,7 @@ The content hierarchy is subject → chapter → category → question. Each sub
 
 1. Add a subject or chapter to `data/catalog.json`. Each subject has `id`, bilingual `name` and `chapters`. A chapter has `id`, bilingual `name` and `categories`. Each category has `id` and bilingual `name`.
 2. Create `data/<subject-id>/<chapter-id>.json` as an array of questions. Reference a category already declared for that chapter.
-3. Put question images under `assets/`, use a path relative to `index.html`, and provide equivalent descriptions in both languages. Supported extensions are PNG, JPEG and WebP. Use synthetic or approved course screenshots and label them accurately.
+3. Put question images under `assets/`, use a path relative to `index.html`, and provide equivalent descriptions in both languages. Supported extensions are PNG, JPEG and WebP. Use original lecture diagrams with a chapter and slide reference.
 4. Run `node --test` and preview the chapter in both languages.
 
 Each question has these fields.
@@ -15,7 +15,7 @@ Each question has these fields.
 | `subjectId`, `chapterId`, `category` | Matching catalog IDs |
 | `difficulty` | `easy`, `medium` or `hard` |
 | `text`, `explanation` | Nonempty `{ "en": "...", "ar": "..." }` objects |
-| `options` | Exactly four entries with stable `id` and bilingual `text` |
+| `options` | Two entries for `tf` (true first), four for `mcq`, with stable `id` and bilingual `text` |
 | `correctOptionId` | ID of the correct option |
 | `demo` | Optional boolean. Use `true` for temporary questions |
 | `code`, `language` | Optional plain-text code and language ID such as `python`. Encode line breaks with JSON escapes |

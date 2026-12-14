@@ -1,218 +1,163 @@
 [
   {
-    "id": "tls-placement",
+    "id": "exam-3-1",
     "subjectId": "secure-protocols",
     "chapterId": "tls-ssl",
-    "category": "theory",
+    "category": "mcq",
     "difficulty": "easy",
     "text": {
-      "en": "In the SSL stack diagram, what sits directly below the Record Protocol?",
-      "ar": "برسم طبقات SSL، شو موجود تحت Record Protocol مباشرة؟"
+      "en": "Who created SSL in 1994?",
+      "ar": "مين أول جهة طوّرت SSL سنة 1994؟"
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "TCP",
-          "ar": "TCP"
+          "en": "Netscape",
+          "ar": "Netscape"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "IP",
-          "ar": "IP"
+          "en": "DoD",
+          "ar": "DoD"
         }
       },
       {
         "id": "c",
         "text": {
-          "en": "HTTP",
-          "ar": "HTTP"
+          "en": "Phil Zimmermann",
+          "ar": "Phil Zimmermann"
         }
       },
       {
         "id": "d",
+        "text": {
+          "en": "David L. Mills",
+          "ar": "David L. Mills"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The chapter credits Netscape with the first development of SSL.",
+      "ar": "السلايد بنسب تطوير SSL سنة 1994 لشركة Netscape."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-2",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which port does HTTPS normally use?",
+      "ar": "أي منفذ بستخدم HTTPS عادةً؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "443",
+          "ar": "443"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "80",
+          "ar": "80"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "110",
+          "ar": "110"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "25",
+          "ar": "25"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The secure web example uses TCP port 443.",
+      "ar": "مثال اتصال الويب المشفّر بستخدم TCP 443."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-3",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which SSL protocol handles key exchange and the choice of encryption?",
+      "ar": "أي بروتوكول في SSL مسؤول عن اختيار التشفير وتبادل المفاتيح؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Handshake",
+          "ar": "Handshake"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Record",
+          "ar": "Record"
+        }
+      },
+      {
+        "id": "c",
         "text": {
           "en": "Alert",
           "ar": "Alert"
         }
-      }
-    ],
-    "correctOptionId": "a",
-    "explanation": {
-      "en": "TCP sits between the SSL Record Protocol and IP.",
-      "ar": "بالرسم، TCP موجود بين SSL Record Protocol وIP."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          7
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-consumers",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
-    "text": {
-      "en": "In the SSL stack diagram, which three control protocols use the Record layer alongside HTTP?",
-      "ar": "برسم SSL، أي ثلاث بروتوكولات تحكّم بتستخدم طبقة Record زي HTTP؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Change Cipher Spec, HTTP, IP",
-          "ar": "Change Cipher Spec وHTTP وIP"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Handshake, Change Cipher Spec, Alert",
-          "ar": "Handshake وChange Cipher Spec وAlert"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Handshake, TCP, Alert",
-          "ar": "Handshake وTCP وAlert"
-        }
       },
       {
         "id": "d",
         "text": {
-          "en": "TCP, IP, Alert",
-          "ar": "TCP وIP وAlert"
-        }
-      }
-    ],
-    "correctOptionId": "b",
-    "explanation": {
-      "en": "Handshake, Change Cipher Spec, Alert, and HTTP all sit above the Record layer.",
-      "ar": "بالرسم، Handshake وChange Cipher Spec وAlert موجودين فوق طبقة Record مع HTTP."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          7
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-applications",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "easy",
-    "text": {
-      "en": "Which group lists the three application protocol examples that the slide shows above SSL?",
-      "ar": "أي مجموعة فيها أمثلة بروتوكولات التطبيق الثلاث اللي السلايد بحطها فوق SSL؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "HTTP, FTPS, HTTPS",
-          "ar": "HTTP وFTPS وHTTPS"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "SMTPS, FTP, HTTPS",
-          "ar": "SMTPS وFTP وHTTPS"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "SMTPS, FTPS, HTTPS",
-          "ar": "SMTPS وFTPS وHTTPS"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "SMTP, FTPS, HTTPS",
-          "ar": "SMTP وFTPS وHTTPS"
-        }
-      }
-    ],
-    "correctOptionId": "c",
-    "explanation": {
-      "en": "The slide puts SMTPS, FTPS, and HTTPS above SSL and TCP/IP below it.",
-      "ar": "السلايد بحط SMTPS وFTPS وHTTPS فوق SSL، وTCP/IP تحته."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          6
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-negotiation",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "easy",
-    "text": {
-      "en": "Which part of legacy SSL lets both sides agree on security settings they support?",
-      "ar": "أي جزء من SSL القديم بخلي الطرفين يتفقوا على إعدادات أمان بيدعموها؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Handshake Protocol",
-          "ar": "Handshake Protocol"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Alert Protocol",
-          "ar": "Alert Protocol"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Record Protocol",
-          "ar": "Record Protocol"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "Change Cipher Spec Protocol",
-          "ar": "Change Cipher Spec Protocol"
+          "en": "Change Cipher Spec",
+          "ar": "Change Cipher Spec"
         }
       }
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The Handshake lets both sides agree on the settings that protect their connection.",
-      "ar": "أثناء الـ Handshake، الطرفين بتفقوا على الإعدادات اللي بتحمي الاتصال."
+      "en": "The handshake agrees on algorithms and parameters and authenticates the server.",
+      "ar": "أثناء المصافحة بتتحدد الخوارزميات والإعدادات وبتنثبت هوية السيرفر."
     },
     "sourceReferences": [
       {
         "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
+        "chapterName": "Ch 3 – SSL",
         "slideNumbers": [
           5,
           8
@@ -221,246 +166,188 @@
     ]
   },
   {
-    "id": "tls-client-auth",
+    "id": "exam-3-4",
     "subjectId": "secure-protocols",
     "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "easy",
-    "text": {
-      "en": "In the lecture’s SSL Handshake, which identity check is optional?",
-      "ar": "بالـ Handshake تبع SSL بالمحاضرة، أي فحص للهوية اختياري؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Both sides skip certificates.",
-          "ar": "الطرفين ما بستخدموا شهادات."
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "The server checks the client’s identity.",
-          "ar": "السيرفر بتأكد من هوية الـ Client."
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "The client checks the server’s identity.",
-          "ar": "الـ Client بتأكد من هوية السيرفر."
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "Both peers must authenticate each other in every example",
-          "ar": "الطرفين لازم يتحققوا من بعض بكل مثال"
-        }
-      }
-    ],
-    "correctOptionId": "b",
-    "explanation": {
-      "en": "The server can ask the client for a certificate to verify the client’s identity. This check is optional in the lecture’s example.",
-      "ar": "السيرفر ممكن يطلب شهادة من الـ Client عشان يتأكد من هويته. هالفحص اختياري بمثال المحاضرة."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          5,
-          8,
-          35
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-record-order",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
+    "category": "mcq",
     "difficulty": "medium",
     "text": {
-      "en": "In the legacy Record diagram, what’s the order of the steps after splitting the data into fragments?",
-      "ar": "برسم Record تبع SSL القديم، شو ترتيب الخطوات بعد ما نقسّم البيانات لأجزاء؟"
+      "en": "Which protocol is between HTTP and TCP in the diagram?",
+      "ar": "بالرسم، أي بروتوكول بين HTTP وTCP مباشرة؟"
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "Append header, compress, encrypt, add MAC",
-          "ar": "إضافة Header، ضغط، تشفير، إضافة MAC"
+          "en": "SSL Record Protocol",
+          "ar": "SSL Record Protocol"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "Encrypt, compress, add MAC, append header",
-          "ar": "تشفير، ضغط، إضافة MAC، إضافة Header"
+          "en": "SSL Alert Protocol",
+          "ar": "SSL Alert Protocol"
         }
       },
       {
         "id": "c",
         "text": {
-          "en": "Optional compression → add MAC → encrypt → add header",
-          "ar": "ضغط اختياري، بعدين إضافة MAC، بعدين تشفير، وآخر إشي إضافة الهيدر"
+          "en": "IP",
+          "ar": "IP"
         }
       },
       {
         "id": "d",
         "text": {
-          "en": "Add MAC, encrypt, compress, append header",
-          "ar": "إضافة MAC، تشفير، ضغط، إضافة Header"
-        }
-      }
-    ],
-    "correctOptionId": "c",
-    "explanation": {
-      "en": "After splitting the data, the Record layer can compress the fragment. It adds the MAC, encrypts, then adds the outer header.",
-      "ar": "بعد ما طبقة Record تقسّم البيانات، ممكن تضغط الجزء. بعدين بتضيف MAC، وبتشفّر، وآخر إشي بتضيف الهيدر الخارجي."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          9,
-          40
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-record-mac-purpose",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "easy",
-    "text": {
-      "en": "Which step in legacy SSL Record verifies the message and helps detect changes to it?",
-      "ar": "أي خطوة بطبقة Record في SSL القديم بتساعد نتأكد من صحة الرسالة ونكشف إذا تغيّرت؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Splitting data into fragments",
-          "ar": "تجزئة البيانات"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Compressing the fragment",
-          "ar": "ضغط الجزء"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Writing the version fields",
-          "ar": "كتابة حقول الإصدار"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "Applying a MAC",
-          "ar": "إضافة MAC"
-        }
-      }
-    ],
-    "correctOptionId": "d",
-    "explanation": {
-      "en": "The Record layer adds a MAC using the algorithm set in the current cipher settings.",
-      "ar": "طبقة Record بتضيف MAC بالخوارزمية اللي بتحددها إعدادات التشفير الحالية."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          8,
-          40
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-record-mac-scope",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
-    "text": {
-      "en": "If the legacy Record layer produces several records, how often does it add a MAC?",
-      "ar": "إذا طبقة Record بـ SSL القديم طلّعت أكثر من Record، كم مرة بتضيف MAC؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Per record",
-          "ar": "لكل Record"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Once per TCP connection",
-          "ar": "مرة لكل اتصال TCP"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Once per application write",
-          "ar": "مرة لكل عملية كتابة من التطبيق"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "Once per batch of records",
-          "ar": "مرة لكل دفعة Records"
+          "en": "SSL Handshake Protocol",
+          "ar": "SSL Handshake Protocol"
         }
       }
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Each record gets its own MAC. Slide 9 shows the step for one fragment.",
-      "ar": "كل Record إله MAC خاص فيه. سلايد 9 بفرجي الخطوة على جزء واحد."
+      "en": "HTTP sits over Record, which sits over TCP.",
+      "ar": "الـ HTTP فوق Record، وRecord فوق TCP."
     },
     "sourceReferences": [
       {
         "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
+        "chapterName": "Ch 3 – SSL",
         "slideNumbers": [
-          9,
-          40
+          6,
+          7
         ]
       }
-    ]
+    ],
+    "image": "assets/ch3-s7-3.png",
+    "imageAlt": {
+      "en": "SSL protocol stack",
+      "ar": "ترتيب بروتوكولات SSL"
+    }
   },
   {
-    "id": "tls-record-fields",
+    "id": "exam-3-5",
     "subjectId": "secure-protocols",
     "chapterId": "tls-ssl",
-    "category": "theory",
+    "category": "mcq",
     "difficulty": "medium",
     "text": {
-      "en": "Which field is in the outer header in the legacy SSL Record diagram?",
-      "ar": "برسم SSL Record القديم، أي حقل موجود بالهيدر الخارجي؟"
+      "en": "Which step comes right after Compress?",
+      "ar": "بالرسم، شو الخطوة اللي بعد Compress مباشرة؟"
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "Certificate signature",
-          "ar": "توقيع الشهادة"
+          "en": "Add MAC",
+          "ar": "إضافة MAC"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Fragment",
+          "ar": "التجزئة"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Encrypt",
+          "ar": "التشفير"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Append header",
+          "ar": "إضافة الترويسة"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The diagram adds the MAC to compressed data before encryption.",
+      "ar": "المخطط بضيف MAC للبيانات المضغوطة قبل التشفير."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          9
+        ]
+      }
+    ],
+    "image": "assets/ch3-s9-4.png",
+    "imageAlt": {
+      "en": "Record processing sequence",
+      "ar": "خطوات معالجة السجل"
+    }
+  },
+  {
+    "id": "exam-3-6",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "The diagram shows the record header being added before encryption.",
+      "ar": "حسب الرسم، ترويسة السجل بتنضاف قبل التشفير."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Appending the header is the last step shown.",
+      "ar": "إضافة الترويسة آخر خطوة بالرسم وبتصير بعد التشفير."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          9
+        ]
+      }
+    ],
+    "image": "assets/ch3-s9-4.png",
+    "imageAlt": {
+      "en": "Record processing sequence",
+      "ar": "خطوات معالجة السجل"
+    }
+  },
+  {
+    "id": "exam-3-7",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Look at the encrypted section. What gets encrypted along with the text?",
+      "ar": "شوف القوس المسمّى Encrypted. شو بتشفّر مع النص؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "MAC",
+          "ar": "MAC"
         }
       },
       {
@@ -473,112 +360,665 @@
       {
         "id": "c",
         "text": {
-          "en": "MAC",
-          "ar": "MAC"
+          "en": "Major Version",
+          "ar": "Major Version"
         }
       },
       {
         "id": "d",
         "text": {
-          "en": "Pre-master secret",
-          "ar": "Pre-master secret"
+          "en": "Compressed Length",
+          "ar": "Compressed Length"
         }
       }
     ],
-    "correctOptionId": "b",
+    "correctOptionId": "a",
     "explanation": {
-      "en": "The outer header holds the Content Type, version, and length. The encrypted part comes after it.",
-      "ar": "الهيدر الخارجي فيه Content Type والإصدار والطول. الجزء المشفّر بيجي بعده."
+      "en": "The bracket includes the data and MAC. Header fields sit above it.",
+      "ar": "القوس بشمل البيانات والـ MAC، وحقول الترويسة فوقه."
     },
     "sourceReferences": [
       {
         "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
+        "chapterName": "Ch 3 – SSL",
         "slideNumbers": [
           10
         ]
       }
-    ]
+    ],
+    "image": "assets/ch3-s10-5.png",
+    "imageAlt": {
+      "en": "SSL record layout",
+      "ar": "تركيب سجل SSL"
+    }
   },
   {
-    "id": "tls-record-encrypted",
+    "id": "exam-3-8",
     "subjectId": "secure-protocols",
     "chapterId": "tls-ssl",
-    "category": "theory",
+    "category": "tf",
     "difficulty": "medium",
     "text": {
-      "en": "Which parts does the legacy SSL Record diagram show as encrypted?",
-      "ar": "برسم SSL Record القديم، شو الأجزاء اللي بتتشفّر؟"
+      "en": "The client and server agree on encryption before sending application data.",
+      "ar": "العميل والسيرفر بتفقوا على التشفير قبل ما يرسلوا بيانات التطبيق."
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "The Record header and TCP header",
-          "ar": "الـ Record Header والـ TCP Header"
+          "en": "True",
+          "ar": "صح"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "Only the fragment, with the MAC in the outer header",
-          "ar": "بس الجزء والـ MAC في الـ Header الخارجي"
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The parties verify the server and agree on encryption first.",
+      "ar": "بالأول بتتم المصادقة على السيرفر والاتفاق على التشفير."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          11,
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-9",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which key is in the server’s certificate?",
+      "ar": "أي مفتاح موجود بشهادة السيرفر؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Server public key",
+          "ar": "العام للسيرفر"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Server private key",
+          "ar": "الخاص للسيرفر"
         }
       },
       {
         "id": "c",
         "text": {
-          "en": "The fragment and its MAC. The fragment may be compressed.",
-          "ar": "الجزء والـ MAC تبعه. الجزء ممكن يكون مضغوط."
+          "en": "Client private key",
+          "ar": "الخاص للعميل"
         }
       },
       {
         "id": "d",
         "text": {
-          "en": "Only the content type and version fields",
-          "ar": "بس نوع المحتوى وحقول الإصدار"
+          "en": "Session key",
+          "ar": "مفتاح الجلسة"
         }
       }
     ],
-    "correctOptionId": "c",
+    "correctOptionId": "a",
     "explanation": {
-      "en": "Encryption covers the fragment and its MAC. The outer header is added afterward.",
-      "ar": "التشفير بشمل الجزء والـ MAC تبعه. الهيدر الخارجي بنضاف بعدها."
+      "en": "The signed certificate includes the server’s public key and identifying information.",
+      "ar": "الشهادة الموقّعة بتحتوي على المفتاح العام للسيرفر ومعلومات هويته."
     },
     "sourceReferences": [
       {
         "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
+        "chapterName": "Ch 3 – SSL",
         "slideNumbers": [
-          9,
-          10
+          13,
+          14
         ]
       }
     ]
   },
   {
-    "id": "tls-certificate-public",
+    "id": "exam-3-10",
     "subjectId": "secure-protocols",
     "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "easy",
+    "category": "tf",
+    "difficulty": "medium",
     "text": {
-      "en": "In the lecture example, which key in the certificate does the browser use to check the server’s proof of identity?",
-      "ar": "بمثال المحاضرة، أي مفتاح بالشهادة بستخدمه المتصفح ليتأكد من إثبات هوية السيرفر؟"
+      "en": "The server signs the message digest with its private key to prove its identity.",
+      "ar": "السيرفر بوقّع بصمة الرسالة بمفتاحه الخاص عشان يثبت هويته."
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "Server’s private key",
-          "ar": "المفتاح الخاص للـ Server"
+          "en": "True",
+          "ar": "صح"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "Client’s private key",
-          "ar": "المفتاح الخاص للـ Client"
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The private key matches the public key in the certificate.",
+      "ar": "المفتاح الخاص بقابل المفتاح العام الموجود بالشهادة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          15,
+          16,
+          17
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-11",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "In this example, the browser uses the same session key for every connection.",
+      "ar": "بمثال الشابتر، المتصفح بستخدم نفس مفتاح الجلسة لكل الاتصالات."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "A new session key is generated for each connection in this example.",
+      "ar": "بالمثال بيتولّد مفتاح جلسة جديد لكل اتصال."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          18,
+          19,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-12",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "What is message 8 in the diagram?",
+      "ar": "بالرسم، شو اسم الرسالة رقم 8؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Client key exchange",
+          "ar": "Client key exchange"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Certificate verify",
+          "ar": "Certificate verify"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Server hello done",
+          "ar": "Server hello done"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Finished",
+          "ar": "Finished"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Step 8 is Client Key Exchange, after the optional client certificate.",
+      "ar": "بالخطوة 8، العميل برسل Client Key Exchange بعد خطوة الشهادة الاختيارية."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          21
+        ]
+      }
+    ],
+    "image": "assets/ch3-s21-6.png",
+    "imageAlt": {
+      "en": "Client and server handshake timeline",
+      "ar": "ترتيب رسائل المصافحة بين العميل والسيرفر"
+    }
+  },
+  {
+    "id": "exam-3-13",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "The diagram shows the client sending Finished first.",
+      "ar": "بالرسم، العميل برسل Finished قبل السيرفر."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Client Finished is step 11 and server Finished is step 13.",
+      "ar": "رسالة العميل رقم 11 ورسالة السيرفر رقم 13."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          21
+        ]
+      }
+    ],
+    "image": "assets/ch3-s21-6.png",
+    "imageAlt": {
+      "en": "Client and server handshake timeline",
+      "ar": "ترتيب رسائل المصافحة بين العميل والسيرفر"
+    }
+  },
+  {
+    "id": "exam-3-14",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "After key exchange, which key encrypts the data?",
+      "ar": "بعد تبادل المفاتيح، أي مفتاح بشفّر البيانات؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Session key",
+          "ar": "مفتاح الجلسة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Server public key",
+          "ar": "العام للسيرفر"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Server private key",
+          "ar": "الخاص للسيرفر"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Client public key",
+          "ar": "العام للعميل"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Both sides use the session key for the data phase.",
+      "ar": "الطرفين بستخدموا مفتاح الجلسة بمرحلة نقل البيانات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          22,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-15",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "The client lists the cipher suites and the server picks one.",
+      "ar": "العميل بعرض خيارات التشفير والسيرفر بختار واحد منها."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Client Hello carries the list and Server Hello carries the selection.",
+      "ar": "القائمة بتوصل في Client Hello والاختيار برجع في Server Hello."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          25,
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-16",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which check has a warning symbol in the certificate window?",
+      "ar": "بنافذة الشهادة، أي فحص بجانبه علامة تحذير؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Site name match",
+          "ar": "تطابق اسم الموقع"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Certificate date",
+          "ar": "تاريخ الشهادة"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Trust in the issuer",
+          "ar": "الثقة بالجهة المصدرة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Session ID",
+          "ar": "معرّف الجلسة"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The date and issuer have check marks. The name has the warning symbol.",
+      "ar": "التاريخ والجهة المصدرة عليهم علامة صح، والتحذير بجانب الاسم."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          26,
+          27
+        ]
+      }
+    ],
+    "image": "assets/ch3-s27-20.png",
+    "imageAlt": {
+      "en": "Certificate warning dialog",
+      "ar": "نافذة التحذير من الشهادة"
+    }
+  },
+  {
+    "id": "exam-3-17",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "If the client accepts a Hello Request, what does it send?",
+      "ar": "إذا العميل وافق يبدأ التفاوض بعد Hello Request، شو برسل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Client Hello",
+          "ar": "Client Hello"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Server Hello",
+          "ar": "Server Hello"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Finished",
+          "ar": "Finished"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Certificate Verify",
+          "ar": "Certificate Verify"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The client may ignore the request or send Client Hello to negotiate.",
+      "ar": "العميل ممكن يتجاهل الطلب أو يبعث Client Hello لبدء التفاوض."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          29,
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-18",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "Client Hello and Server Hello each contain a 32-byte random number.",
+      "ar": "كل من Client Hello وServer Hello فيه رقم عشوائي حجمه 32 بايت."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Each side contributes its own 32-byte random number.",
+      "ar": "كل طرف بقدّم قيمة عشوائية من عنده بحجم 32 بايت."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-19",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "What does the server send if it rejects Client Hello?",
+      "ar": "شو برسل السيرفر إذا رفض Client Hello؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Handshake failure alert",
+          "ar": "تنبيه فشل المصافحة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Finished",
+          "ar": "Finished"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Application data",
+          "ar": "بيانات التطبيق"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Change Cipher Spec",
+          "ar": "Change Cipher Spec"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "A Server Hello follows acceptance. Rejection produces a failure alert.",
+      "ar": "عند القبول برجع Server Hello، وعند الرفض برجع تنبيه فشل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-20",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "In step 3, which key checks the CA’s signature?",
+      "ar": "بالخطوة 3، أي مفتاح بفحص توقيع جهة التصديق؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "CA public key",
+          "ar": "العام لجهة التصديق"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Server private key",
+          "ar": "الخاص للسيرفر"
         }
       },
       {
@@ -591,636 +1031,67 @@
       {
         "id": "d",
         "text": {
-          "en": "Server’s public key",
-          "ar": "المفتاح العام للـ Server"
-        }
-      }
-    ],
-    "correctOptionId": "d",
-    "explanation": {
-      "en": "The server proves it holds the matching private key. The browser checks that proof with the public key from the certificate.",
-      "ar": "السيرفر بثبت إنه معه المفتاح الخاص المقابل. المتصفح بتأكد من هالإثبات بالمفتاح العام الموجود بالشهادة."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          13,
-          17
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-certificate-expiry",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
-    "text": {
-      "en": "A certificate has expired. Which check does it fail?",
-      "ar": "الشهادة انتهت صلاحيتها. أي فحص بتفشل فيه؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Validity-period check",
-          "ar": "فحص فترة الصلاحية"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Issuer trust check",
-          "ar": "فحص الثقة بالجهة المصدرة"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Domain-name comparison",
-          "ar": "مقارنة اسم النطاق"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "Client signature check",
-          "ar": "فحص توقيع الـ Client"
+          "en": "Client private key",
+          "ar": "الخاص للعميل"
         }
       }
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The validity check compares today’s date with the dates when the certificate is valid.",
-      "ar": "فحص الصلاحية بقارن تاريخ اليوم بالفترة اللي بتكون فيها الشهادة صالحة."
+      "en": "The client uses the issuing CA’s public key to validate the signature.",
+      "ar": "العميل بستخدم المفتاح العام لجهة التصديق للتحقق من توقيعها."
     },
     "sourceReferences": [
       {
         "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
+        "chapterName": "Ch 3 – SSL",
         "slideNumbers": [
-          13,
+          33,
           34
         ]
       }
-    ]
+    ],
+    "image": "assets/ch3-s34-21.png",
+    "imageAlt": {
+      "en": "Server certificate checks",
+      "ar": "فحوصات شهادة السيرفر"
+    }
   },
   {
-    "id": "tls-certificate-name",
+    "id": "exam-3-21",
     "subjectId": "secure-protocols",
     "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
+    "category": "tf",
+    "difficulty": "easy",
     "text": {
-      "en": "In the browser warning on slide 27, the issuer is trusted and the certificate is within its valid dates. Which check still fails?",
-      "ar": "بتحذير المتصفح بسلايد 27، الجهة المصدرة موثوقة والشهادة لسه ضمن فترة صلاحيتها. أي فحص بيفشل؟"
+      "en": "The client must send its certificate even if the server never asks for it.",
+      "ar": "العميل لازم يبعث شهادته حتى لو السيرفر ما طلبها."
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "The site must send a client certificate",
-          "ar": "لازم الموقع يرسل شهادة Client"
+          "en": "True",
+          "ar": "صح"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "Matching the certificate identity to the requested hostname",
-          "ar": "مطابقة هوية الشهادة مع اسم المضيف المطلوب"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "The issuer must become the website operator",
-          "ar": "لازم الجهة المصدرة تصير مشغّل الموقع"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "The validity period must begin on the connection date",
-          "ar": "لازم فترة الصلاحية تبدأ بتاريخ الاتصال"
+          "en": "False",
+          "ar": "غلط"
         }
       }
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "The warning is about the certificate name. The browser checks that the name is valid and matches the hostname you requested.",
-      "ar": "التحذير بخص اسم الشهادة. المتصفح بفحص إذا الاسم صالح وبطابق اسم المضيف اللي طلبته."
+      "en": "The client certificate is optional and is sent in response to a request.",
+      "ar": "شهادة العميل اختيارية وبنبعتها استجابة لطلب السيرفر."
     },
     "sourceReferences": [
       {
         "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          27,
-          34
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-issuer-signature",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "hard",
-    "text": {
-      "en": "Which key checks the issuing CA’s signature on the server certificate?",
-      "ar": "أي مفتاح بنستخدمه لنتأكد من توقيع الـ CA اللي أصدرت شهادة السيرفر؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "The server’s private key",
-          "ar": "المفتاح الخاص للـ Server"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "The client’s session key",
-          "ar": "مفتاح جلسة الـ Client"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "The issuing CA’s public key",
-          "ar": "المفتاح العام للـ CA المصدرة"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "The server’s public key",
-          "ar": "المفتاح العام للـ Server"
-        }
-      }
-    ],
-    "correctOptionId": "c",
-    "explanation": {
-      "en": "The CA’s public key verifies the signature. The server’s public key is the one the certificate vouches for.",
-      "ar": "المفتاح العام للـ CA بفحص التوقيع. والمفتاح العام للسيرفر هو اللي الشهادة بتوثّقه."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          34
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-pre-master-decrypt",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
-    "text": {
-      "en": "In the legacy example, the client encrypts the pre-master secret with the server’s public key. What does the server use to decrypt it?",
-      "ar": "بالمثال القديم، الـ Client بشفّر الـ Pre-master secret بالمفتاح العام للسيرفر. بشو السيرفر بفك التشفير؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "The CA’s private key",
-          "ar": "المفتاح الخاص للـ CA"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "The session key derived later",
-          "ar": "مفتاح الجلسة اللي بينتج بعدين"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Its matching private key",
-          "ar": "مفتاحه الخاص المقابل"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "The client’s public key",
-          "ar": "المفتاح العام للـ Client"
-        }
-      }
-    ],
-    "correctOptionId": "c",
-    "explanation": {
-      "en": "The server decrypts the secret with the private key that matches its public key.",
-      "ar": "السيرفر بفك تشفير السر بالمفتاح الخاص المقابل لمفتاحه العام."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          18,
-          23,
-          37
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-key-derivation",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
-    "text": {
-      "en": "In the legacy key exchange, what order do the pre-master secret, master secret, and session key come in?",
-      "ar": "بتبادل المفاتيح القديم، شو ترتيب توليد الـ Pre-master secret والـ Master secret ومفتاح الجلسة؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Master secret, session key, pre-master secret",
-          "ar": "Master secret، ثم session key، ثم pre-master secret"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Session key, pre-master secret, master secret",
-          "ar": "Session key، ثم pre-master secret، ثم master secret"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Session key, master secret, pre-master secret",
-          "ar": "Session key، ثم master secret، ثم pre-master secret"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "Pre-master secret, master secret, session key",
-          "ar": "Pre-master secret، ثم master secret، ثم session key"
-        }
-      }
-    ],
-    "correctOptionId": "d",
-    "explanation": {
-      "en": "Both sides use the pre-master secret to generate the master secret. Then they use the master secret to generate the session key.",
-      "ar": "الطرفين بولّدوا الـ Master secret من الـ Pre-master secret. بعدين بولّدوا مفتاح الجلسة من الـ Master secret."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          37
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-bulk-key",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
-    "text": {
-      "en": "In the lecture diagram, which key protects application data once the keys are set up?",
-      "ar": "برسم المحاضرة، أي مفتاح بحمي بيانات التطبيق بعد تجهيز المفاتيح؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "The session key",
-          "ar": "مفتاح الجلسة"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "The server’s certificate public key",
-          "ar": "المفتاح العام بشهادة الـ Server"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "The issuer’s signing key",
-          "ar": "مفتاح توقيع الجهة المصدرة"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "The encrypted pre-master value",
-          "ar": "قيمة الـ pre-master المشفّرة"
-        }
-      }
-    ],
-    "correctOptionId": "a",
-    "explanation": {
-      "en": "The diagram uses the session key to protect application data.",
-      "ar": "بالرسم، مفتاح الجلسة هو اللي بحمي بيانات التطبيق."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          19,
-          24
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-fresh-key",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
-    "text": {
-      "en": "Why does the lecture use a new session key for each connection?",
-      "ar": "ليش المحاضرة بتستخدم مفتاح جلسة جديد لكل اتصال؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Every peer can reuse the same traffic key indefinitely",
-          "ar": "كل طرف بقدر يعيد استخدام مفتاح البيانات للأبد"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "One exposed key alone can’t reveal the separate keys for other connections.",
-          "ar": "مفتاح واحد منكشف لحاله ما بكشف المفاتيح المستقلة للاتصالات الثانية."
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Certificate expiry no longer needs checking",
-          "ar": "ببطل في داعي لفحص انتهاء صلاحية الشهادة"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "Every connection can skip negotiation",
-          "ar": "كل اتصال بقدر يتخطى التفاوض"
-        }
-      }
-    ],
-    "correctOptionId": "b",
-    "explanation": {
-      "en": "If one session key is exposed, that key alone can’t reveal the separate keys used for other connections.",
-      "ar": "إذا انكشف مفتاح جلسة، هالمفتاح لحاله ما بكشف المفاتيح المستقلة للاتصالات الثانية."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          19,
-          20,
-          37
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-hello-offers",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
-    "text": {
-      "en": "In legacy SSL, how do Client Hello and Server Hello differ when it comes to ciphers?",
-      "ar": "بـ SSL القديم، شو الفرق بين Client Hello وServer Hello بخصوص خيارات التشفير؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Both messages contain only the selected suite",
-          "ar": "الرسالتين فيهم بس الـ suite المختارة"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Neither message carries cipher information",
-          "ar": "ولا رسالة فيها معلومات الـ Cipher"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "The client offers a list. The server sends its choice.",
-          "ar": "الـ Client بعرض قائمة، والسيرفر ببعث اختياره."
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "The client sends its choice. The server offers a list.",
-          "ar": "الـ Client ببعث اختياره، والسيرفر بعرض قائمة."
-        }
-      }
-    ],
-    "correctOptionId": "c",
-    "explanation": {
-      "en": "Client Hello includes the ciphers the client supports. Server Hello names the cipher suite the server picked.",
-      "ar": "رسالة Client Hello فيها خيارات التشفير اللي بدعمها الـ Client. رسالة Server Hello بتحدد الـ Cipher Suite اللي اختارها السيرفر."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          25,
-          31,
-          32
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-hello-reject",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
-    "text": {
-      "en": "On slide 32, what does the server send when it rejects Client Hello?",
-      "ar": "بسلايد 32، شو السيرفر ببعث لما يرفض Client Hello؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Handshake failure alert",
-          "ar": "تنبيه Handshake failure"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Server Hello Done",
-          "ar": "Server Hello Done"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Certificate Verify",
-          "ar": "Certificate Verify"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "Application Data",
-          "ar": "Application Data"
-        }
-      }
-    ],
-    "correctOptionId": "a",
-    "explanation": {
-      "en": "A server that accepts the Client Hello sends Server Hello. A server that rejects it sends a Handshake Failure alert.",
-      "ar": "إذا السيرفر قبل Client Hello، ببعث Server Hello. وإذا رفضها، ببعث تنبيه Handshake Failure."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          32
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-server-flight",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
-    "text": {
-      "en": "In the legacy SSL diagram, which message ends the server’s first group of Handshake messages?",
-      "ar": "برسم SSL القديم، شو آخر رسالة بأول مجموعة رسائل Handshake من السيرفر؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Server Finished",
-          "ar": "Server Finished"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Certificate Verify",
-          "ar": "Certificate Verify"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Server Hello Done",
-          "ar": "Server Hello Done"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "Server Hello",
-          "ar": "Server Hello"
-        }
-      }
-    ],
-    "correctOptionId": "c",
-    "explanation": {
-      "en": "Server Hello Done ends the server’s first group of messages. The client sends its next group after that.",
-      "ar": "رسالة Server Hello Done بتختم أول مجموعة رسائل من السيرفر. بعدها الـ Client ببعث المجموعة اللي عليه."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          21,
-          33
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-required-client-cert",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
-    "text": {
-      "en": "In legacy SSL, the server requires a client certificate, and the client has no suitable one. How does the server respond?",
-      "ar": "بـ SSL القديم، السيرفر طالب شهادة من الـ Client بشكل إلزامي، والـ Client ما معه شهادة مناسبة. شو برد السيرفر؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Continue without authenticating the client",
-          "ar": "يكمل بدون ما يتحقق من هوية الـClient"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Reissue the server certificate as a client certificate",
-          "ar": "يعيد إصدار شهادة الـ Server كشهادة Client"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Send Client Finished on behalf of the client",
-          "ar": "يبعث Client Finished بدل الـ Client"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "A fatal Handshake Failure",
-          "ar": "فشل بالـ Handshake من نوع Fatal"
-        }
-      }
-    ],
-    "correctOptionId": "d",
-    "explanation": {
-      "en": "The server ends the Handshake with a fatal failure because the required certificate is missing.",
-      "ar": "السيرفر بنهي الـ Handshake بفشل من نوع Fatal لأن الشهادة المطلوبة مش موجودة."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
+        "chapterName": "Ch 3 – SSL",
         "slideNumbers": [
           35
         ]
@@ -1228,56 +1099,211 @@
     ]
   },
   {
-    "id": "tls-legacy-final",
+    "id": "exam-3-22",
     "subjectId": "secure-protocols",
     "chapterId": "tls-ssl",
-    "category": "theory",
+    "category": "mcq",
     "difficulty": "medium",
     "text": {
-      "en": "In this legacy SSL Handshake, what does Change Cipher Spec tell the other side right before Finished?",
-      "ar": "بهالـ Handshake تبع SSL القديم، شو بتبلّغ رسالة Change Cipher Spec الطرف الثاني قبل Finished مباشرة؟"
+      "en": "Which server appears at the bottom of the diagram for the LDAP check?",
+      "ar": "شوف أسفل الرسم. أي سيرفر بستخدمه فحص LDAP؟"
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "Use the newly negotiated cipher settings",
-          "ar": "استخدم إعدادات التشفير اللي اتفقنا عليها"
+          "en": "Directory Server",
+          "ar": "Directory Server"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "Restart certificate verification",
-          "ar": "عيد التحقق من الشهادة"
+          "en": "Web browser",
+          "ar": "Web browser"
         }
       },
       {
         "id": "c",
         "text": {
-          "en": "Start a new TCP connection",
-          "ar": "ابدأ اتصال TCP جديد"
+          "en": "Mail server",
+          "ar": "Mail server"
         }
       },
       {
         "id": "d",
         "text": {
-          "en": "Fall back to unprotected application traffic",
-          "ar": "ارجع لبيانات تطبيق بدون حماية"
+          "en": "Router",
+          "ar": "Router"
         }
       }
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Change Cipher Spec tells the other side to start using the agreed cipher settings.",
-      "ar": "رسالة Change Cipher Spec بتخبر الطرف الثاني إنه يبدأ يستخدم إعدادات التشفير اللي اتفقوا عليها."
+      "en": "The diagram links the LDAP entry check to the Directory Server.",
+      "ar": "الرسم بربط فحص سجل LDAP بخادم الدليل."
     },
     "sourceReferences": [
       {
         "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
+        "chapterName": "Ch 3 – SSL",
         "slideNumbers": [
-          21,
+          36
+        ]
+      }
+    ],
+    "image": "assets/ch3-s36-22.png",
+    "imageAlt": {
+      "en": "Client certificate checks",
+      "ar": "فحوصات شهادة العميل"
+    }
+  },
+  {
+    "id": "exam-3-23",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "How many bytes are in the pre-master secret in this SSL example?",
+      "ar": "بمثال SSL، كم بايت حجم الـ Pre-Master Secret؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "48 bytes",
+          "ar": "48 بايت"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "32 bytes",
+          "ar": "32 بايت"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "16 bytes",
+          "ar": "16 بايت"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "20 bytes",
+          "ar": "20 بايت"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The client encrypts a 48-byte pre-master with the server’s public key in this flow.",
+      "ar": "بهذا التسلسل العميل بشفّر 48 بايت بالمفتاح العام للسيرفر."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-24",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "Only the server calculates the master secret from the pre-master secret.",
+      "ar": "بس السيرفر بحسب الـ Master Secret من الـ Pre-Master Secret."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Both client and server derive the master secret.",
+      "ar": "العميل والسيرفر بشتقوا السر الرئيسي."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          37
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-25",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Which message comes just before Finished?",
+      "ar": "شو الرسالة اللي بتيجي قبل Finished مباشرة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Change Cipher Spec",
+          "ar": "Change Cipher Spec"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Client Hello",
+          "ar": "Client Hello"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Server Hello",
+          "ar": "Server Hello"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hello Request",
+          "ar": "Hello Request"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Change Cipher Spec signals the switch to the negotiated cipher suite.",
+      "ar": "هاي الرسالة بتعلن الانتقال لمجموعة التشفير المتفق عليها."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
           38,
           44
         ]
@@ -1285,279 +1311,83 @@
     ]
   },
   {
-    "id": "tls-legacy-data-timing",
+    "id": "exam-3-26",
     "subjectId": "secure-protocols",
     "chapterId": "tls-ssl",
-    "category": "theory",
+    "category": "tf",
     "difficulty": "medium",
     "text": {
-      "en": "In the full legacy SSL Handshake diagram, when do the sides send encrypted application data?",
-      "ar": "برسم الـ Handshake الكامل تبع SSL القديم، إمتى الطرفين ببعثوا بيانات التطبيق المشفّرة؟"
+      "en": "In this SSL example, the Record layer adds a MAC to every record.",
+      "ar": "طبقة Record بتضيف MAC لكل سجل في مثال SSL."
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "Before Client Key Exchange",
-          "ar": "قبل Client Key Exchange"
+          "en": "True",
+          "ar": "صح"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "After both Finished messages",
-          "ar": "بعد رسالتي Finished من الطرفين"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Between Client Hello and Server Hello",
-          "ar": "بين Client Hello وServer Hello"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "Immediately after the server certificate",
-          "ar": "مباشرة بعد شهادة الـ Server"
-        }
-      }
-    ],
-    "correctOptionId": "b",
-    "explanation": {
-      "en": "In the diagram, application data starts after both sides send Finished.",
-      "ar": "بالرسم، إرسال بيانات التطبيق ببدأ بعد ما الطرفين يبعثوا رسالة Finished."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          11,
-          21
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-alert-fields",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "easy",
-    "text": {
-      "en": "What information does an Alert carry in legacy SSL?",
-      "ar": "شو المعلومات اللي بيحملها تنبيه Alert في SSL القديم؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Source port and destination port",
-          "ar": "منفذ المصدر ومنفذ الوجهة"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "The offered and selected cipher lists",
-          "ar": "قوائم الـ Ciphers المعروضة والمختارة"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Severity and a description",
-          "ar": "درجة الخطورة ووصف التنبيه"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "The traffic key and certificate chain",
-          "ar": "مفتاح البيانات وسلسلة الشهادات"
-        }
-      }
-    ],
-    "correctOptionId": "c",
-    "explanation": {
-      "en": "An Alert gives its severity, such as Fatal, and describes what happened.",
-      "ar": "الـ Alert فيه درجة الخطورة، زي Fatal، ووصف للي صار."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          8,
-          42
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-fatal-scope",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "hard",
-    "text": {
-      "en": "In legacy SSL, what happens to the affected connection and its session ID after a Fatal Alert?",
-      "ar": "بـ SSL القديم، شو بصير بالاتصال اللي وصله Fatal Alert وبالـ Session ID تبعه؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "End all existing connections and invalidate the session ID.",
-          "ar": "ينهي كل الاتصالات القائمة ويلغي Session ID."
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "End the affected connection and allow new connections under the same session ID.",
-          "ar": "ينهي الاتصال المتأثر وبسمح باتصالات جديدة بنفس Session ID."
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Keep the affected connection open and invalidate the session ID.",
-          "ar": "بخلّي الاتصال المتأثر مفتوح وبيلغي Session ID."
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "Close that connection and invalidate the session ID. Other open connections in the session can continue.",
-          "ar": "بسكّر هالاتصال وبيلغي الـ Session ID. باقي اتصالات الجلسة المفتوحة ممكن تكمّل."
-        }
-      }
-    ],
-    "correctOptionId": "d",
-    "explanation": {
-      "en": "The affected connection closes right away. Its session ID can’t be used for new connections, but other connections already open in that session can continue.",
-      "ar": "الاتصال المتأثّر بسكّر فورًا. ما بتقدر تفتح اتصال جديد بنفس الـ Session ID، والاتصالات الثانية المفتوحة بنفس الجلسة ممكن تكمّل."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          42
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-certificate-trust",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
-    "text": {
-      "en": "The client can’t trace the server’s certificate chain back to a trusted CA. Which check fails?",
-      "ar": "الـ Client ما قدر يربط سلسلة شهادات السيرفر بجهة إصدار موثوقة. أي فحص بفشل؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Comparing the current date with certificate validity dates",
-          "ar": "مقارنة تاريخ اليوم مع تواريخ صلاحية الشهادة"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Checking whether the chain leads to an issuer the client trusts",
-          "ar": "فحص إذا سلسلة الشهادات بتوصّل لجهة إصدار موثوقة عند الـ Client"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Matching the requested hostname to the certificate identity",
-          "ar": "مطابقة اسم المضيف المطلوب مع هوية الشهادة"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "Checking the server’s proof of private-key possession",
-          "ar": "فحص إثبات إن المفتاح الخاص مع الـServer"
-        }
-      }
-    ],
-    "correctOptionId": "b",
-    "explanation": {
-      "en": "The client checks whether the certificate chain leads to a CA it trusts. Here it doesn’t.",
-      "ar": "الـ Client بفحص إذا سلسلة الشهادات بتوصّل لجهة إصدار بثق فيها. بهالحالة ما بتوصّل."
-    },
-    "sourceReferences": [
-      {
-        "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
-        "slideNumbers": [
-          14,
-          34
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-legacy-alert-layer",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "medium",
-    "text": {
-      "en": "In the legacy SSL diagram, which layer processes Alert messages as records?",
-      "ar": "برسم SSL القديم، أي طبقة بتعالج رسائل Alert على شكل Records؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "To the SSL Record layer",
-          "ar": "إلى طبقة SSL Record"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Directly to IP",
-          "ar": "مباشرة لطبقة IP"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "To the HTTP application",
-          "ar": "إلى تطبيق HTTP"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "To the certificate directory",
-          "ar": "إلى دليل الشهادات"
+          "en": "False",
+          "ar": "غلط"
         }
       }
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Alert messages go to the SSL Record layer. If the sides agreed to compression, Record compresses alerts like other content.",
-      "ar": "رسائل Alert بتروح لطبقة SSL Record. إذا الطرفين اتفقوا على الضغط، بتضغط التنبيهات زي باقي المحتوى."
+      "en": "The current cipher specification determines the MAC algorithm.",
+      "ar": "إعدادات التشفير الحالية بتحدد خوارزمية الـ MAC."
     },
     "sourceReferences": [
       {
         "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
+        "chapterName": "Ch 3 – SSL",
         "slideNumbers": [
-          7,
+          39,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-27",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "After a fatal alert, the same connection can still carry data.",
+      "ar": "بعد تنبيه Fatal، نفس الاتصال بقدر يكمّل نقل البيانات."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "A fatal alert terminates the affected connection immediately.",
+      "ar": "التنبيه القاتل بنهي الاتصال المتأثر فورًا."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
           41,
           42
         ]
@@ -1565,716 +1395,196 @@
     ]
   },
   {
-    "id": "tls-plain-family",
+    "id": "exam-3-28",
     "subjectId": "secure-protocols",
     "chapterId": "tls-ssl",
-    "category": "python",
+    "category": "tf",
     "difficulty": "medium",
     "text": {
-      "en": "In the plain TCP client, what kind of socket do AF_INET and SOCK_STREAM create?",
-      "ar": "بكود Plain TCP Client، شو نوع الـ Socket اللي بعملوه AF_INET وSOCK_STREAM؟"
+      "en": "The Change Cipher Spec message picks the cipher suite.",
+      "ar": "رسالة Change Cipher Spec هي اللي بتختار طريقة التشفير."
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "IPv6 stream socket",
-          "ar": "Socket من نوع Stream على IPv6"
+          "en": "True",
+          "ar": "صح"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "IPv6 datagram socket",
-          "ar": "Socket من نوع Datagram على IPv6"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "IPv4 stream socket",
-          "ar": "Socket من نوع Stream على IPv4"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "IPv4 datagram socket",
-          "ar": "Socket من نوع Datagram على IPv4"
-        }
-      }
-    ],
-    "correctOptionId": "c",
-    "explanation": {
-      "en": "AF_INET means IPv4, and SOCK_STREAM means a stream socket. The client uses it for TCP.",
-      "ar": "AF_INET معناها IPv4، وSOCK_STREAM معناها Socket من نوع Stream. الـ Client بستخدمها لاتصال TCP."
-    },
-    "sourceReferences": [
-      {
-        "kind": "code",
-        "filename": "plain_tcp/client.py",
-        "lineNumbers": [
-          6
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-plain-accept",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "python",
-    "difficulty": "medium",
-    "text": {
-      "en": "In the plain TCP server code, which object receives the message and sends the reply?",
-      "ar": "بكود Plain TCP Server، أي كائن بستقبل الرسالة وببعث الرد؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "HOST, the address string",
-          "ar": "HOST اللي فيه نص العنوان"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "conn returned by accept()",
-          "ar": "conn اللي رجع من accept()"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "server, the listening socket",
-          "ar": "server، الـ Socket اللي بسمع للاتصالات"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "addr returned by accept()",
-          "ar": "addr اللي رجع من accept()"
+          "en": "False",
+          "ar": "غلط"
         }
       }
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "The server socket listens for connections. The conn socket returned by accept() receives the message and sends the reply.",
-      "ar": "الـ Socket اللي اسمها server بتستنى الاتصالات. أما conn اللي بترجّعها accept() فهي اللي بتستقبل الرسالة وبتبعث الرد."
+      "en": "Selection happens in the handshake. This message activates the new settings.",
+      "ar": "الاختيار بصير بالمصافحة، وهاي الرسالة بتعلن استخدام الإعدادات الجديدة."
     },
     "sourceReferences": [
       {
-        "kind": "code",
-        "filename": "plain_tcp/server.py",
-        "lineNumbers": [
-          13,
-          17,
-          20
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          43,
+          44
         ]
       }
     ]
   },
   {
-    "id": "tls-plain-send",
+    "id": "exam-3-29",
     "subjectId": "secure-protocols",
     "chapterId": "tls-ssl",
-    "category": "python",
+    "category": "mcq",
     "difficulty": "easy",
     "text": {
-      "en": "In the plain TCP client, what turns the message text into bytes before sending it?",
-      "ar": "بكود Plain TCP Client، شو بحوّل نص الرسالة لبايتات قبل الإرسال؟"
+      "en": "How does SSL 3.0 detect changes to the Hello messages?",
+      "ar": "كيف بكشف SSL 3.0 إذا حدا عدّل رسائل Hello؟"
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "client.connect()",
-          "ar": "client.connect()"
+          "en": "A hash of handshake messages",
+          "ar": "بصمة لرسائل المصافحة"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "client.recv(1024)",
-          "ar": "client.recv(1024)"
+          "en": "Removing Finished",
+          "ar": "حذف Finished"
         }
       },
       {
         "id": "c",
         "text": {
-          "en": "message.encode()",
-          "ar": "message.encode()"
+          "en": "Shortening the key",
+          "ar": "تقصير المفتاح"
         }
       },
       {
         "id": "d",
         "text": {
-          "en": "message.decode()",
-          "ar": "message.decode()"
-        }
-      }
-    ],
-    "correctOptionId": "c",
-    "explanation": {
-      "en": "message.encode() returns the bytes. The client passes them to sendall().",
-      "ar": "الدالة message.encode() بترجّع البايتات، والـ Client بمرّرها لـ sendall()."
-    },
-    "sourceReferences": [
-      {
-        "kind": "code",
-        "filename": "plain_tcp/client.py",
-        "lineNumbers": [
-          10,
-          12
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-client-trust",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "python",
-    "difficulty": "medium",
-    "text": {
-      "en": "In the TLS client code, which argument tells the client which file to trust when checking the server certificate?",
-      "ar": "بكود TLS Client، أي وسيط بحدد الملف اللي بعتمد عليه الـ Client لما يفحص شهادة السيرفر؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "server_hostname=\"localhost\"",
-          "ar": "server_hostname=\"localhost\""
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "ssl.PROTOCOL_TLS_SERVER",
-          "ar": "ssl.PROTOCOL_TLS_SERVER"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "cafile=\"server.crt\"",
-          "ar": "cafile=\"server.crt\""
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "keyfile=\"server.key\"",
-          "ar": "keyfile=\"server.key\""
-        }
-      }
-    ],
-    "correctOptionId": "c",
-    "explanation": {
-      "en": "The client passes server.crt as cafile when it sets up the TLS context to verify the server.",
-      "ar": "الـ Client بمرّر server.crt بالوسيط cafile وهو بجهّز إعدادات TLS للتحقق من السيرفر."
-    },
-    "sourceReferences": [
-      {
-        "kind": "code",
-        "filename": "secure_tls/client.py",
-        "lineNumbers": [
-          8,
-          9,
-          10,
-          11
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-server-key-file",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "python",
-    "difficulty": "easy",
-    "text": {
-      "en": "Which files does the TLS server load for its certificate and private key, in that order?",
-      "ar": "أي ملف بتحميله TLS Server للشهادة، وأي ملف للمفتاح الخاص، بالترتيب؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "client.py and server.crt",
-          "ar": "client.py وserver.crt"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "server.py and server.key",
-          "ar": "server.py وserver.key"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "server.crt and server.key",
-          "ar": "server.crt وserver.key"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "server.key and server.crt",
-          "ar": "server.key وserver.crt"
-        }
-      }
-    ],
-    "correctOptionId": "c",
-    "explanation": {
-      "en": "In load_cert_chain(), certfile is server.crt and keyfile is server.key.",
-      "ar": "بدالة load_cert_chain()، ملف الشهادة certfile هو server.crt، وملف المفتاح الخاص keyfile هو server.key."
-    },
-    "sourceReferences": [
-      {
-        "kind": "code",
-        "filename": "secure_tls/server.py",
-        "lineNumbers": [
-          10,
-          11,
-          12,
-          13
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-connect-wrap",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "python",
-    "difficulty": "medium",
-    "text": {
-      "en": "After the TCP connection is set up, which step do both TLS scripts take?",
-      "ar": "بعد ما ينفتح اتصال TCP، شو الخطوة المشتركة بين كود TLS Client وكود TLS Server؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Load the server certificate and key after accepting TCP.",
-          "ar": "يحمّل شهادة ومفتاح الـServer بعد قبول اتصال TCP."
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Set the minimum TLS version after establishing TCP.",
-          "ar": "يضبط الحد الأدنى لإصدار TLS بعد إنشاء اتصال TCP."
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Send the encoded message on the original TCP socket.",
-          "ar": "يبعت الرسالة بعد تحويلها لبايتات على سوكِت TCP الأصلية."
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "Use the TLS context to wrap the connected socket.",
-          "ar": "يستخدم إعدادات TLS عشان يغلّف الـ Socket المتصلة."
-        }
-      }
-    ],
-    "correctOptionId": "d",
-    "explanation": {
-      "en": "Both sides use wrap_socket() on the connected socket. The client gets it from create_connection() and the server gets it from accept().",
-      "ar": "الطرفين بستخدموا wrap_socket() على الـ Socket المتصلة. عند الـ Client بترجع من create_connection()، وعند السيرفر بترجع من accept()."
-    },
-    "sourceReferences": [
-      {
-        "kind": "code",
-        "filename": "secure_tls/client.py",
-        "lineNumbers": [
-          13,
-          14,
-          15,
-          16,
-          17
-        ]
-      },
-      {
-        "kind": "code",
-        "filename": "secure_tls/server.py",
-        "lineNumbers": [
-          21,
-          23
-        ]
-      }
-    ]
-  },
-  {
-    "id": "tls-capture-transport",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "wireshark",
-    "difficulty": "easy",
-    "text": {
-      "en": "Why does the secure TLS capture include rows marked TCP?",
-      "ar": "ليش في صفوف مكتوب عليها TCP بلقطة اتصال TLS؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "TLS runs over TCP in this project.",
-          "ar": "TLS بشتغل فوق TCP بهالمشروع."
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "TLS replaces TCP as the transport protocol.",
-          "ar": "TLS بحل محل TCP كبروتوكول نقل."
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "The secure connection uses UDP for transport.",
-          "ar": "الاتصال الآمن بستخدم UDP للنقل."
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "TCP is the name of the TLS encryption algorithm.",
-          "ar": "TCP هو اسم خوارزمية التشفير بـ TLS."
+          "en": "Skipping authentication",
+          "ar": "تجاوز المصادقة"
         }
       }
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Frames 1–3 set up TCP. The TLS Client Hello appears in frame 4. In the server code, TLS uses the TCP socket returned by accept().",
-      "ar": "أول ثلاث فريمات بفتحوا اتصال TCP. رسالة TLS Client Hello بتظهر بالفريم الرابع. وبكود السيرفر، TLS بستخدم الـ Socket اللي بترجعها accept()."
-    },
-    "image": "assets/tls13-capture.png",
-    "imageAlt": {
-      "en": "Wireshark loopback trace filtered to TCP port 5443, showing TCP and TLS 1.3 rows and the selected first frame.",
-      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5443، بتعرض حزم TCP وTLS 1.3 والـ Frame الأول المحدد."
+      "en": "The final handshake message includes a hash of the exchange.",
+      "ar": "آخر رسالة بالمصافحة بتشمل بصمة للرسائل المتبادلة."
     },
     "sourceReferences": [
       {
-        "kind": "wireshark",
-        "screenshot": "image(7).png — frames 1–4"
-      },
-      {
         "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
+        "chapterName": "Ch 3 – SSL",
         "slideNumbers": [
-          6
-        ]
-      },
-      {
-        "kind": "code",
-        "filename": "secure_tls/server.py",
-        "lineNumbers": [
-          15,
-          21,
-          23
+          45
         ]
       }
     ]
   },
   {
-    "id": "tls-capture-observed-version",
+    "id": "exam-3-30",
     "subjectId": "secure-protocols",
     "chapterId": "tls-ssl",
-    "category": "wireshark",
+    "category": "tf",
     "difficulty": "easy",
     "text": {
-      "en": "What TLS version does the Protocol column show for the secure exchange?",
-      "ar": "أي إصدار TLS ظاهر بعمود Protocol للاتصال الآمن؟"
+      "en": "For export ciphers, SSL 2.0 and SSL 3.0 use the same MAC key length.",
+      "ar": "مع Export Ciphers، طول مفتاح MAC نفسه في SSL 2.0 وSSL 3.0."
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "TLS 1.0",
-          "ar": "TLS 1.0"
+          "en": "True",
+          "ar": "صح"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "TLS 1.3",
-          "ar": "TLS 1.3"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "SSL 3.0",
-          "ar": "SSL 3.0"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "TLS 1.2",
-          "ar": "TLS 1.2"
+          "en": "False",
+          "ar": "غلط"
         }
       }
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "The TLS rows show TLSv1.3 in the Protocol column.",
-      "ar": "صفوف TLS بعمود Protocol مكتوب عليها TLSv1.3."
-    },
-    "image": "assets/tls13-capture.png",
-    "imageAlt": {
-      "en": "Wireshark loopback trace filtered to TCP port 5443, showing TCP and TLS 1.3 rows and the selected first frame.",
-      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5443، بتعرض حزم TCP وTLS 1.3 والـ Frame الأول المحدد."
-    },
-    "sourceReferences": [
-      {
-        "kind": "wireshark",
-        "screenshot": "image(7).png"
-      }
-    ]
-  },
-  {
-    "id": "tls-tls-application-label",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "wireshark",
-    "difficulty": "easy",
-    "text": {
-      "en": "In this TLS capture, what does the Application Data label tell you about what you can read in the screenshot?",
-      "ar": "بلقطة TLS، لما تشوف Application Data، شو بتقدر تقرأ من الصورة؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "The row proves that a specific certificate was accepted",
-          "ar": "السطر بثبت إنه تم قبول شهادة محددة"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "The label identifies which application string is in the record",
-          "ar": "التصنيف بحدد أي نص تطبيق موجود بالـ Record"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "You can read the outer record label. The protected contents aren’t visible here.",
-          "ar": "بتقدر تقرأ التسمية الخارجية للـ Record. المحتوى المحمي مش ظاهر بالصورة."
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "The row visibly prints the Python client’s full message",
-          "ar": "السطر بعرض رسالة Python Client كاملة كنص واضح"
-        }
-      }
-    ],
-    "correctOptionId": "c",
-    "explanation": {
-      "en": "Frames 6 and 8 show the outer label Application Data. The screenshot doesn’t show the protected contents. The bytes pane shows the selected TCP SYN, frame 1.",
-      "ar": "بالفريم 6 والفريم 8 بتشوف التسمية الخارجية Application Data. المحتوى المحمي مش ظاهر بالصورة. لوحة البايتات بتعرض الفريم المحدد، وهو TCP SYN بالفريم الأول."
-    },
-    "image": "assets/tls13-capture.png",
-    "imageAlt": {
-      "en": "Wireshark loopback trace filtered to TCP port 5443, showing TCP and TLS 1.3 rows and the selected first frame.",
-      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5443، بتعرض حزم TCP وTLS 1.3 والـ Frame الأول المحدد."
-    },
-    "sourceReferences": [
-      {
-        "kind": "wireshark",
-        "screenshot": "image(7).png — frames 6 and 8, selected frame 1"
-      },
-      {
-        "kind": "chapter",
-        "chapterName": "RFC 9846, §§5.2–5.3"
-      }
-    ]
-  },
-  {
-    "id": "tls-certificate-vs-proof",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "hard",
-    "text": {
-      "en": "A peer copies the public certificate from the example but doesn’t have the matching private key. Which part of the exchange can it still do?",
-      "ar": "طرف نسخ الشهادة العامة بالمثال وما معه المفتاح الخاص المقابل. شو الجزء اللي لسه بقدر يعمله من التبادل؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "Show the certificate only.",
-          "ar": "يعرض الشهادة بس."
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "Produce the matching proof only.",
-          "ar": "يولّد الإثبات المطابق بس."
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "Show the certificate and produce the matching proof.",
-          "ar": "يعرض الشهادة ويولّد الإثبات المطابق."
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "It can do neither part.",
-          "ar": "ما بقدر يعمل أي خطوة من الثنتين."
-        }
-      }
-    ],
-    "correctOptionId": "a",
-    "explanation": {
-      "en": "The peer can show the certificate it copied. It needs the matching private key to produce the proof described in the example.",
-      "ar": "الطرف بقدر يعرض الشهادة اللي نسخها. عشان يولّد الإثبات اللي بالمثال، لازم يكون معه المفتاح الخاص المقابل."
+      "en": "The slide compares 40 bits in SSL 2.0 with 128 bits in SSL 3.0.",
+      "ar": "السلايد بقارن 40 بت بالإصدار الثاني مع 128 بت بالثالث."
     },
     "sourceReferences": [
       {
         "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
+        "chapterName": "Ch 3 – SSL",
         "slideNumbers": [
-          13,
-          15,
-          17
+          46
         ]
       }
     ]
   },
   {
-    "id": "tls-shared-cipher",
+    "id": "exam-3-31",
     "subjectId": "secure-protocols",
     "chapterId": "tls-ssl",
-    "category": "theory",
-    "difficulty": "hard",
+    "category": "mcq",
+    "difficulty": "easy",
     "text": {
-      "en": "In legacy SSL, the client offers cipher suites X and Y. The server supports Y and Z. Which choice can the server send back if it accepts?",
-      "ar": "بـ SSL القديم، الـ Client بعرض Cipher Suites اسمهم X وY. السيرفر بدعم Y وZ. إذا السيرفر قبل العرض، شو بقدر يختار؟"
+      "en": "What can a client do in SSL 3.0 that it could not do in SSL 2.0?",
+      "ar": "شو بقدر العميل يعمل في SSL 3.0 وما كان يقدر يعمله في SSL 2.0؟"
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "Y only",
-          "ar": "Y بس"
+          "en": "Client can initiate another handshake",
+          "ar": "يبدأ مصافحة ثانية"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "X only",
-          "ar": "X بس"
+          "en": "Handshake only at connection start",
+          "ar": "يتصل بمصافحة أولية فقط"
         }
       },
       {
         "id": "c",
         "text": {
-          "en": "Z only",
-          "ar": "Z بس"
+          "en": "No certificate chains",
+          "ar": "يمنع سلاسل الشهادات"
         }
       },
       {
         "id": "d",
         "text": {
-          "en": "X and Z together",
-          "ar": "X وZ مع بعض"
+          "en": "No handshake messages",
+          "ar": "يلغي المصافحة"
         }
       }
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Server Hello names one cipher suite that both sides support. Here the only shared suite is Y.",
-      "ar": "رسالة Server Hello بتحدد Cipher Suite واحدة بدعمها الطرفين. هون الخيار المشترك الوحيد هو Y."
+      "en": "SSL 3.0 allows the client to initiate a handshake during the connection.",
+      "ar": "الإصدار الثالث بسمح للعميل يبدأ مصافحة خلال الاتصال."
     },
     "sourceReferences": [
       {
         "kind": "chapter",
-        "chapterName": "CH 3 - SSL.pdf",
+        "chapterName": "Ch 3 – SSL",
         "slideNumbers": [
-          5,
-          31,
-          32
+          47
         ]
       }
     ]
-  },
-  {
-    "id": "tls-capture-plain-handshake",
-    "subjectId": "secure-protocols",
-    "chapterId": "tls-ssl",
-    "category": "wireshark",
-    "difficulty": "easy",
-    "text": {
-      "en": "Which TCP flags appear in the first three rows of the plain capture, in order?",
-      "ar": "شو ترتيب الـ TCP Flags بأول ثلاث صفوف بلقطة Plain TCP؟"
-    },
-    "options": [
-      {
-        "id": "a",
-        "text": {
-          "en": "SYN → SYN, ACK → ACK",
-          "ar": "SYN → SYN, ACK → ACK"
-        }
-      },
-      {
-        "id": "b",
-        "text": {
-          "en": "ACK → SYN → SYN, ACK",
-          "ar": "ACK → SYN → SYN, ACK"
-        }
-      },
-      {
-        "id": "c",
-        "text": {
-          "en": "SYN → ACK → FIN, ACK",
-          "ar": "SYN → ACK → FIN, ACK"
-        }
-      },
-      {
-        "id": "d",
-        "text": {
-          "en": "PSH, ACK → SYN → ACK",
-          "ar": "PSH, ACK → SYN → ACK"
-        }
-      }
-    ],
-    "correctOptionId": "a",
-    "explanation": {
-      "en": "Look at the Info column. The first frame has SYN, the second has SYN and ACK, and the third has ACK.",
-      "ar": "شوف عمود Info. الفريم الأول فيه SYN، والثاني فيه SYN وACK، والثالث فيه ACK."
-    },
-    "sourceReferences": [
-      {
-        "kind": "wireshark",
-        "screenshot": "image(8).png — frames 1–3"
-      }
-    ],
-    "image": "assets/plain-tcp-capture.png",
-    "imageAlt": {
-      "en": "Wireshark loopback trace filtered to TCP port 5000, showing packet rows and the selected first frame.",
-      "ar": "لقطة Wireshark لواجهة Loopback مفلترة على منفذ TCP 5000، بتعرض قائمة الحزم والـ Frame الأول المحدد."
-    }
   }
 ]

@@ -1,0 +1,689 @@
+[
+  {
+    "id": "exam-1-1",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "Security matters from the start of network design.",
+      "ar": "لازم نهتم بأمن الشبكة من بداية تصميمها."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The network and its applications both need protection.",
+      "ar": "الشبكة والتطبيقات اللي بتشتغل عليها بحاجة للحماية."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-2",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which term means an authorized user can connect to the network?",
+      "ar": "شو بنسمّي قدرة المستخدم المصرّح له على الدخول للشبكة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Access",
+          "ar": "Access"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Privacy",
+          "ar": "Privacy"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Integrity",
+          "ar": "Integrity"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Non-Repudiation",
+          "ar": "Non-Repudiation"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Access gives authorized users a way to communicate with the network.",
+      "ar": "الـ Access بوفّر للمستخدم المصرّح له وسيلة يتواصل مع الشبكة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-3",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Someone intercepted a message but could not read it. What did encryption protect?",
+      "ar": "شخص اعترض رسالة مشفّرة وما قدر يفهمها. شو حمى التشفير هون؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Privacy",
+          "ar": "Privacy"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Authentication",
+          "ar": "Authentication"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Access",
+          "ar": "Access"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Non-Repudiation",
+          "ar": "Non-Repudiation"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Confidentiality limits who can understand the message.",
+      "ar": "السرّية بتحصر فهم الرسالة بالمرسل والمستلم المقصود."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-4",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "Privacy lets everyone on the network read your message.",
+      "ar": "الخصوصية بتسمح لكل مستخدمي الشبكة يقرؤوا رسالتك."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Only the sender and intended receiver should understand it.",
+      "ar": "المفروض يفهمها المرسل والمستلم المقصود بس."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-5",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "A customer denies requesting a transfer. Which property helps the bank prove the request?",
+      "ar": "عميل أنكر إنه طلب حوالة. أي خاصية بتساعد البنك يثبت إنه طلبها؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Non-Repudiation",
+          "ar": "Non-Repudiation"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Privacy",
+          "ar": "Privacy"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Access",
+          "ar": "Access"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Integrity",
+          "ar": "Integrity"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Non-repudiation lets the receiver prove who sent the request.",
+      "ar": "عدم الإنكار بخلي المستلم يقدر يثبت مين أرسل الطلب."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-6",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "The transfer amount changed in transit. Which property was lost?",
+      "ar": "مبلغ الحوالة تغيّر بالطريق. أي خاصية فقدناها؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Integrity",
+          "ar": "Integrity"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Privacy",
+          "ar": "Privacy"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Access",
+          "ar": "Access"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Authentication",
+          "ar": "Authentication"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Integrity requires the received content to match the original.",
+      "ar": "سلامة البيانات بتعني يوصل المحتوى زي ما انبعت بالضبط."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-7",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "What is the process of checking the sender’s identity called?",
+      "ar": "شو بنسمّي التحقق من هوية المرسل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Authentication",
+          "ar": "Authentication"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Integrity",
+          "ar": "Integrity"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Access",
+          "ar": "Access"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Privacy",
+          "ar": "Privacy"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Authentication verifies the sender’s identity.",
+      "ar": "المصادقة بتتحقق من هوية المرسل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-8",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "Someone can fake the sender’s identity without changing the message.",
+      "ar": "ممكن شخص ينتحل هوية المرسل وتوصل الرسالة بدون أي تغيير."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Unchanged content concerns integrity. Sender identity is a separate authentication question.",
+      "ar": "ثبات المحتوى بتعلّق بالـ Integrity، أما هوية المرسل فبتحتاج Authentication."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-9",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Whose crimes drew attention to network security in this chapter?",
+      "ar": "جرائم مين زادت الاهتمام بأمن الشبكات حسب الشابتر؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Kevin Mitnick",
+          "ar": "Kevin Mitnick"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "David L. Mills",
+          "ar": "David L. Mills"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Netscape",
+          "ar": "Netscape"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "DoD",
+          "ar": "DoD"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The example links Mitnick’s crimes to losses including intellectual property.",
+      "ar": "المثال بحكي عن جرائم ميتنيك وخسائر شملت الملكية الفكرية."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-10",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "With encryption, a security plan can ignore potential attackers.",
+      "ar": "إذا شفّرنا البيانات، بنقدر نتجاهل المهاجمين المحتملين بخطة الحماية."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Planning also considers attackers, weaknesses and the security level required.",
+      "ar": "الخطة بتراعي المهاجمين ونقاط الضعف ومستوى الحماية المطلوب."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-11",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which of these is a type of malware?",
+      "ar": "أي خيار من هدول نوع من الـ Malware؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ransomware",
+          "ar": "Ransomware"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Intrusion detection",
+          "ar": "كشف التسلل"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "User authentication",
+          "ar": "مصادقة المستخدم"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encryption",
+          "ar": "التشفير"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Ransomware is listed with viruses, worms and Trojans.",
+      "ar": "الـ Ransomware مذكورة مع الفيروسات والديدان وأحصنة طروادة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-12",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "People began protecting data when they realized its value.",
+      "ar": "الناس بلّشوا يهتموا بحماية البيانات لما أدركوا قيمتها."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The historical account starts around 1950 with recognition of data’s value.",
+      "ar": "السرد التاريخي ببدأ تقريبًا سنة 1950 مع إدراك أهمية البيانات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-13",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "In early storage systems, what did you need to access company data?",
+      "ar": "زمان، شو كان لازم تعمل عشان توصل لبيانات الشركة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Be inside the building",
+          "ar": "تكون داخل المبنى"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Online access",
+          "ar": "الوصول عبر الإنترنت"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Remote login",
+          "ar": "الدخول عن بُعد"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Digital certificates",
+          "ar": "الشهادات الرقمية"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Someone had to enter the building to reach the stored information.",
+      "ar": "كان لازم الشخص يكون جوّا المبنى عشان يوصل للمعلومات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-14",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "Putting data online reduced the risk of leaks.",
+      "ar": "لما صارت البيانات متاحة عبر الإنترنت، قلّ خطر تسرّبها."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Online access increased exposure as digital data grew.",
+      "ar": "مع زيادة البيانات الرقمية، الوصول عبر الإنترنت زاد خطر انكشافها."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          13,
+          14
+        ]
+      }
+    ]
+  }
+]

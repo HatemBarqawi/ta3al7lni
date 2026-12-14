@@ -1,14 +1,16 @@
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { runInNewContext } from 'node:vm';
 import { validQuestion } from '../js/bank.mjs';
 import { breakdown, combinedScope, createSession, pool, score, updateMistakes, validSession } from '../js/engine.mjs';
 import { defaults, load, practiceNotice, save } from '../js/storage.mjs';
 import { practiceEncouragement, translator } from '../js/i18n.mjs';
 
 const read = async path => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
-const { subjects: [subject] } = await read('../data/catalog.json');
-const [chapter] = subject.chapters;
+const { subjects } = await read('../data/catalog.json');
+const [subject] = subjects;
+const chapter = subject.chapters.find(item => item.id === "tls-ssl");
 const questions = await read('../data/secure-protocols/tls-ssl.json');
 const osiQuestions = await read('../data/secure-protocols/osi-tcp-ip.json');
 const bank = new Map(questions.map(question => [question.id, question]));
@@ -29,67 +31,82 @@ test('practice feedback rotates through each localized set and stays stable for 
 });
 
 test('the course bank has valid bilingual questions, references, and resolvable images', async () => {
-  assert.equal(questions.length, 40);
-  assert.equal(bank.size, questions.length);
-  for (const [category, count] of [['theory', 30], ['python', 6], ['wireshark', 4]]) {
-    assert.equal(questions.filter(question => question.category === category).length, count);
+  const all = [];
+  for (const [i, item] of subject.chapters.entries()) {
+    const rows = await read('../data/' + subject.id + '/' + item.id + '.json');
+    assert.equal(rows.length, [14,34,31,31][i]);
+    for (const question of rows) {
+      assert.ok(validQuestion(question, subject, item), question.id);
+      assert.ok(!question.code && !question.demo);
+      assert.ok(question.sourceReferences.length);
+      for (const ref of question.sourceReferences) {
+        assert.equal(ref.kind, 'chapter');
+        assert.ok(ref.slideNumbers.every(n => n <= [14,55,47,40][i]));
+      }
+      if (question.image) assert.ok((await readFile(new URL('../' + question.image, import.meta.url))).length);
+      for (const lang of ['ar','en']) {
+        assert.equal(new Set(question.options.map(o => o.text[lang])).size, question.options.length);
+      }
+    }
+    all.push(...rows);
   }
-  for (const question of questions) {
-    assert.ok(!question.demo && validQuestion(question, subject, chapter), question.id);
-    assert.ok(question.sourceReferences?.length, question.id);
-    if (question.image) assert.ok((await readFile(new URL('../' + question.image, import.meta.url))).length);
+  const combined = { ...config, chapter: combinedScope };
+  const fullBank = new Map(all.map(q => [q.id, q]));
+  assert.equal(fullBank.size,110);
+  for (const [category,count] of [['mcq',63],['tf',47],['diagram',30],['',110]]) {
+    const selection = pool(all, { ...combined, category });
+    assert.equal(selection.length,count);
+    const session = createSession(selection,count);
+    for (const entry of session.entries) {
+      const q = fullBank.get(entry.id);
+      if (q.category === 'tf') assert.deepEqual(entry.order,['a','b']);
+      entry.selected = q.correctOptionId;
+      entry.checked = true;
+    }
+    assert.ok(validSession(session,fullBank));
+    assert.equal(score(session,fullBank).percent,100);
   }
   assert.equal(validQuestion({ ...questions[0], correctOptionId: 'missing' }, subject, chapter), false);
   assert.equal(validQuestion({ ...questions[0], image: '../unsafe.png', imageAlt: questions[0].text }, subject, chapter), false);
 });
 
+test('offline setup precaches every chapter and question image under the site path', async () => {
+  const scope = 'https://example.test/ta3al7lni/';
+  const listeners = new Map();
+  const cached = new Set();
+  runInNewContext(await readFile(new URL('../sw.js', import.meta.url), 'utf8'), {
+    URL,
+    Request,
+    self: {
+      registration: { scope },
+      addEventListener: (event, listener) => listeners.set(event, listener)
+    },
+    caches: { open: async () => ({ addAll: requests => requests.forEach(request => cached.add(request.url)) }) }
+  });
+
+  await new Promise(resolve => listeners.get('install')({ waitUntil: resolve }));
+  assert.ok(cached.has(scope + 'data/catalog.json'));
+  for (const { id, chapters } of subjects) {
+    for (const chapter of chapters) {
+      const path = `data/${id}/${chapter.id}.json`;
+      assert.ok(cached.has(scope + path), path);
+      for (const { image } of await read('../' + path)) {
+        if (image) assert.ok(cached.has(scope + image), image);
+      }
+    }
+  }
+});
+
 test('practice can filter questions by category', () => {
   assert.deepEqual(pool(questions, config), questions);
-  assert.deepEqual(pool(questions, { ...config, category: 'python' }),
-    questions.filter(question => question.category === 'python'));
+  assert.deepEqual(pool(questions, { ...config, category: 'tf' }),
+    questions.filter(question => question.category === 'tf'));
   assert.deepEqual(pool(questions, { ...config, category: 'unknown' }), []);
 });
 
-test('each chapter has valid questions and combined practice contains exactly 60', async () => {
-  const osiChapter = subject.chapters.find(item => item.id === 'osi-tcp-ip');
-  const all = [...questions, ...osiQuestions];
-  const combinedBank = new Map(all.map(question => [question.id, question]));
-  assert.equal(combinedBank.size, all.length);
-  assert.equal(osiQuestions.length, 20);
-  for (const language of ['en', 'ar']) {
-    const normalize = value => value.normalize('NFC').trim().replace(/\s+/g, ' ').toLowerCase();
-    assert.equal(new Set(all.map(question => normalize(question.text[language]))).size, all.length);
-    for (const question of all) {
-      assert.equal(new Set(question.options.map(option => normalize(option.text[language]))).size, 4, question.id);
-    }
-  }
-  for (const question of osiQuestions) {
-    assert.ok(validQuestion(question, subject, osiChapter), question.id);
-    assert.ok(question.sourceReferences?.every(reference => reference.kind === 'chapter'
-      && reference.chapterName === 'OSI Model and TCP/IP Model'
-      && reference.slideNumbers?.length && reference.slideNumbers.every(slide => slide <= 55)), question.id);
-    assert.ok(question.sourceReferences?.length, question.id);
-    assert.ok(!question.code && !question.image, question.id);
-  }
-  assert.deepEqual(pool(all, config), questions);
-  assert.deepEqual(pool(all, { ...config, chapter: osiChapter.id }), osiQuestions);
-  const combined = pool([...all, { ...questions[0], subjectId: 'other' }],
-    { ...config, chapter: combinedScope });
-  assert.deepEqual(combined, all);
-  const auditedKeys = await read('./fixtures/legacy-answer-keys.json');
-  assert.equal(auditedKeys.length, 97);
-  for (const [id, key] of auditedKeys) {
-    if (combinedBank.has(id)) assert.equal(combinedBank.get(id).correctOptionId, key, id);
-  }
-  const practice = createSession(combined, 60);
-  assert.ok(validSession(practice, combinedBank));
-  assert.equal(practice.entries.length, 60);
-
-});
-
-test('the OSI revision keeps compatible saved answers and rejects sessions with retired questions', () => {
+test('current answers resume while retired questions expire', () => {
   const revisedBank = new Map([...questions, ...osiQuestions].map(question => [question.id, question]));
-  const retainedId = 'osi-tcp-ip-encapsulation';
+  const retainedId = questions[0].id;
   const retiredId = 'osi-tcp-ip-data-direction';
   const saved = JSON.parse(JSON.stringify({
     mode: 'practice', started: 1000, deadline: null, index: 0,
@@ -146,7 +163,7 @@ test('practice scores checked answers and treats unchecked choices as unanswered
   third.selected = bank.get(third.id).correctOptionId;
   const result = score(session, bank, 70000);
   assert.deepEqual([result.correct, result.incorrect, result.unanswered, result.percent], [1, 1, 1, 33]);
-  assert.deepEqual(breakdown(result, bank, 'category').get('theory'), { total: 3, correct: 1 });
+  assert.deepEqual(breakdown(result, bank, 'category').get('mcq'), { total: 3, correct: 1 });
 });
 
 test('storage restores a quiz unchanged across preference updates and rejects stale questions', () => {

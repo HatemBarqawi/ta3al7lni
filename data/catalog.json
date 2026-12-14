@@ -8,43 +8,95 @@
       },
       "chapters": [
         {
-          "id": "tls-ssl",
+          "id": "introduction",
           "name": {
-            "en": "TLS / SSL",
-            "ar": "TLS / SSL"
+            "en": "1 · Introduction",
+            "ar": "1 · مقدمة"
           },
           "categories": [
             {
-              "id": "theory",
-              "shortName": { "en": "Chapter", "ar": "الشابتر" },
+              "id": "mcq",
               "name": {
-                "en": "Chapter Questions",
-                "ar": "أسئلة الشابتر"
+                "en": "Multiple choice",
+                "ar": "اختيار من متعدد"
               }
             },
             {
-              "id": "python",
+              "id": "tf",
               "name": {
-                "en": "Python Code",
-                "ar": "كود Python"
-              }
-            },
-            {
-              "id": "wireshark",
-              "shortName": { "en": "Wireshark", "ar": "Wireshark" },
-              "name": {
-                "en": "Wireshark Analysis",
-                "ar": "تحليل Wireshark"
+                "en": "True or false",
+                "ar": "صح أو غلط"
               }
             }
           ]
         },
         {
           "id": "osi-tcp-ip",
-          "name": { "en": "OSI and TCP/IP", "ar": "OSI وTCP/IP" },
+          "name": {
+            "en": "2 · OSI and TCP/IP",
+            "ar": "2 · OSI وTCP/IP"
+          },
           "categories": [
-            { "id": "osi", "name": { "en": "OSI Model", "ar": "نموذج OSI" } },
-            { "id": "tcp-ip", "name": { "en": "TCP/IP Model and Protocols", "ar": "نموذج وبروتوكولات TCP/IP" } }
+            {
+              "id": "mcq",
+              "name": {
+                "en": "Multiple choice",
+                "ar": "اختيار من متعدد"
+              }
+            },
+            {
+              "id": "tf",
+              "name": {
+                "en": "True or false",
+                "ar": "صح أو غلط"
+              }
+            }
+          ]
+        },
+        {
+          "id": "tls-ssl",
+          "name": {
+            "en": "3 · SSL",
+            "ar": "3 · SSL"
+          },
+          "categories": [
+            {
+              "id": "mcq",
+              "name": {
+                "en": "Multiple choice",
+                "ar": "اختيار من متعدد"
+              }
+            },
+            {
+              "id": "tf",
+              "name": {
+                "en": "True or false",
+                "ar": "صح أو غلط"
+              }
+            }
+          ]
+        },
+        {
+          "id": "network-security",
+          "name": {
+            "en": "4 · Network Security Protocols",
+            "ar": "4 · بروتوكولات أمن الشبكات"
+          },
+          "categories": [
+            {
+              "id": "mcq",
+              "name": {
+                "en": "Multiple choice",
+                "ar": "اختيار من متعدد"
+              }
+            },
+            {
+              "id": "tf",
+              "name": {
+                "en": "True or false",
+                "ar": "صح أو غلط"
+              }
+            }
           ]
         }
       ]

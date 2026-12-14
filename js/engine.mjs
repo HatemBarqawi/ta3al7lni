@@ -13,14 +13,15 @@ export function shuffle(items, random = Math.random) {
 export function pool(questions, config) {
   return questions.filter(question => question.subjectId === config.subject
     && (config.chapter === combinedScope || question.chapterId === config.chapter)
-    && (!config.category || question.category === config.category));
+    && (!config.category || (config.category === 'diagram' ? Boolean(question.image) : question.category === config.category)));
 }
 
 export function createSession(questions, count, now = Date.now(), random = Math.random) {
   return {
     mode: 'practice', started: now, deadline: null,
     index: 0, entries: shuffle(questions, random).slice(0, count).map(question => ({
-      id: question.id, order: shuffle(question.options.map(option => option.id), random),
+      id: question.id, order: question.category === 'tf' ? question.options.map(option => option.id)
+        : shuffle(question.options.map(option => option.id), random),
       selected: null, checked: false
     }))
   };

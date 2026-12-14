@@ -6,9 +6,13 @@ import { defaults, load, practiceNotice, save } from './storage.mjs';
 const byId = id => document.getElementById(id);
 const main = byId('main');
 const dialog = byId('dialog');
+const offlineContent = byId('offline-content');
+const serviceWorker = offlineContent ? undefined : navigator.serviceWorker;
+const workerUrl = serviceWorker && new URL('../sw.js', import.meta.url);
 const local = () => window.localStorage;
 let { state, failed: storageFailed } = load(local);
 let bank;
+let bundled;
 let screen = 'loading';
 let modal;
 let sessionNotice;
@@ -19,6 +23,7 @@ const escape = text => String(text).replace(/[&<>"']/g, character => ({
 }[character]));
 const t = (key, values) => escape(translator(state.language)(key, values));
 const localized = value => escape(value[state.language]);
+const imageSource = path => escape(bundled?.images[path] ?? './' + path);
 // Keep calls, assignments, paths and consecutive English terms in the same LTR run.
 const englishRun = /([A-Za-z0-9_]+(?:[./:+-][A-Za-z0-9_]+)*(?:\([^()\p{Script=Arabic}]*\)|=(?:"[^"]*"|[A-Za-z0-9_.-]*))?(?: +[A-Za-z0-9_]+(?:[./:+-][A-Za-z0-9_]+)*(?:\([^()\p{Script=Arabic}]*\))?)*)/u;
 const ltr = value => '<bdi dir="ltr">' + escape(value) + '</bdi>';
@@ -68,6 +73,14 @@ function changeScreen(next) {
   (byId('screen-title') ?? main).focus();
 }
 
+function renderOfflineStatus() {
+  const key = bundled ? 'offlineFile'
+    : workerUrl && serviceWorker.controller?.scriptURL === workerUrl.href ? 'offlineReady' : '';
+  const message = key ? translator(state.language)(key) : '';
+  const status = byId('offline-status');
+  if (status.textContent !== message) status.textContent = message;
+}
+
 function render() {
   document.documentElement.lang = state.language === 'ar' ? 'ar-JO' : 'en';
   document.documentElement.dir = state.language === 'ar' ? 'rtl' : 'ltr';
@@ -83,6 +96,7 @@ function render() {
   byId('home').setAttribute('aria-label', translator(state.language)('home') + ' · ' + (state.language === 'ar' ? 'تعال حلني' : 'ta3al7lni.'));
   byId('skip').innerHTML = t('skip');
   byId('footer').innerHTML = t('footer');
+  renderOfflineStatus();
   byId('storage-warning').hidden = !storageFailed;
   byId('storage-warning').innerHTML = t('storage');
   const focused = main.contains(document.activeElement) ? document.activeElement.id : null;
@@ -111,7 +125,10 @@ function setup(subject) {
   const available = availableQuestions().length;
   const chapterOptions = subject.chapters.map(item => [item.id, localized(item.name)]);
   if (subject.chapters.length > 1) chapterOptions.unshift([combinedScope, t('bothChapters')]);
-  const categories = currentChapter()?.categories ?? [];
+  const categories = [...(currentChapter() ?? subject.chapters[0]).categories];
+  if (pool([...bank.questions.values()], { ...config, category: 'diagram' }).length) {
+    categories.push({ id: 'diagram', name: { en: 'Diagram questions', ar: 'أسئلة الرسمات' } });
+  }
   const counts = [['all', t('all', { count: available })],
     ...[10, 20, 30].filter(count => count < available).map(count => [String(count), count])];
   return '<section class="card"><h2>' + t('setup') + '</h2><form id="setup-form">'
@@ -152,7 +169,7 @@ function highlight(code) {
 function resources(question, id) {
   return (question.code ? '<pre tabindex="0" dir="ltr"><code>' + (question.language === 'python' ? highlight(question.code) : escape(question.code)) + '</code></pre>' : '')
     + (question.image ? '<button type="button" class="capture" id="image-' + id + '" data-image="' + question.id + '">'
-      + '<img src="./' + escape(question.image) + '" alt="' + localized(question.imageAlt) + '"><span>'
+      + '<img src="' + imageSource(question.image) + '" alt="' + localized(question.imageAlt) + '"><span>'
       + (question.demo ? t('capture') + ' · ' : '') + t('enlarge') + '</span></button>' : '');
 }
 
@@ -167,7 +184,7 @@ function quiz() {
     + button('exit-quiz', 'exitQuiz') + '</div>'
     + '<progress value="' + active.entries.filter(item => item.checked).length + '" max="' + total + '" aria-label="' + t('progress') + '"></progress>'
     + '<div class="row">' + (question.demo ? '<span class="badge">' + t('demo') + '</span>' : '') + '<span class="small">'
-    + text(categoryOf(question).name) + ' · ' + t(question.difficulty) + '</span></div>'
+    + text(currentSubject().chapters.find(item => item.id === question.chapterId).name) + ' · ' + text(categoryOf(question).name) + '</span></div>'
     + '<h1 id="screen-title" tabindex="-1">' + text(question.text) + '</h1>' + resources(question, 'quiz')
     + '<fieldset class="answers"><legend>' + t('answers') + '</legend>'
     + entry.order.map(id => '<label class="choice"><input type="radio" id="answer-' + id + '" name="answer" value="' + id + '"'
@@ -215,7 +232,7 @@ function results() {
   const category = new Map();
   for (const item of result.items) {
     const question = bank.questions.get(item.id);
-    const key = [question.subjectId, question.chapterId, question.category].join('/');
+    const key = question.category;
     const group = category.get(key) ?? { label: text(categoryOf(question).name), total: 0, correct: 0 };
     group.total++;
     group.correct += Number(item.outcome === 'correct');
@@ -245,7 +262,7 @@ function showModal({ image, key, values, actions = {}, description = [] }) {
   if (description.length) dialog.setAttribute('aria-describedby', 'dialog-description');
   else dialog.removeAttribute('aria-describedby');
   dialog.innerHTML = image
-    ? '<h2 id="dialog-title">' + t('enlarge') + '</h2><div class="image-scroll" tabindex="0"><img src="./' + escape(image.image)
+    ? '<h2 id="dialog-title">' + t('enlarge') + '</h2><div class="image-scroll" tabindex="0"><img src="' + imageSource(image.image)
       + '" alt="' + localized(image.imageAlt) + '"></div>' + button('dismiss', 'close')
     : '<h2 id="dialog-title">' + t(key, values) + '</h2>'
       + (description.length ? '<div id="dialog-description">' + description.map(item => '<p>' + t(item) + '</p>').join('') + '</div>' : '')
@@ -407,8 +424,14 @@ dialog.addEventListener('click', event => {
 });
 
 render();
+if (serviceWorker) {
+  serviceWorker.addEventListener('controllerchange', renderOfflineStatus);
+  // Offline setup is optional for online practice.
+  serviceWorker.register(workerUrl).catch(() => {});
+}
 try {
-  bank = await loadBank();
+  if (offlineContent) bundled = JSON.parse(offlineContent.textContent);
+  bank = await loadBank(bundled ? path => bundled.data[path] : undefined);
   if (!bank.subjects.length) throw new Error('No available questions');
   setSubject(bank.subjects[0].id);
   sessionNotice = practiceNotice(state.active, bank.questions, bank.warnings);
