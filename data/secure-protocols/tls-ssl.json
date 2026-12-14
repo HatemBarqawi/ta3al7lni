@@ -1064,8 +1064,8 @@
     "category": "tf",
     "difficulty": "easy",
     "text": {
-      "en": "The client must send its certificate even if the server never asks for it.",
-      "ar": "العميل لازم يبعث شهادته حتى لو السيرفر ما طلبها."
+      "en": "The client sends its certificate even when the server does not request it.",
+      "ar": "العميل ببعث شهادته حتى لو السيرفر ما طلبها."
     },
     "options": [
       {
@@ -1085,8 +1085,8 @@
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "The client certificate is optional and is sent in response to a request.",
-      "ar": "شهادة العميل اختيارية وبنبعتها استجابة لطلب السيرفر."
+      "en": "The client sends a certificate only when asked. If the server requires one and the client has no suitable certificate, the handshake fails.",
+      "ar": "العميل ببعث شهادته بس إذا السيرفر طلبها. إذا كانت إلزامية وما عنده شهادة مناسبة، بتفشل المصافحة."
     },
     "sourceReferences": [
       {
@@ -1644,35 +1644,35 @@
     ]
   },
   {
-    "id": "exam-3-33",
+    "id": "exam-3-33-v2",
     "subjectId": "secure-protocols",
     "chapterId": "tls-ssl",
     "category": "mcq",
     "difficulty": "medium",
     "text": {
-      "en": "Look at check 1. If the certificate expired yesterday, which check fails?",
-      "ar": "شوف الفحص رقم 1. إذا الشهادة انتهت مبارح، أي فحص رح يفشل؟"
+      "en": "The certificate is within date and the site name matches, but the issuer is missing from the trusted list. Which check fails first?",
+      "ar": "شهادة الموقع لسه سارية واسم الموقع صحيح، بس الجهة اللي أصدرتها مش بقائمة الثقة. أي فحص بالرسم رح يفشل أول؟"
     },
     "options": [
       {
         "id": "a",
+        "text": {
+          "en": "Issuer trust",
+          "ar": "الثقة بجهة الإصدار"
+        }
+      },
+      {
+        "id": "b",
         "text": {
           "en": "Validity period",
           "ar": "فترة الصلاحية"
         }
       },
       {
-        "id": "b",
-        "text": {
-          "en": "Domain name",
-          "ar": "اسم الموقع"
-        }
-      },
-      {
         "id": "c",
         "text": {
-          "en": "Issuer trust",
-          "ar": "الثقة بالجهة المصدرة"
+          "en": "Domain name match",
+          "ar": "تطابق اسم الموقع"
         }
       },
       {
@@ -1685,8 +1685,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The browser checks whether today falls within the certificate’s validity period.",
-      "ar": "المتصفح بقارن تاريخ اليوم بفترة صلاحية الشهادة."
+      "en": "The date passes check 1. Check 2 fails because the issuing CA is not on the trusted list.",
+      "ar": "الفحص الأول للتاريخ. بالفحص الثاني، المتصفح بتأكد إن جهة إصدار الشهادة موجودة بقائمة الجهات الموثوقة."
     },
     "sourceReferences": [
       {

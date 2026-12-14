@@ -357,14 +357,14 @@
     ]
   },
   {
-    "id": "exam-1-8",
+    "id": "exam-1-8-v2",
     "subjectId": "secure-protocols",
     "chapterId": "introduction",
     "category": "tf",
     "difficulty": "easy",
     "text": {
-      "en": "Someone can fake the sender’s identity without changing the message.",
-      "ar": "ممكن شخص ينتحل هوية المرسل وتوصل الرسالة بدون أي تغيير."
+      "en": "With non-repudiation, the receiver must be able to prove who sent the message.",
+      "ar": "في عدم الإنكار (Non-Repudiation)، المستلم هو اللي لازم يقدر يثبت مين بعث الرسالة."
     },
     "options": [
       {
@@ -384,8 +384,8 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "Unchanged content concerns integrity. Sender identity is a separate authentication question.",
-      "ar": "ثبات المحتوى بتعلّق بالـ Integrity، أما هوية المرسل فبتحتاج Authentication."
+      "en": "If the sender denies sending the message, the receiver needs evidence of its origin.",
+      "ar": "إذا المرسل أنكر الإرسال، المستلم لازم يكون عنده دليل يثبت مصدر الرسالة."
     },
     "sourceReferences": [
       {
@@ -693,8 +693,8 @@
     "category": "mcq",
     "difficulty": "medium",
     "text": {
-      "en": "A company stores its designs online. What kind of property must it protect from copying?",
-      "ar": "شركة بتحفظ تصاميمها على الشبكة. شو نوع الممتلكات اللي لازم تحميها من النسخ؟"
+      "en": "What did the Internet make easier to access, increasing the need for network security?",
+      "ar": "حسب الشابتر، شو اللي صار الوصول إله أسهل مع انتشار الإنترنت وخلّى أمن الشبكات مهم؟"
     },
     "options": [
       {
@@ -728,16 +728,15 @@
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "The design is intellectual property even if nobody takes the device.",
-      "ar": "التصميم نفسه ملكية فكرية، حتى لو ما حدا أخذ الجهاز اللي عليه."
+      "en": "Internet tools made intellectual property easier to access, increasing the need to protect it.",
+      "ar": "السلايد بذكر إن أدوات الإنترنت سهّلت الوصول للملكية الفكرية، فزادت الحاجة لحمايتها."
     },
     "sourceReferences": [
       {
         "kind": "chapter",
         "chapterName": "Ch 1 – Introduction",
         "slideNumbers": [
-          5,
-          9
+          5
         ]
       }
     ]

@@ -2254,8 +2254,8 @@
     "category": "tf",
     "difficulty": "easy",
     "text": {
-      "en": "The comparison table shows higher delay for UDP than TCP in live streaming.",
-      "ar": "حسب جدول المقارنة، تأخير UDP أعلى من TCP بالبث المباشر."
+      "en": "In the comparison table on slide 25, UDP has a higher delay than TCP.",
+      "ar": "حسب جدول TCP وUDP في سلايد 25، التأخير (Delay) في UDP أعلى من TCP."
     },
     "options": [
       {
@@ -2275,8 +2275,8 @@
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "The table lists lower delay for UDP and gives live streaming as an example.",
-      "ar": "الجدول ببيّن إن تأخير UDP أقل، وبذكر البث المباشر كمثال عليه."
+      "en": "The Delay row lists higher delay for TCP and lower delay for UDP.",
+      "ar": "بصف Delay، الجدول بحط التأخير الأعلى عند TCP والأقل عند UDP."
     },
     "sourceReferences": [
       {
@@ -2762,8 +2762,8 @@
     "category": "tf",
     "difficulty": "easy",
     "text": {
-      "en": "Telnet on TCP port 23 automatically encrypts the connection.",
-      "ar": "اتصال Telnet على TCP 23 بحمي البيانات بالتشفير تلقائيًا."
+      "en": "The chapter describes Telnet on TCP port 23 as a secure way to manage a remote device.",
+      "ar": "حسب الشابتر، Telnet على TCP 23 خيار آمن لإدارة جهاز عن بُعد."
     },
     "options": [
       {
@@ -2783,8 +2783,8 @@
     ],
     "correctOptionId": "b",
     "explanation": {
-      "en": "The slide identifies Telnet as an insecure remote access protocol.",
-      "ar": "السلايد بذكر إن Telnet غير آمن للاتصال عن بُعد."
+      "en": "Telnet allows remote configuration, but the slide identifies the connection as insecure.",
+      "ar": "الـ Telnet بسمحلك تعدّل إعدادات جهاز بعيد، بس السلايد بوضح إن الاتصال غير آمن."
     },
     "sourceReferences": [
       {

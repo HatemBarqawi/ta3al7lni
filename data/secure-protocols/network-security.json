@@ -1796,56 +1796,56 @@
     ]
   },
   {
-    "id": "exam-4-36",
+    "id": "exam-4-36-v2",
     "subjectId": "secure-protocols",
     "chapterId": "network-security",
     "category": "mcq",
     "difficulty": "easy",
     "text": {
-      "en": "How does an SNMP InformRequest differ from a Trap in delivery confirmation?",
-      "ar": "بـ SNMP، شو بميّز InformRequest عن Trap من ناحية تأكيد الاستلام؟"
+      "en": "Which SNMP version introduced GetBulkRequest according to the slide?",
+      "ar": "أي إصدار من SNMP أضاف طلب GetBulkRequest حسب السلايد؟"
     },
     "options": [
       {
         "id": "a",
         "text": {
-          "en": "It expects a response",
-          "ar": "بستنى تأكيد استلام"
+          "en": "SNMPv2c",
+          "ar": "SNMPv2c"
         }
       },
       {
         "id": "b",
         "text": {
-          "en": "It changes a variable",
-          "ar": "بعدّل قيمة متغيّر"
+          "en": "SNMPv1",
+          "ar": "SNMPv1"
         }
       },
       {
         "id": "c",
         "text": {
-          "en": "It reads the next value",
-          "ar": "بقرأ القيمة التالية"
+          "en": "SNMPv3",
+          "ar": "SNMPv3"
         }
       },
       {
         "id": "d",
         "text": {
-          "en": "It requests several values",
-          "ar": "بطلب عدة قيم"
+          "en": "All versions from the start",
+          "ar": "كل الإصدارات من البداية"
         }
       }
     ],
     "correctOptionId": "a",
     "explanation": {
-      "en": "An InformRequest asks for confirmation that the notification arrived. A Trap does not.",
-      "ar": "الـ InformRequest بطلب تأكيد إن الإشعار وصل، بينما الـ Trap ما بطلب تأكيد."
+      "en": "SNMPv2c introduced GetBulkRequest so the manager could retrieve many values at once.",
+      "ar": "ظهر GetBulkRequest مع SNMPv2c عشان المدير يقدر يطلب كمية كبيرة من البيانات دفعة وحدة."
     },
     "sourceReferences": [
       {
         "kind": "chapter",
         "chapterName": "Ch 4 – Network Security Protocols",
         "slideNumbers": [
-          36
+          35
         ]
       }
     ]
