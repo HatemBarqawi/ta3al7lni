@@ -2,14 +2,14 @@
 
 تعال حلني · دارس منيح؟ خلينا نشوف.
 
-Exam review for Communication Secure Protocols. The 110 bilingual questions include 63 multiple-choice and 47 true/false items. Thirty use one of 27 original figures. Slide numbers refer to the four PowerPoint files in filename order.
+Exam review for Communication Secure Protocols. The 160 bilingual questions include 96 multiple-choice and 64 true/false items. Thirty-five use one of 27 original figures. Slide numbers refer to the four PowerPoint files in filename order.
 
 | Chapter | Slides | Questions | With figures |
 | --- | ---: | ---: | ---: |
-| Introduction | 14 | 14 | 0 |
-| OSI and TCP/IP | 55 | 34 | 9 |
-| SSL | 47 | 31 | 9 |
-| Network Security Protocols | 40 | 31 | 12 |
+| Introduction | 14 | 20 | 0 |
+| OSI and TCP/IP | 55 | 55 | 9 |
+| SSL | 47 | 40 | 10 |
+| Network Security Protocols | 40 | 45 | 16 |
 
 ## Run locally
 
@@ -59,13 +59,13 @@ A saved practice session resumes with its original order, position and answers w
 node --test
 ```
 
-The automated suite covers the 110-question bank, references, filters, question and option IDs, grading, saved-session compatibility, and mistake tracking. In a browser, check practice feedback and references, save and resume, switch to Arabic, and open a slide diagram at a narrow viewport.
+The automated suite covers the 160-question bank, references, filters, question and option IDs, grading, saved-session compatibility, and mistake tracking. In a browser, check practice feedback and references, save and resume, switch to Arabic, and open a slide diagram at a narrow viewport.
 
 ## GitHub Pages
 
 The site is published from `main` at the repository root. If a file in the offline cache changes, bump the cache version in `sw.js` before deploying. Add new public modules, chapter files, and question images to the precache when introducing them. A downloaded update takes effect once all tabs running the previous version are closed.
 
-Run `node --test` before pushing. After deployment, verify that all four chapters offer 110 questions in total and that practice feedback works at the [live site](https://hatembarqawi.github.io/ta3al7lni/). Wait for the offline message, disconnect, and reopen the link in the same browser.
+Run `node --test` before pushing. After deployment, verify that all four chapters offer 160 questions in total and that practice feedback works at the [live site](https://hatembarqawi.github.io/ta3al7lni/). Wait for the offline message, disconnect, and reopen the link in the same browser.
 
 ## Limits
 

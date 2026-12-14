@@ -34,7 +34,7 @@ test('the course bank has valid bilingual questions, references, and resolvable 
   const all = [];
   for (const [i, item] of subject.chapters.entries()) {
     const rows = await read('../data/' + subject.id + '/' + item.id + '.json');
-    assert.equal(rows.length, [14,34,31,31][i]);
+    assert.equal(rows.length, [20,55,40,45][i]);
     for (const question of rows) {
       assert.ok(validQuestion(question, subject, item), question.id);
       assert.ok(!question.code && !question.demo);
@@ -51,9 +51,13 @@ test('the course bank has valid bilingual questions, references, and resolvable 
     all.push(...rows);
   }
   const combined = { ...config, chapter: combinedScope };
+  for (const language of ['ar', 'en']) {
+    const prompts = all.map(q => q.text[language].trim().toLowerCase());
+    assert.equal(new Set(prompts).size, all.length, 'Duplicate prompt in ' + language);
+  }
   const fullBank = new Map(all.map(q => [q.id, q]));
-  assert.equal(fullBank.size,110);
-  for (const [category,count] of [['mcq',63],['tf',47],['diagram',30],['',110]]) {
+  assert.equal(fullBank.size,160);
+  for (const [category,count] of [['mcq',96],['tf',64],['diagram',35],['',160]]) {
     const selection = pool(all, { ...combined, category });
     assert.equal(selection.length,count);
     const session = createSession(selection,count);

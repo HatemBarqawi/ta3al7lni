@@ -1586,5 +1586,467 @@
         ]
       }
     ]
+  },
+  {
+    "id": "exam-3-32",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Who signs the website certificate in the chapter’s example?",
+      "ar": "مين بوقّع شهادة الموقع عشان المتصفح يقدر يتحقق منها؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Certificate Authority",
+          "ar": "جهة التصديق"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Web browser",
+          "ar": "المتصفح"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Client application",
+          "ar": "تطبيق العميل"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "DNS server",
+          "ar": "خادم DNS"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The certificate authority signs the certificate. The browser checks whether it trusts that authority.",
+      "ar": "جهة التصديق CA بتوقّع الشهادة، والمتصفح بفحص إذا بثق فيها."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          13,
+          14
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-33",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Look at check 1. If the certificate expired yesterday, which check fails?",
+      "ar": "شوف الفحص رقم 1. إذا الشهادة انتهت مبارح، أي فحص رح يفشل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Validity period",
+          "ar": "فترة الصلاحية"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Domain name",
+          "ar": "اسم الموقع"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Issuer trust",
+          "ar": "الثقة بالجهة المصدرة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Signature verification",
+          "ar": "التحقق من التوقيع"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The browser checks whether today falls within the certificate’s validity period.",
+      "ar": "المتصفح بقارن تاريخ اليوم بفترة صلاحية الشهادة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          34
+        ]
+      }
+    ],
+    "image": "assets/ch3-s34-21.png",
+    "imageAlt": {
+      "en": "Server certificate checks",
+      "ar": "فحوصات شهادة السيرفر"
+    }
+  },
+  {
+    "id": "exam-3-34",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "The client lists compression methods in Client Hello. Which message carries the server’s choice?",
+      "ar": "العميل بقترح طرق الضغط في Client Hello. وين برجع اختيار السيرفر؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Server Hello",
+          "ar": "Server Hello"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Server Hello Done",
+          "ar": "Server Hello Done"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Certificate",
+          "ar": "Certificate"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Finished",
+          "ar": "Finished"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Server Hello includes the compression method selected from the client’s list.",
+      "ar": "رسالة Server Hello فيها طريقة الضغط اللي اختارها السيرفر من القائمة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-35",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "Only Client Hello contains a session ID. Server Hello does not.",
+      "ar": "الـ Session ID موجود في Client Hello بس، وما بظهر في Server Hello."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Both Hello messages include the session ID and protocol version.",
+      "ar": "الرسالتين فيهم Session ID ومعه إصدار البروتوكول."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-36",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "In the SSL example, when does the server send its certificate?",
+      "ar": "حسب مثال SSL، متى السيرفر ببعث شهادته؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Right after Server Hello",
+          "ar": "بعد Server Hello مباشرة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Before Client Hello",
+          "ar": "قبل Client Hello"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "After Finished",
+          "ar": "بعد Finished"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "After application data",
+          "ar": "بعد بيانات التطبيق"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The server sends its certificate, usually X.509 v3, right after Server Hello.",
+      "ar": "السيرفر ببعث Server Hello وبعدين شهادته، وعادةً بتكون X.509 v3."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-37",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "The server requires a client certificate, but the client has no suitable one. What happens?",
+      "ar": "السيرفر بطلب شهادة عميل إلزامية والعميل ما عنده شهادة مناسبة. شو بصير؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Handshake fails",
+          "ar": "بتفشل المصافحة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Data transfer starts",
+          "ar": "ببدأ نقل البيانات"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Server skips authentication",
+          "ar": "السيرفر بتجاوز المصادقة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Client uses the server certificate",
+          "ar": "العميل بستخدم شهادة السيرفر"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "If the certificate is required, the server sends a fatal handshake failure alert.",
+      "ar": "إذا الشهادة إلزامية، السيرفر بنهي المصافحة بتنبيه فشل من نوع Fatal."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-38",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "Every SSL alert is fatal.",
+      "ar": "كل رسائل SSL Alert من نوع Fatal."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "An alert can be a warning or a fatal error. It includes the severity and a description.",
+      "ar": "في تنبيهات Warning وتنبيهات Fatal. الرسالة بتحدد درجة الخطورة وبتوصف المشكلة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          8,
+          42
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-39",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "After a fatal error on one connection, other connections in the same SSL session may continue.",
+      "ar": "إذا صار خطأ Fatal باتصال واحد، ممكن تضل اتصالات ثانية بنفس جلسة SSL شغّالة."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The affected connection ends immediately. Other existing connections may continue.",
+      "ar": "الاتصال المتأثر بنتهي فورًا، بس باقي الاتصالات الموجودة ممكن تستمر."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          42
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3-40",
+    "subjectId": "secure-protocols",
+    "chapterId": "tls-ssl",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which key exchange method does the chapter list for SSL 3.0?",
+      "ar": "أي خيار بذكره الشابتر كطريقة لتبادل المفاتيح في SSL 3.0؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Diffie-Hellman",
+          "ar": "Diffie-Hellman"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "MAC",
+          "ar": "MAC"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Compression",
+          "ar": "الضغط"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fragmentation",
+          "ar": "التجزئة"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "SSL 3.0 supports key exchange methods including Diffie-Hellman and Fortezza.",
+      "ar": "الإصدار الثالث بدعم طرق لتبادل المفاتيح منها Diffie-Hellman وFortezza."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 3 – SSL",
+        "slideNumbers": [
+          47
+        ]
+      }
+    ]
   }
 ]

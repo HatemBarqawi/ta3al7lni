@@ -1,7 +1,7 @@
 const scope = new URL(self.registration.scope);
 const cachePrefix = `ta3al7lni:${scope.href}:`;
 // Bump the version whenever a deployed file in the precache changes.
-const cacheName = `${cachePrefix}v4`;
+const cacheName = `${cachePrefix}v5`;
 const home = new URL('index.html', scope);
 const assets = new Set([
   'index.html',

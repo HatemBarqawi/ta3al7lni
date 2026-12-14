@@ -1581,5 +1581,746 @@
         ]
       }
     ]
+  },
+  {
+    "id": "exam-4-32",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "If the recipient’s computer is off, how can it get the email later?",
+      "ar": "إذا جهاز المستلم مطفّى، كيف بقدر يستلم الإيميل لما يرجع يتصل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The mail server stores it",
+          "ar": "خادم البريد بحفظ الرسالة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The sender must stay online",
+          "ar": "المرسل لازم يضل متصل"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "DNS stores the message",
+          "ar": "خادم DNS بحفظ الرسالة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The sender must resend it",
+          "ar": "المرسل لازم يعيد إرسالها"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The mail server stays online and holds the message until the recipient connects.",
+      "ar": "خادم البريد بضل متاح، والمستلم بسحب رسالته لما يتصل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-33",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the diagram, which protocol forwards mail from one MTA to another?",
+      "ar": "بالرسم، أي بروتوكول بنقل الإيميل من MTA إلى MTA ثاني؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "SMTP",
+          "ar": "SMTP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "IMAP",
+          "ar": "IMAP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "POP3",
+          "ar": "POP3"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SNMP",
+          "ar": "SNMP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "SMTP forwards mail between servers. POP and IMAP retrieve it.",
+      "ar": "الـ SMTP بمرّر البريد بين الخوادم، والـ POP والـ IMAP لاسترجاعه."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          10,
+          13
+        ]
+      }
+    ],
+    "image": "assets/ch4-s13-6.png",
+    "imageAlt": {
+      "en": "Mail delivery and retrieval",
+      "ar": "إرسال البريد واسترجاعه"
+    }
+  },
+  {
+    "id": "exam-4-34",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "The mail system confirms that it accepted your message for sending. Which service is this?",
+      "ar": "وصلك تأكيد إن نظام البريد استلم رسالتك للإرسال. شو اسم هالخدمة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Proof of submission",
+          "ar": "إثبات تقديم الرسالة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Proof of delivery",
+          "ar": "إثبات وصول الرسالة للمستلم"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Authentication",
+          "ar": "المصادقة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Integrity",
+          "ar": "سلامة المحتوى"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Submission confirms the handoff to the mail system. Delivery confirms receipt by the recipient.",
+      "ar": "إثبات التقديم بأكد إنك سلّمت الرسالة للنظام. إثبات التوصيل بأكد إنها وصلت للمستلم."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-35",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "In the distribution list example, the sender’s mail app manages the members locally.",
+      "ar": "بالقائمة البريدية، برنامج المرسل هو اللي بدير أسماء الأعضاء محليًا."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The server manages a distribution list. For direct delivery to several people, the sender manages the list.",
+      "ar": "بالقائمة البريدية الخادم بدير الأعضاء. بالإرسال المباشر لعدة أشخاص المرسل بدير القائمة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          18,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-36",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "How does an SNMP InformRequest differ from a Trap in delivery confirmation?",
+      "ar": "بـ SNMP، شو بميّز InformRequest عن Trap من ناحية تأكيد الاستلام؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It expects a response",
+          "ar": "بستنى تأكيد استلام"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It changes a variable",
+          "ar": "بعدّل قيمة متغيّر"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It reads the next value",
+          "ar": "بقرأ القيمة التالية"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It requests several values",
+          "ar": "بطلب عدة قيم"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "An InformRequest asks for confirmation that the notification arrived. A Trap does not.",
+      "ar": "الـ InformRequest بطلب تأكيد إن الإشعار وصل، بينما الـ Trap ما بطلب تأكيد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-37",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "If you sign an email with PGP without encrypting its contents, the signature alone hides the text.",
+      "ar": "إذا وقّعت الإيميل باستخدام PGP بدون تشفير المحتوى، التوقيع لحاله بخفي النص."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "A signature helps verify the sender and message integrity. Hiding the text requires encryption.",
+      "ar": "التوقيع بساعد نتحقق من المرسل وسلامة الرسالة. إخفاء النص بحتاج تشفير."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-38",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "Look below E-mail in the diagram. What creates the message digest?",
+      "ar": "شوف أول خطوة تحت كلمة E-mail. شو بنستخدم عشان نطلع بصمة الرسالة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hash function",
+          "ar": "دالة Hash"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Recipient public key",
+          "ar": "العام للمستلم"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "One-time secret key",
+          "ar": "المفتاح السرّي المؤقت"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Sender private key",
+          "ar": "الخاص للمرسل"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "A hash function creates the digest. The sender then signs it with the private key.",
+      "ar": "أول إشي بنحسب البصمة بدالة Hash، وبعدها المرسل بوقّعها بمفتاحه الخاص."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          25,
+          26
+        ]
+      }
+    ],
+    "image": "assets/ch4-s26-13.png",
+    "imageAlt": {
+      "en": "PGP at the sender",
+      "ar": "خطوات PGP عند المرسل"
+    }
+  },
+  {
+    "id": "exam-4-39",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "After B recovers the one-time secret key, what does B decrypt with it?",
+      "ar": "بعد ما B يسترجع المفتاح السرّي المؤقت، شو بفكّ فيه؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Email and signed digest",
+          "ar": "الإيميل والبصمة الموقّعة مع بعض"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Only the signature",
+          "ar": "التوقيع لحاله"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Sender’s private key",
+          "ar": "مفتاح المرسل الخاص"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Recipient’s public key",
+          "ar": "مفتاح المستلم العام"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The one-time key decrypts the email and signed digest together. B then checks the signature with A’s public key.",
+      "ar": "المفتاح المؤقت بفكّ تشفير الرسالة مع التوقيع. بعدها B بتحقق من التوقيع بالمفتاح العام لـ A."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          27,
+          28
+        ]
+      }
+    ],
+    "image": "assets/ch4-s28-14.png",
+    "imageAlt": {
+      "en": "PGP at the receiver",
+      "ar": "خطوات PGP عند المستلم"
+    }
+  },
+  {
+    "id": "exam-4-40",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Where does an SNMP agent run?",
+      "ar": "وين بشتغل برنامج SNMP Agent؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "On the managed device",
+          "ar": "على الجهاز اللي بنراقبه"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Only on the management station",
+          "ar": "على محطة الإدارة فقط"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Inside a request message",
+          "ar": "داخل رسالة الطلب"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Inside a MIB variable",
+          "ar": "داخل متغيّر في MIB"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "An agent is software on the managed device that communicates with the manager.",
+      "ar": "الـ Agent برنامج موجود على الجهاز المُدار وبتواصل مع المدير."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-41",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "Only the agent uses the MIB. The manager does not.",
+      "ar": "الـ Agent لحاله بستخدم الـ MIB، والمدير ما بستخدمها."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Both the manager and the agent use the MIB to exchange device management information.",
+      "ar": "المدير والـ Agent بستخدموا الـ MIB لتبادل معلومات الإدارة عن الجهاز."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          32,
+          33
+        ]
+      }
+    ],
+    "image": "assets/ch4-s33-16.png",
+    "imageAlt": {
+      "en": "Network management architecture",
+      "ar": "بنية إدارة الشبكة"
+    }
+  },
+  {
+    "id": "exam-4-42",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "The manager knows the exact variable and wants to read its current value. Which request does it send?",
+      "ar": "المدير بعرف أي متغيّر بده وبده يقرأ قيمته الحالية بس. أي طلب ببعث؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "GetRequest",
+          "ar": "GetRequest"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "GetNextRequest",
+          "ar": "GetNextRequest"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "SetRequest",
+          "ar": "SetRequest"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Trap",
+          "ar": "Trap"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "GetRequest reads the specified value. GetNextRequest asks for the next one.",
+      "ar": "الـ GetRequest بقرأ القيمة المحددة. الـ GetNextRequest بطلب القيمة التالية."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          35
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-43",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "After a successful SetRequest, what does the agent return in its Response to confirm the change?",
+      "ar": "بعد نجاح SetRequest، شو برجع الـ Agent برسالة Response لتأكيد التعديل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The new value",
+          "ar": "القيمة الجديدة"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The old value",
+          "ar": "القيمة القديمة"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The next variable",
+          "ar": "المتغيّر التالي"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A fault alert",
+          "ar": "تنبيه بوجود عطل"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Returning the new value confirms that the change took effect.",
+      "ar": "رجوع القيمة الجديدة بأكد للمدير إن التعديل تم."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-44",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "RMON can analyze network data locally before sending results to the management system.",
+      "ar": "بقدر RMON يحلّل بيانات الشبكة محليًا قبل ما يبعث النتائج لنظام الإدارة."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "RMON collects and analyzes data locally and can report the results to the management system.",
+      "ar": "الـ RMON بجمع المعلومات وبحللها محليًا، وبقدر يرفع النتائج لنظام الإدارة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          37,
+          38
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4-45",
+    "subjectId": "secure-protocols",
+    "chapterId": "network-security",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "In the chapter’s SNMPv3 example, which algorithm encrypts data at the authPriv level?",
+      "ar": "حسب جدول SNMPv3 بالشابتر، أي خوارزمية بتشفّر البيانات في مثال authPriv؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "DES-56",
+          "ar": "DES-56"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "HMAC-MD5",
+          "ar": "HMAC-MD5"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "HMAC-SHA",
+          "ar": "HMAC-SHA"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Diffie-Hellman",
+          "ar": "Diffie-Hellman"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The slide uses DES-56 for encryption and HMAC with MD5 or SHA for authentication.",
+      "ar": "بمثال السلايد، DES-56 للتشفير، وHMAC مع MD5 أو SHA للمصادقة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 4 – Network Security Protocols",
+        "slideNumbers": [
+          40
+        ]
+      }
+    ]
   }
 ]

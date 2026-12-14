@@ -685,5 +685,294 @@
         ]
       }
     ]
+  },
+  {
+    "id": "exam-1-15",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "mcq",
+    "difficulty": "medium",
+    "text": {
+      "en": "A company stores its designs online. What kind of property must it protect from copying?",
+      "ar": "شركة بتحفظ تصاميمها على الشبكة. شو نوع الممتلكات اللي لازم تحميها من النسخ؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Intellectual property",
+          "ar": "الملكية الفكرية"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Network equipment",
+          "ar": "معدات الشبكة"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Office buildings",
+          "ar": "مباني الشركة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Storage devices",
+          "ar": "أجهزة التخزين"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The design is intellectual property even if nobody takes the device.",
+      "ar": "التصميم نفسه ملكية فكرية، حتى لو ما حدا أخذ الجهاز اللي عليه."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          5,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-16",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which tool helps a team spot attacks on its network?",
+      "ar": "فريق الأمن بده يكتشف محاولات الهجوم على الشبكة. أي أداة بتساعده؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Intrusion detection system",
+          "ar": "نظام كشف التسلل"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Data encryption",
+          "ar": "تشفير البيانات"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "User authentication",
+          "ar": "مصادقة المستخدم"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Data compression",
+          "ar": "ضغط البيانات"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "An intrusion detection system looks for signs of common attacks.",
+      "ar": "نظام كشف التسلل براقب علامات الهجمات المعروفة."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-17",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "Before choosing security tools, we need to know the network’s weaknesses and the protection it needs.",
+      "ar": "قبل ما نختار أدوات الحماية، لازم نعرف نقاط ضعف الشبكة ومستوى الحماية المطلوب."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Knowing the weaknesses helps us choose suitable protection.",
+      "ar": "معرفة نقاط الضعف بتساعدنا نختار الحماية المناسبة إلها."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-18",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "In early digital storage, each terminal kept its own copy of all company data.",
+      "ar": "ببداية التخزين الرقمي، كان لكل شاشة طرفية نسخة مستقلة من كل بيانات الشركة."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "A mainframe stored the data. Employees used terminals to access it.",
+      "ar": "البيانات كانت على جهاز مركزي اسمه Mainframe، والموظفين بوصلوا إلها من الأجهزة الطرفية."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-19",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which example from the chapter is personal information that can identify someone?",
+      "ar": "أي مثال من الشابتر بوضّح شو المقصود ببيانات شخصية ممكن تحدد صاحبها؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Bank account number",
+          "ar": "رقم حساب بنكي"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Number of computers",
+          "ar": "عدد الأجهزة"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Storage capacity",
+          "ar": "سعة التخزين"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Network speed",
+          "ar": "سرعة الشبكة"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "An account number is tied to its owner and needs protection.",
+      "ar": "رقم الحساب مرتبط بصاحبه، وعشان هيك لازم نحميه."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-1-20",
+    "subjectId": "secure-protocols",
+    "chapterId": "introduction",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "Selling customer data to other companies leaves the risk of exposure unchanged.",
+      "ar": "لما الشركة تبيع بيانات العملاء لجهات ثانية، بضل خطر انكشافها زي ما هو."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Sharing and selling data puts it in more hands and increases the risk of exposure.",
+      "ar": "مشاركة البيانات وبيعها بزيد عدد الجهات اللي بتتعامل معها، فبزيد الخطر."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 1 – Introduction",
+        "slideNumbers": [
+          13
+        ]
+      }
+    ]
   }
 ]

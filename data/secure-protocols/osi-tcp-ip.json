@@ -1737,5 +1737,1063 @@
         ]
       }
     ]
+  },
+  {
+    "id": "exam-2-35",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which part of Data Link handles error messages and acknowledgments?",
+      "ar": "أي جزء من Data Link مسؤول عن رسائل الخطأ وتأكيد الاستلام؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "LLC",
+          "ar": "LLC"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "MAC",
+          "ar": "MAC"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "IP",
+          "ar": "IP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "TCP",
+          "ar": "TCP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "LLC handles errors and acknowledgments. MAC controls access to the medium.",
+      "ar": "الـ LLC بتعامل مع الأخطاء وتأكيد الاستلام، والـ MAC بنظّم استخدام وسط النقل."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          15
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-36",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "What is sending several data streams over one medium called?",
+      "ar": "شو بنسمّي إرسال أكثر من تدفّق بيانات عبر وسط واحد؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Multiplexing",
+          "ar": "Multiplexing"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Framing",
+          "ar": "Framing"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Routing",
+          "ar": "Routing"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Compression",
+          "ar": "Compression"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Multiplexing lets several streams share a medium.",
+      "ar": "الـ Multiplexing بجمع أكثر من تدفّق على نفس الوسط."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          15
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-37",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which layer groups incoming bits into a frame?",
+      "ar": "مين بجمع البتات اللي وصلت من Physical وبحوّلها إلى Frame؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Data Link",
+          "ar": "Data Link"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Network",
+          "ar": "Network"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Session",
+          "ar": "Session"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Transport",
+          "ar": "Transport"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Data Link groups bits into a frame. This is called framing.",
+      "ar": "طبقة Data Link بترتّب البتات بإطار. هاي العملية اسمها Framing."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-38",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "The sender is faster than the receiver and the receive buffer is nearly full. What helps?",
+      "ar": "المرسل أسرع من المستلم وذاكرة الاستقبال قربت تتملي. شو الحل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Flow Control",
+          "ar": "Flow Control"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Error Control",
+          "ar": "Error Control"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Framing",
+          "ar": "Framing"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Addressing",
+          "ar": "Addressing"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Flow control adjusts the sending rate so the receiver can keep up.",
+      "ar": "الـ Flow Control بنظّم سرعة الإرسال عشان المستلم يلحق يعالج البيانات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-39",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Noise changed bits in a frame. What helps the receiver detect the change?",
+      "ar": "إذا التشويش غيّر بتات بالإطار، شو بساعد المستلم يكتشف التغيير؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Error detection bits",
+          "ar": "بتات كشف الأخطاء"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "MAC addresses",
+          "ar": "عناوين MAC"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Port numbers",
+          "ar": "أرقام المنافذ"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "IP addresses",
+          "ar": "عناوين IP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The receiver checks the frame using error detection bits.",
+      "ar": "المستلم بستخدم بتات كشف الأخطاء عشان يفحص سلامة الإطار."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-40",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tf",
+    "difficulty": "medium",
+    "text": {
+      "en": "When devices share a channel, MAC controls which device can transmit.",
+      "ar": "لما أجهزة تشترك بنفس القناة، الـ MAC بنظّم مين بقدر يرسل عليها."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Controlling access to a shared channel helps reduce collisions.",
+      "ar": "تنظيم الوصول للقناة بساعد يقلّل التصادمات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          15,
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-41",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "In circuit switching, an idle connection can waste bandwidth.",
+      "ar": "في Circuit Switching، ممكن نضيّع جزء من سعة الشبكة حتى لو ما في بيانات بتنرسل."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The circuit keeps bandwidth reserved even when no data is moving.",
+      "ar": "السعة بتضل محجوزة للاتصال حتى وقت ما يكون ساكت."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          17
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-42",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which protocol uses frames to carry data between two directly connected devices?",
+      "ar": "أي بروتوكول من طبقة Data Link بنقل Frames بين نقطتين مباشرة؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "PPP",
+          "ar": "PPP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "PAP",
+          "ar": "PAP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "IP",
+          "ar": "IP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "UDP",
+          "ar": "UDP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "PPP is a Data Link protocol for a point-to-point connection.",
+      "ar": "الـ PPP بروتوكول Data Link لوصلة مباشرة بين نقطتين."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-43",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "A router may drop packets when it receives more than it can handle.",
+      "ar": "إذا وصل للراوتر عدد حزم أكبر من قدرته، ممكن يسقط بعضها."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Congestion can overload a router and cause packet loss.",
+      "ar": "ازدحام الشبكة ممكن يحمّل الراوتر فوق طاقته، فتضيع بعض الحزم."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-44",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "You need a complete file transfer. Which transport protocol is more suitable?",
+      "ar": "بدك تنقل ملف ويهمّك يوصل كامل. أي بروتوكول نقل أنسب؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "TCP",
+          "ar": "TCP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "UDP",
+          "ar": "UDP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "IP",
+          "ar": "IP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ethernet",
+          "ar": "Ethernet"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "TCP provides reliable delivery, which is why the table lists it for file transfer.",
+      "ar": "الـ TCP بوفّر نقل موثوق، وعشان هيك الجدول بذكره لنقل الملفات."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-45",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "The comparison table shows higher delay for UDP than TCP in live streaming.",
+      "ar": "حسب جدول المقارنة، تأخير UDP أعلى من TCP بالبث المباشر."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The table lists lower delay for UDP and gives live streaming as an example.",
+      "ar": "الجدول ببيّن إن تأخير UDP أقل، وبذكر البث المباشر كمثال عليه."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-46",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "What can a TCP sender do if it gets no acknowledgment?",
+      "ar": "إذا ما وصل تأكيد الاستلام في TCP، شو ممكن يعمل المرسل؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Retransmit the data",
+          "ar": "يعيد إرسال البيانات"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Change the IP address",
+          "ar": "يغيّر عنوان IP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Switch to UDP",
+          "ar": "يحوّل إلى UDP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Assume delivery",
+          "ar": "يعتبر البيانات وصلت"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Without an acknowledgment, the sender may need to send the data again.",
+      "ar": "غياب التأكيد ممكن يعني إن البيانات ما وصلت، فعشان هيك المرسل بعيد إرسالها."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-47",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Both sides can send and receive at the same time. Which mode is this?",
+      "ar": "طرفين بقدروا يرسلوا ويستقبلوا بنفس اللحظة. شو نوع الاتصال؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Full-Duplex",
+          "ar": "Full-Duplex"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Half-Duplex",
+          "ar": "Half-Duplex"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Simplex",
+          "ar": "Simplex"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Multiplexing",
+          "ar": "Multiplexing"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Full-duplex supports both directions at once.",
+      "ar": "في Full-Duplex البيانات بتتحرك بالاتجاهين بنفس الوقت."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-48",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Two devices take turns sending. What makes this half-duplex instead of simplex?",
+      "ar": "جهازين بتبادلوا الأدوار بالإرسال. ليش هاد Half-Duplex مش Simplex؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Both can send in turn",
+          "ar": "الاثنين بقدروا يرسلوا بالتناوب"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Only one can ever send",
+          "ar": "جهاز واحد بس بقدر يرسل دائمًا"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Both send at once",
+          "ar": "الاثنين برسلوا بنفس اللحظة"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Neither can send",
+          "ar": "ولا واحد بقدر يرسل"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Simplex is one-way. Half-duplex allows both directions, one at a time.",
+      "ar": "في Simplex الإرسال باتجاه واحد. في Half-Duplex الاتجاه بتغيّر حسب دور كل طرف."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-49",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "HTTP alone automatically encrypts the page during transfer.",
+      "ar": "إذا استخدمنا HTTP لحاله، محتوى الصفحة بتشفّر تلقائيًا بالطريق."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "Plain HTTP sends clear text. HTTPS adds encryption.",
+      "ar": "الـ HTTP العادي بنقل النص بشكل مكشوف. الـ HTTPS بضيف التشفير."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          46
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-50",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which port pair does the slide list for FTP?",
+      "ar": "أي زوج منافذ مرتبط بـ FTP حسب السلايد؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "TCP 20 / 21",
+          "ar": "TCP 20 / 21"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "TCP 22 / 23",
+          "ar": "TCP 22 / 23"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "UDP 67 / 69",
+          "ar": "UDP 67 / 69"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "TCP 110 / 143",
+          "ar": "TCP 110 / 143"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "The slide pairs FTP with TCP ports 20 and 21.",
+      "ar": "السلايد بربط FTP بمنفذي TCP 20 و21."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          48
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-51",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "SFTP and SCP both use TCP port 22.",
+      "ar": "الـ SFTP والـ SCP بستخدموا نفس المنفذ TCP 22."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "Both use TCP 22. TFTP uses UDP 69.",
+      "ar": "الاثنين مدرجين على TCP 22، بينما TFTP بستخدم UDP 69."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          48
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-52",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which email protocol uses TCP port 143 and lets you keep mail on the server?",
+      "ar": "أي بروتوكول بريد بستخدم TCP 143 وبخلّيك تترك الرسائل على السيرفر؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "IMAP",
+          "ar": "IMAP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "SMTP",
+          "ar": "SMTP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "POP3",
+          "ar": "POP3"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SNMP",
+          "ar": "SNMP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "IMAP lets you access messages stored on the server.",
+      "ar": "مع IMAP بتقدر توصل للبريد وهو محفوظ على السيرفر."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          50
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-53",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "You enter a website name. Which service finds its IP address?",
+      "ar": "كتبت اسم موقع بالمتصفح. مين بحوّل الاسم لعنوان IP؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "DNS",
+          "ar": "DNS"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "DHCP",
+          "ar": "DHCP"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "NTP",
+          "ar": "NTP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SNMP",
+          "ar": "SNMP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "DNS maps names to IP addresses using port 53 over TCP or UDP.",
+      "ar": "الـ DNS بربط اسم الموقع بعنوانه، وبستخدم المنفذ 53 على TCP أو UDP."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          51
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-54",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "mcq",
+    "difficulty": "easy",
+    "text": {
+      "en": "Which protocol lets you control a remote desktop through a graphical interface?",
+      "ar": "بدك تشوف سطح مكتب جهاز بعيد وتتحكم فيه بواجهة رسومية. شو بتستخدم؟"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "RDP",
+          "ar": "RDP"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Telnet",
+          "ar": "Telnet"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "FTP",
+          "ar": "FTP"
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "SMTP",
+          "ar": "SMTP"
+        }
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": {
+      "en": "RDP provides a graphical remote desktop over TCP 3389.",
+      "ar": "الـ RDP بوفّر واجهة رسومية عن بُعد على TCP 3389."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          53
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2-55",
+    "subjectId": "secure-protocols",
+    "chapterId": "osi-tcp-ip",
+    "category": "tf",
+    "difficulty": "easy",
+    "text": {
+      "en": "Telnet on TCP port 23 automatically encrypts the connection.",
+      "ar": "اتصال Telnet على TCP 23 بحمي البيانات بالتشفير تلقائيًا."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "True",
+          "ar": "صح"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "False",
+          "ar": "غلط"
+        }
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": {
+      "en": "The slide identifies Telnet as an insecure remote access protocol.",
+      "ar": "السلايد بذكر إن Telnet غير آمن للاتصال عن بُعد."
+    },
+    "sourceReferences": [
+      {
+        "kind": "chapter",
+        "chapterName": "Ch 2 – OSI and TCP/IP",
+        "slideNumbers": [
+          53
+        ]
+      }
+    ]
   }
 ]
